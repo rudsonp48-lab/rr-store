@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-28T15:36:38.945Z",
+  "syncedAt": "2026-11-28T17:41:30.757Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1137,
   "products": [
@@ -367,7 +367,7 @@
       "categorias": [
         "ULTRAMAX"
       ],
-      "estoqueTexto": "3234 em estoque"
+      "estoqueTexto": "3216 em estoque"
     },
     {
       "id": "gsm-21410",
@@ -855,7 +855,7 @@
         "INFORMÁTICA KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "1 em estoque"
+      "estoqueTexto": "21 em estoque"
     },
     {
       "id": "gsm-21250",
@@ -1756,6 +1756,19 @@
       "estoqueTexto": "24 em estoque"
     },
     {
+      "id": "gsm-20986",
+      "originalId": 20986,
+      "nome": "ELECTRIC SCOOTER NY-GT11",
+      "sku": "NY-GT11",
+      "precoCusto": 2190,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/10/image-2026-10-02T171456.318.png",
+      "categorias": [
+        "BICICLETA ELÉTRICA",
+        "STARMEGA"
+      ],
+      "estoqueTexto": "8 em estoque"
+    },
+    {
       "id": "gsm-20983",
       "originalId": 20983,
       "nome": "BATERIA INDUÇÃO 10MAH PEINING WUP-1018",
@@ -1818,7 +1831,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "73 em estoque"
+      "estoqueTexto": "74 em estoque"
     },
     {
       "id": "gsm-20976",
@@ -2223,7 +2236,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "448 em estoque"
+      "estoqueTexto": "408 em estoque"
     },
     {
       "id": "gsm-20899",
@@ -2304,6 +2317,32 @@
       "estoqueTexto": "2 em estoque"
     },
     {
+      "id": "gsm-20869",
+      "originalId": 20869,
+      "nome": "BICICLETA ELÉTRICA STARMEGA Q7-A",
+      "sku": "Q7-A",
+      "precoCusto": 4344.44,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/09/image-2026-09-11T170600.447.png",
+      "categorias": [
+        "BICICLETA ELÉTRICA",
+        "STARMEGA"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-20868",
+      "originalId": 20868,
+      "nome": "BICICLETA ELÉTRICA STARMEGA Q7-B",
+      "sku": "Q7-B",
+      "precoCusto": 4344.44,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/09/image-2026-09-11T170325.387-2.png",
+      "categorias": [
+        "BICICLETA ELÉTRICA",
+        "STARMEGA"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
       "id": "gsm-20867",
       "originalId": 20867,
       "nome": "BICICLETA ELÉTRICA STARMEGA Q7-G",
@@ -2315,6 +2354,19 @@
         "STARMEGA"
       ],
       "estoqueTexto": "2 em estoque"
+    },
+    {
+      "id": "gsm-20866",
+      "originalId": 20866,
+      "nome": "BICICLETA ELÉTRICA STARMEGA Q7-V",
+      "sku": "Q7-V",
+      "precoCusto": 4344.44,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/09/image-2026-09-11T165837.406.png",
+      "categorias": [
+        "BICICLETA ELÉTRICA",
+        "STARMEGA"
+      ],
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20856",
@@ -2352,7 +2404,7 @@
         "FONE LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "21 em estoque"
     },
     {
       "id": "gsm-20853",
@@ -2664,7 +2716,7 @@
         "CABO E CARREGADOR KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "45 em estoque"
+      "estoqueTexto": "35 em estoque"
     },
     {
       "id": "gsm-20799",
@@ -2860,6 +2912,19 @@
         "CABO E CARREGADOR BMAX"
       ],
       "estoqueTexto": "274 em estoque"
+    },
+    {
+      "id": "gsm-20666",
+      "originalId": 20666,
+      "nome": "BICICLETA ELÉTRICA STARMEGA X8S-P",
+      "sku": "X8S-P",
+      "precoCusto": 5790,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-26T134708.819.png",
+      "categorias": [
+        "BICICLETA ELÉTRICA",
+        "STARMEGA"
+      ],
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-20657",
@@ -3711,7 +3776,7 @@
         "APARADOR BMAX",
         "BMAX"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-20482",
@@ -3960,7 +4025,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-20441",
@@ -4895,7 +4960,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "138 em estoque"
+      "estoqueTexto": "134 em estoque"
     },
     {
       "id": "gsm-20073",
@@ -5513,7 +5578,7 @@
         "CAIXA DE SOM KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-19906",
@@ -5623,7 +5688,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "82 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -5791,7 +5856,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "42 em estoque"
+      "estoqueTexto": "40 em estoque"
     },
     {
       "id": "gsm-19697",
@@ -5869,7 +5934,7 @@
         "KNUP",
         "PROJETOR KNUP"
       ],
-      "estoqueTexto": "1 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-19472",
@@ -5934,7 +5999,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "30 em estoque"
+      "estoqueTexto": "29 em estoque"
     },
     {
       "id": "gsm-19310",
@@ -6404,6 +6469,19 @@
         "CABO E CARREGADOR 1HORA"
       ],
       "estoqueTexto": "8 em estoque"
+    },
+    {
+      "id": "gsm-19126",
+      "originalId": 19126,
+      "nome": "CAIXA DE SOM IMENSO IMS-X35A",
+      "sku": "IMS-X35A",
+      "precoCusto": 357.11,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/image-55.png",
+      "categorias": [
+        "CAIXA DE SOM IMENSO",
+        "IMENSO"
+      ],
+      "estoqueTexto": "16 em estoque"
     },
     {
       "id": "gsm-19103",
@@ -6924,7 +7002,7 @@
         "APARADOR BMAX",
         "BMAX"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "12 em estoque"
     },
     {
       "id": "gsm-18813",
@@ -7858,7 +7936,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "112 em estoque"
+      "estoqueTexto": "110 em estoque"
     },
     {
       "id": "gsm-18156",
@@ -7871,7 +7949,7 @@
         "FAM",
         "FONE FAM"
       ],
-      "estoqueTexto": "120 em estoque"
+      "estoqueTexto": "119 em estoque"
     },
     {
       "id": "gsm-18126",
@@ -9480,7 +9558,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "11 em estoque"
     },
     {
       "id": "gsm-17828",
@@ -9506,7 +9584,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "105 em estoque"
+      "estoqueTexto": "103 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -9532,7 +9610,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "121 em estoque"
+      "estoqueTexto": "120 em estoque"
     },
     {
       "id": "gsm-17821",
@@ -11207,7 +11285,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "32 em estoque"
+      "estoqueTexto": "31 em estoque"
     },
     {
       "id": "gsm-16430",
@@ -12773,7 +12851,7 @@
         "B-TEK",
         "FERRAMENTA BMAX"
       ],
-      "estoqueTexto": "107 em estoque"
+      "estoqueTexto": "106 em estoque"
     },
     {
       "id": "gsm-15839",
@@ -13635,7 +13713,7 @@
         "CARREGADOR FAM",
         "FAM"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-14894",
@@ -13661,7 +13739,7 @@
         "CARREGADOR FAM",
         "FAM"
       ],
-      "estoqueTexto": "109 em estoque"
+      "estoqueTexto": "114 em estoque"
     },
     {
       "id": "gsm-14835",
@@ -14562,7 +14640,7 @@
         "BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "28 em estoque"
+      "estoqueTexto": "27 em estoque"
     },
     {
       "id": "gsm-14677",
@@ -14576,84 +14654,6 @@
         "FERRAMENTA BMAX"
       ],
       "estoqueTexto": "10 em estoque"
-    },
-    {
-      "id": "gsm-14676",
-      "originalId": 14676,
-      "nome": "VENTILADOR BMAX LED COM CONTROLE BM-F1755",
-      "sku": "BM-1755",
-      "precoCusto": 84.72,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/image_124326.png",
-      "categorias": [
-        "BMAX",
-        "ELETRO, CASA E COZINHA BMAX"
-      ],
-      "estoqueTexto": "31 em estoque"
-    },
-    {
-      "id": "gsm-14675",
-      "originalId": 14675,
-      "nome": "SOPRADOR B-TEK TERMICO 48V BT-DZ63",
-      "sku": "BT-DZ63",
-      "precoCusto": 279.9,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/image-2026-11-11T102758.402.png",
-      "categorias": [
-        "B-TEK",
-        "FERRAMENTA BMAX"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
-      "id": "gsm-14674",
-      "originalId": 14674,
-      "nome": "TECLADO BMAX MECANICO BM-T14",
-      "sku": "BM-T14",
-      "precoCusto": 92.25,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/image_124328.png",
-      "categorias": [
-        "BMAX",
-        "INFORMÁTICA BMAX"
-      ],
-      "estoqueTexto": "20 em estoque"
-    },
-    {
-      "id": "gsm-14672",
-      "originalId": 14672,
-      "nome": "LUMINARIA BMAX NOTURNA BM-F1430",
-      "sku": "BM-F1430",
-      "precoCusto": 21.18,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/bf96594602c411f4534721731782c322.png",
-      "categorias": [
-        "BMAX",
-        "ELETRO, CASA E COZINHA BMAX"
-      ],
-      "estoqueTexto": "30 em estoque"
-    },
-    {
-      "id": "gsm-14671",
-      "originalId": 14671,
-      "nome": "PORTA CONDIMENTOS BMAX BM-F1717",
-      "sku": "BM-F1717",
-      "precoCusto": 17.22,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_2X_655420-MLB108748617334_032026-F.png",
-      "categorias": [
-        "BMAX",
-        "ELETRO, CASA E COZINHA BMAX"
-      ],
-      "estoqueTexto": "99 em estoque"
-    },
-    {
-      "id": "gsm-14669",
-      "originalId": 14669,
-      "nome": "MOUSE BMAX BM-616",
-      "sku": "BM-616",
-      "precoCusto": 8,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_648861-MLA94044926908_102025-O.png",
-      "categorias": [
-        "BMAX",
-        "ELETRO, CASA E COZINHA BMAX"
-      ],
-      "estoqueTexto": "47 em estoque"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
-  "executedAt": "2026-11-28T15:36:38.965Z",
-  "brasiliaTime": "28/11/2026, 12:36:38",
+  "executedAt": "2026-11-28T17:41:30.775Z",
+  "brasiliaTime": "28/11/2026, 14:41:30",
   "summary": {
     "sousaTotal": 132,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1137,
-    "gsmNovos": 1,
+    "gsmNovos": 6,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1269
   },
@@ -18,9 +18,34 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14669",
-          "nome": "MOUSE BMAX BM-616",
-          "precoCusto": 8
+          "id": "gsm-20986",
+          "nome": "ELECTRIC SCOOTER NY-GT11",
+          "precoCusto": 2190
+        },
+        {
+          "id": "gsm-20869",
+          "nome": "BICICLETA ELÉTRICA STARMEGA Q7-A",
+          "precoCusto": 4344.44
+        },
+        {
+          "id": "gsm-20868",
+          "nome": "BICICLETA ELÉTRICA STARMEGA Q7-B",
+          "precoCusto": 4344.44
+        },
+        {
+          "id": "gsm-20866",
+          "nome": "BICICLETA ELÉTRICA STARMEGA Q7-V",
+          "precoCusto": 4344.44
+        },
+        {
+          "id": "gsm-20666",
+          "nome": "BICICLETA ELÉTRICA STARMEGA X8S-P",
+          "precoCusto": 5790
+        },
+        {
+          "id": "gsm-19126",
+          "nome": "CAIXA DE SOM IMENSO IMS-X35A",
+          "precoCusto": 357.11
         }
       ],
       "precosAlterados": []
