@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-28T13:31:13.710Z",
+  "syncedAt": "2026-11-28T15:36:38.945Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1137,
   "products": [
@@ -160,7 +160,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "479 em estoque"
+      "estoqueTexto": "466 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -174,7 +174,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "986 em estoque"
+      "estoqueTexto": "972 em estoque"
     },
     {
       "id": "gsm-21485",
@@ -278,7 +278,7 @@
         "BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "27 em estoque"
+      "estoqueTexto": "26 em estoque"
     },
     {
       "id": "gsm-21431",
@@ -367,7 +367,7 @@
       "categorias": [
         "ULTRAMAX"
       ],
-      "estoqueTexto": "3284 em estoque"
+      "estoqueTexto": "3234 em estoque"
     },
     {
       "id": "gsm-21410",
@@ -590,7 +590,7 @@
         "BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "74 em estoque"
+      "estoqueTexto": "64 em estoque"
     },
     {
       "id": "gsm-21329",
@@ -1000,7 +1000,7 @@
         "KNUP",
         "SUPORTE KNUP"
       ],
-      "estoqueTexto": "39 em estoque"
+      "estoqueTexto": "38 em estoque"
     },
     {
       "id": "gsm-21229",
@@ -1064,7 +1064,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "500 em estoque"
+      "estoqueTexto": "490 em estoque"
     },
     {
       "id": "gsm-21222",
@@ -2106,7 +2106,7 @@
         "GAMER LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "23 em estoque"
+      "estoqueTexto": "22 em estoque"
     },
     {
       "id": "gsm-20910",
@@ -2223,7 +2223,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "558 em estoque"
+      "estoqueTexto": "448 em estoque"
     },
     {
       "id": "gsm-20899",
@@ -2249,7 +2249,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "116 em estoque"
+      "estoqueTexto": "110 em estoque"
     },
     {
       "id": "gsm-20896",
@@ -2391,7 +2391,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "164 em estoque"
+      "estoqueTexto": "160 em estoque"
     },
     {
       "id": "gsm-20850",
@@ -2482,7 +2482,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20823",
@@ -2703,7 +2703,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "286 em estoque"
+      "estoqueTexto": "266 em estoque"
     },
     {
       "id": "gsm-20691",
@@ -3386,7 +3386,7 @@
       "precoCusto": 20.5,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T124717.455.png",
       "categorias": [],
-      "estoqueTexto": "131 em estoque"
+      "estoqueTexto": "126 em estoque"
     },
     {
       "id": "gsm-20517",
@@ -3698,20 +3698,7 @@
         "KAPBOM",
         "SMARTWATCH KAPBOM"
       ],
-      "estoqueTexto": "8 em estoque"
-    },
-    {
-      "id": "gsm-20486",
-      "originalId": 20486,
-      "nome": "RELOGIO SMARTWATCH KAPBOM KA-9980",
-      "sku": "KA-9980",
-      "precoCusto": 75.28,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-13T111238.573.png",
-      "categorias": [
-        "KAPBOM",
-        "SMARTWATCH KAPBOM"
-      ],
-      "estoqueTexto": "1 em estoque"
+      "estoqueTexto": "5 em estoque"
     },
     {
       "id": "gsm-20484",
@@ -4289,7 +4276,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-20334",
@@ -4895,7 +4882,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "44 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-20074",
@@ -4908,7 +4895,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "140 em estoque"
+      "estoqueTexto": "138 em estoque"
     },
     {
       "id": "gsm-20073",
@@ -4921,7 +4908,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "101 em estoque"
+      "estoqueTexto": "97 em estoque"
     },
     {
       "id": "gsm-20072",
@@ -5130,7 +5117,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "47 em estoque"
+      "estoqueTexto": "45 em estoque"
     },
     {
       "id": "gsm-20031",
@@ -5156,7 +5143,7 @@
         "BMAX",
         "CABO E CARREGADOR BMAX"
       ],
-      "estoqueTexto": "134 em estoque"
+      "estoqueTexto": "126 em estoque"
     },
     {
       "id": "gsm-20029",
@@ -5465,7 +5452,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "1076 em estoque"
+      "estoqueTexto": "1057 em estoque"
     },
     {
       "id": "gsm-19915",
@@ -5804,7 +5791,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "48 em estoque"
+      "estoqueTexto": "42 em estoque"
     },
     {
       "id": "gsm-19697",
@@ -7002,7 +6989,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "63 em estoque"
+      "estoqueTexto": "60 em estoque"
     },
     {
       "id": "gsm-18756",
@@ -9765,7 +9752,7 @@
         "BATERIA PORTÁTIL FAM",
         "KIMASTER"
       ],
-      "estoqueTexto": "289 em estoque"
+      "estoqueTexto": "278 em estoque"
     },
     {
       "id": "gsm-17594",
@@ -10107,7 +10094,7 @@
       "categorias": [
         "LEHMOX"
       ],
-      "estoqueTexto": "1300 em estoque"
+      "estoqueTexto": "1280 em estoque"
     },
     {
       "id": "gsm-17546",
@@ -11297,7 +11284,7 @@
         "CABO E CARREGADOR KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "145 em estoque"
+      "estoqueTexto": "139 em estoque"
     },
     {
       "id": "gsm-16285",
@@ -11475,7 +11462,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "69 em estoque"
+      "estoqueTexto": "68 em estoque"
     },
     {
       "id": "gsm-16056",
@@ -11527,7 +11514,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "69 em estoque"
+      "estoqueTexto": "68 em estoque"
     },
     {
       "id": "gsm-16012",
@@ -11540,7 +11527,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "28 em estoque"
+      "estoqueTexto": "27 em estoque"
     },
     {
       "id": "gsm-16011",
@@ -11657,7 +11644,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "74 em estoque"
+      "estoqueTexto": "72 em estoque"
     },
     {
       "id": "gsm-16002",
@@ -11878,7 +11865,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-15985",
@@ -13854,7 +13841,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "112 em estoque"
+      "estoqueTexto": "110 em estoque"
     },
     {
       "id": "gsm-14745",
@@ -14207,7 +14194,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "37 em estoque"
+      "estoqueTexto": "32 em estoque"
     },
     {
       "id": "gsm-14712",
@@ -14243,7 +14230,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "91 em estoque"
+      "estoqueTexto": "86 em estoque"
     },
     {
       "id": "gsm-14709",
@@ -14291,7 +14278,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "153 em estoque"
+      "estoqueTexto": "146 em estoque"
     },
     {
       "id": "gsm-14705",
@@ -14654,6 +14641,19 @@
         "ELETRO, CASA E COZINHA BMAX"
       ],
       "estoqueTexto": "99 em estoque"
+    },
+    {
+      "id": "gsm-14669",
+      "originalId": 14669,
+      "nome": "MOUSE BMAX BM-616",
+      "sku": "BM-616",
+      "precoCusto": 8,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_648861-MLA94044926908_102025-O.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "47 em estoque"
     }
   ]
 }

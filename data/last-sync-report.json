@@ -1,6 +1,6 @@
 {
-  "executedAt": "2026-11-28T13:31:13.714Z",
-  "brasiliaTime": "28/11/2026, 10:31:13",
+  "executedAt": "2026-11-28T15:36:38.965Z",
+  "brasiliaTime": "28/11/2026, 12:36:38",
   "summary": {
     "sousaTotal": 132,
     "sousaNovos": 0,
@@ -18,9 +18,9 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14671",
-          "nome": "PORTA CONDIMENTOS BMAX BM-F1717",
-          "precoCusto": 17.22
+          "id": "gsm-14669",
+          "nome": "MOUSE BMAX BM-616",
+          "precoCusto": 8
         }
       ],
       "precosAlterados": []
