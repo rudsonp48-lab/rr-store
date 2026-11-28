@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-28T17:41:30.757Z",
+  "syncedAt": "2026-11-28T19:46:59.114Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1137,
   "products": [
@@ -79,7 +79,7 @@
         "LEHMOX",
         "SUPORTE LEHMOX"
       ],
-      "estoqueTexto": "94 em estoque"
+      "estoqueTexto": "93 em estoque"
     },
     {
       "id": "gsm-21492",
@@ -92,7 +92,7 @@
         "LEHMOX",
         "SUPORTE LEHMOX"
       ],
-      "estoqueTexto": "1742 em estoque"
+      "estoqueTexto": "1741 em estoque"
     },
     {
       "id": "gsm-21491",
@@ -160,7 +160,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "466 em estoque"
+      "estoqueTexto": "463 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -551,7 +551,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "17 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-21337",
@@ -564,7 +564,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-21336",
@@ -1064,7 +1064,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "490 em estoque"
+      "estoqueTexto": "478 em estoque"
     },
     {
       "id": "gsm-21222",
@@ -1402,7 +1402,7 @@
         "ELETRO, CASA E COZINHA SUMERX",
         "SUMEXR"
       ],
-      "estoqueTexto": "299 em estoque"
+      "estoqueTexto": "298 em estoque"
     },
     {
       "id": "gsm-21073",
@@ -1623,7 +1623,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "26 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-21054",
@@ -1858,7 +1858,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "38 em estoque"
+      "estoqueTexto": "37 em estoque"
     },
     {
       "id": "gsm-20970",
@@ -2236,7 +2236,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "408 em estoque"
+      "estoqueTexto": "158 em estoque"
     },
     {
       "id": "gsm-20899",
@@ -2323,19 +2323,6 @@
       "sku": "Q7-A",
       "precoCusto": 4344.44,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/09/image-2026-09-11T170600.447.png",
-      "categorias": [
-        "BICICLETA ELÉTRICA",
-        "STARMEGA"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
-      "id": "gsm-20868",
-      "originalId": 20868,
-      "nome": "BICICLETA ELÉTRICA STARMEGA Q7-B",
-      "sku": "Q7-B",
-      "precoCusto": 4344.44,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/09/image-2026-09-11T170325.387-2.png",
       "categorias": [
         "BICICLETA ELÉTRICA",
         "STARMEGA"
@@ -3672,7 +3659,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "48 em estoque"
+      "estoqueTexto": "47 em estoque"
     },
     {
       "id": "gsm-20499",
@@ -4317,7 +4304,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "26 em estoque"
+      "estoqueTexto": "24 em estoque"
     },
     {
       "id": "gsm-20336",
@@ -4973,7 +4960,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "97 em estoque"
+      "estoqueTexto": "91 em estoque"
     },
     {
       "id": "gsm-20072",
@@ -5208,7 +5195,7 @@
         "BMAX",
         "CABO E CARREGADOR BMAX"
       ],
-      "estoqueTexto": "126 em estoque"
+      "estoqueTexto": "121 em estoque"
     },
     {
       "id": "gsm-20029",
@@ -5581,19 +5568,6 @@
       "estoqueTexto": "1 em estoque"
     },
     {
-      "id": "gsm-19906",
-      "originalId": 19906,
-      "nome": "DOMINÓ KAPBOM KA-6949",
-      "sku": "KA-6949",
-      "precoCusto": 24.35,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/06/image-71.png",
-      "categorias": [
-        "ELETRO, CASA E COZINHA KAPBOM",
-        "KAPBOM"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-19860",
       "originalId": 19860,
       "nome": "FONE PEINING PEI-EP41",
@@ -5688,7 +5662,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "82 em estoque"
+      "estoqueTexto": "78 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -5823,7 +5797,7 @@
       "precoCusto": 5.46,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/06/image-20.png",
       "categorias": [],
-      "estoqueTexto": "210 em estoque"
+      "estoqueTexto": "206 em estoque"
     },
     {
       "id": "gsm-19703",
@@ -6312,7 +6286,7 @@
         "1HORA",
         "CAIXA DE SOM 1HORA"
       ],
-      "estoqueTexto": "211 em estoque"
+      "estoqueTexto": "210 em estoque"
     },
     {
       "id": "gsm-19139",
@@ -6481,7 +6455,7 @@
         "CAIXA DE SOM IMENSO",
         "IMENSO"
       ],
-      "estoqueTexto": "16 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-19103",
@@ -7249,7 +7223,7 @@
         "FONE LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "72 em estoque"
+      "estoqueTexto": "66 em estoque"
     },
     {
       "id": "gsm-18297",
@@ -7936,7 +7910,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "110 em estoque"
+      "estoqueTexto": "107 em estoque"
     },
     {
       "id": "gsm-18156",
@@ -9190,7 +9164,7 @@
       "precoCusto": 266.49,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/61SzxNyos5L._AC_UF8941000_QL80_.png",
       "categorias": [],
-      "estoqueTexto": "71 em estoque"
+      "estoqueTexto": "69 em estoque"
     },
     {
       "id": "gsm-17900",
@@ -11259,7 +11233,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "89 em estoque"
+      "estoqueTexto": "85 em estoque"
     },
     {
       "id": "gsm-16486",
@@ -11696,7 +11670,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "54 em estoque"
+      "estoqueTexto": "53 em estoque"
     },
     {
       "id": "gsm-16004",
@@ -11935,10 +11909,10 @@
     {
       "id": "gsm-15986",
       "originalId": 15986,
-      "nome": "LAPISEIRA TECTRIX METALLIC COLORS -57289",
-      "sku": "57289",
+      "nome": "LAPISEIRA TECTRIX METALLIC COLORS -313900",
+      "sku": "313900",
       "precoCusto": 40.57,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/01/51Z-9jWTAWL._AC_SL1000_.png",
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/01/image-2026-11-28T161509.925.png",
       "categorias": [
         "CIS",
         "PAPELARIA"
@@ -12047,7 +12021,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "29 em estoque"
+      "estoqueTexto": "26 em estoque"
     },
     {
       "id": "gsm-15977",
@@ -13997,7 +13971,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "52 em estoque"
+      "estoqueTexto": "51 em estoque"
     },
     {
       "id": "gsm-14739",
@@ -14248,7 +14222,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "87 em estoque"
+      "estoqueTexto": "86 em estoque"
     },
     {
       "id": "gsm-14714",
@@ -14272,7 +14246,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "32 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-14712",
@@ -14296,7 +14270,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "10 em estoque"
     },
     {
       "id": "gsm-14710",
@@ -14332,7 +14306,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "155 em estoque"
+      "estoqueTexto": "154 em estoque"
     },
     {
       "id": "gsm-14707",
@@ -14356,7 +14330,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "146 em estoque"
+      "estoqueTexto": "143 em estoque"
     },
     {
       "id": "gsm-14705",
@@ -14497,7 +14471,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "31 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-14694",
@@ -14654,6 +14628,32 @@
         "FERRAMENTA BMAX"
       ],
       "estoqueTexto": "10 em estoque"
+    },
+    {
+      "id": "gsm-14676",
+      "originalId": 14676,
+      "nome": "VENTILADOR BMAX LED COM CONTROLE BM-F1755",
+      "sku": "BM-1755",
+      "precoCusto": 84.72,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/image_124326.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "31 em estoque"
+    },
+    {
+      "id": "gsm-14675",
+      "originalId": 14675,
+      "nome": "SOPRADOR B-TEK TERMICO 48V BT-DZ63",
+      "sku": "BT-DZ63",
+      "precoCusto": 279.9,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/image-2026-11-11T102758.402.png",
+      "categorias": [
+        "B-TEK",
+        "FERRAMENTA BMAX"
+      ],
+      "estoqueTexto": "1 em estoque"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-11-28T17:41:30.775Z",
-  "brasiliaTime": "28/11/2026, 14:41:30",
+  "executedAt": "2026-11-28T19:46:59.123Z",
+  "brasiliaTime": "28/11/2026, 16:46:59",
   "summary": {
-    "sousaTotal": 132,
+    "sousaTotal": 128,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1137,
-    "gsmNovos": 6,
+    "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1269
+    "totalGeralSincronizado": 1265
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,34 +18,14 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-20986",
-          "nome": "ELECTRIC SCOOTER NY-GT11",
-          "precoCusto": 2190
+          "id": "gsm-14676",
+          "nome": "VENTILADOR BMAX LED COM CONTROLE BM-F1755",
+          "precoCusto": 84.72
         },
         {
-          "id": "gsm-20869",
-          "nome": "BICICLETA ELÉTRICA STARMEGA Q7-A",
-          "precoCusto": 4344.44
-        },
-        {
-          "id": "gsm-20868",
-          "nome": "BICICLETA ELÉTRICA STARMEGA Q7-B",
-          "precoCusto": 4344.44
-        },
-        {
-          "id": "gsm-20866",
-          "nome": "BICICLETA ELÉTRICA STARMEGA Q7-V",
-          "precoCusto": 4344.44
-        },
-        {
-          "id": "gsm-20666",
-          "nome": "BICICLETA ELÉTRICA STARMEGA X8S-P",
-          "precoCusto": 5790
-        },
-        {
-          "id": "gsm-19126",
-          "nome": "CAIXA DE SOM IMENSO IMS-X35A",
-          "precoCusto": 357.11
+          "id": "gsm-14675",
+          "nome": "SOPRADOR B-TEK TERMICO 48V BT-DZ63",
+          "precoCusto": 279.9
         }
       ],
       "precosAlterados": []
