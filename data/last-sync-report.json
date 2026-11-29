@@ -1,27 +1,27 @@
 {
-  "executedAt": "2026-11-29T15:24:54.939Z",
-  "brasiliaTime": "29/11/2026, 12:24:54",
+  "executedAt": "2026-11-29T17:29:19.588Z",
+  "brasiliaTime": "29/11/2026, 14:29:19",
   "summary": {
-    "sousaTotal": 132,
+    "sousaTotal": 129,
     "sousaNovos": 2,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1138,
-    "gsmNovos": 9,
+    "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1270
+    "totalGeralSincronizado": 1267
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1791562282624-yQqe8",
-          "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
-          "preco": 2600
+          "id": "sousa-1780409973124-yQqe8",
+          "nome": "CEL.POCO X8 PRO MAX BRANCO 512GB 12RAM 5G",
+          "preco": 3530
         },
         {
-          "id": "sousa-1790268891614-yQqe8",
-          "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
-          "preco": 2600
+          "id": "sousa-1780409889303-yQqe8",
+          "nome": "CEL.POCO X8 PRO MAX PRETO 512GB 12RAM 5G",
+          "preco": 3530
         }
       ],
       "precosAlterados": []
@@ -29,49 +29,14 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-17823",
-          "nome": "FONTE PEINING 45W PEI-333",
-          "precoCusto": 36.9
+          "id": "gsm-20608",
+          "nome": "CABO DE DADOS RAPIDO 1M TY-5G 9.1A IMENSO IMS-1844",
+          "precoCusto": 6.4
         },
         {
-          "id": "gsm-14674",
-          "nome": "TECLADO BMAX MECANICO BM-T14",
-          "precoCusto": 92.25
-        },
-        {
-          "id": "gsm-14672",
-          "nome": "LUMINARIA BMAX NOTURNA BM-F1430",
-          "precoCusto": 21.18
-        },
-        {
-          "id": "gsm-14671",
-          "nome": "PORTA CONDIMENTOS BMAX BM-F1717",
-          "precoCusto": 17.22
-        },
-        {
-          "id": "gsm-14669",
-          "nome": "MOUSE BMAX BM-616",
-          "precoCusto": 8
-        },
-        {
-          "id": "gsm-14668",
-          "nome": "GARRAFA TERMICA BM-P1982",
-          "precoCusto": 34.9
-        },
-        {
-          "id": "gsm-14667",
-          "nome": "GARRAFA TERMICA BM-P2014",
-          "precoCusto": 43.9
-        },
-        {
-          "id": "gsm-14666",
-          "nome": "GARRAFA TERMICA BM-P1925",
-          "precoCusto": 34.98
-        },
-        {
-          "id": "gsm-14664",
-          "nome": "GARRAFA TERMICA BM-P1970",
-          "precoCusto": 46.9
+          "id": "gsm-18288",
+          "nome": "CARREGADOR USB+TPC IP PEINING PEI-329-4",
+          "precoCusto": 18.45
         }
       ],
       "precosAlterados": []
