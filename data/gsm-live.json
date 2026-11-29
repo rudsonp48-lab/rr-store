@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-11-28T19:46:59.114Z",
+  "syncedAt": "2026-11-29T13:21:09.803Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1137,
   "products": [
@@ -160,7 +160,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "463 em estoque"
+      "estoqueTexto": "459 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -187,7 +187,7 @@
         "CAIXA DE SOM KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-21484",
@@ -367,7 +367,7 @@
       "categorias": [
         "ULTRAMAX"
       ],
-      "estoqueTexto": "3216 em estoque"
+      "estoqueTexto": "3115 em estoque"
     },
     {
       "id": "gsm-21410",
@@ -380,7 +380,7 @@
         "DESTAQUES",
         "ULTRAMAX"
       ],
-      "estoqueTexto": "1632 em estoque"
+      "estoqueTexto": "1627 em estoque"
     },
     {
       "id": "gsm-21407",
@@ -472,7 +472,7 @@
         "CABO E CARREGADOR BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "17 em estoque"
     },
     {
       "id": "gsm-21347",
@@ -498,7 +498,7 @@
         "B-TEK",
         "FERRAMENTA BMAX"
       ],
-      "estoqueTexto": "993 em estoque"
+      "estoqueTexto": "989 em estoque"
     },
     {
       "id": "gsm-21345",
@@ -1064,7 +1064,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "478 em estoque"
+      "estoqueTexto": "468 em estoque"
     },
     {
       "id": "gsm-21222",
@@ -1129,7 +1129,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "15 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-21217",
@@ -1220,7 +1220,7 @@
         "LEHMOX",
         "SUPORTE LEHMOX"
       ],
-      "estoqueTexto": "33 em estoque"
+      "estoqueTexto": "31 em estoque"
     },
     {
       "id": "gsm-21183",
@@ -1272,7 +1272,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "38 em estoque"
+      "estoqueTexto": "36 em estoque"
     },
     {
       "id": "gsm-21175",
@@ -1493,7 +1493,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "97 em estoque"
+      "estoqueTexto": "93 em estoque"
     },
     {
       "id": "gsm-21066",
@@ -1558,7 +1558,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-21060",
@@ -1949,7 +1949,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "17 em estoque"
     },
     {
       "id": "gsm-20960",
@@ -2080,7 +2080,7 @@
         "LEHMOX",
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-20913",
@@ -2093,7 +2093,7 @@
         "LEHMOX",
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
-      "estoqueTexto": "74 em estoque"
+      "estoqueTexto": "72 em estoque"
     },
     {
       "id": "gsm-20912",
@@ -2236,7 +2236,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "158 em estoque"
+      "estoqueTexto": "115 em estoque"
     },
     {
       "id": "gsm-20899",
@@ -2262,7 +2262,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "110 em estoque"
+      "estoqueTexto": "95 em estoque"
     },
     {
       "id": "gsm-20896",
@@ -2275,7 +2275,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "90 em estoque"
+      "estoqueTexto": "75 em estoque"
     },
     {
       "id": "gsm-20872",
@@ -2330,6 +2330,19 @@
       "estoqueTexto": "1 em estoque"
     },
     {
+      "id": "gsm-20868",
+      "originalId": 20868,
+      "nome": "BICICLETA ELÉTRICA STARMEGA Q7-B",
+      "sku": "Q7-B",
+      "precoCusto": 4344.44,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/09/image-2026-09-11T170325.387-2.png",
+      "categorias": [
+        "BICICLETA ELÉTRICA",
+        "STARMEGA"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
       "id": "gsm-20867",
       "originalId": 20867,
       "nome": "BICICLETA ELÉTRICA STARMEGA Q7-G",
@@ -2341,19 +2354,6 @@
         "STARMEGA"
       ],
       "estoqueTexto": "2 em estoque"
-    },
-    {
-      "id": "gsm-20866",
-      "originalId": 20866,
-      "nome": "BICICLETA ELÉTRICA STARMEGA Q7-V",
-      "sku": "Q7-V",
-      "precoCusto": 4344.44,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/09/image-2026-09-11T165837.406.png",
-      "categorias": [
-        "BICICLETA ELÉTRICA",
-        "STARMEGA"
-      ],
-      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20856",
@@ -2391,7 +2391,7 @@
         "FONE LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-20853",
@@ -2534,7 +2534,7 @@
         "BMAX",
         "CABO E CARREGADOR BMAX"
       ],
-      "estoqueTexto": "108 em estoque"
+      "estoqueTexto": "103 em estoque"
     },
     {
       "id": "gsm-20822",
@@ -2703,7 +2703,7 @@
         "CABO E CARREGADOR KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "35 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-20799",
@@ -2742,7 +2742,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "266 em estoque"
+      "estoqueTexto": "256 em estoque"
     },
     {
       "id": "gsm-20691",
@@ -3438,7 +3438,7 @@
       "precoCusto": 20.5,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T124717.455.png",
       "categorias": [],
-      "estoqueTexto": "126 em estoque"
+      "estoqueTexto": "124 em estoque"
     },
     {
       "id": "gsm-20517",
@@ -3594,7 +3594,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "25 em estoque"
+      "estoqueTexto": "24 em estoque"
     },
     {
       "id": "gsm-20504",
@@ -3842,7 +3842,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "26 em estoque"
+      "estoqueTexto": "24 em estoque"
     },
     {
       "id": "gsm-20475",
@@ -4856,7 +4856,7 @@
         "KNUP",
         "SUPORTE KNUP"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "11 em estoque"
     },
     {
       "id": "gsm-20083",
@@ -4947,7 +4947,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "134 em estoque"
+      "estoqueTexto": "131 em estoque"
     },
     {
       "id": "gsm-20073",
@@ -5662,7 +5662,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "78 em estoque"
+      "estoqueTexto": "76 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -5830,7 +5830,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "40 em estoque"
+      "estoqueTexto": "38 em estoque"
     },
     {
       "id": "gsm-19697",
@@ -5973,7 +5973,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "29 em estoque"
+      "estoqueTexto": "28 em estoque"
     },
     {
       "id": "gsm-19310",
@@ -6455,7 +6455,7 @@
         "CAIXA DE SOM IMENSO",
         "IMENSO"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-19103",
@@ -6494,7 +6494,7 @@
         "CABO E CARREGADOR KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "119 em estoque"
+      "estoqueTexto": "115 em estoque"
     },
     {
       "id": "gsm-19059",
@@ -6832,7 +6832,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "47 em estoque"
+      "estoqueTexto": "46 em estoque"
     },
     {
       "id": "gsm-18852",
@@ -7897,7 +7897,7 @@
         "ILUMINAÇÃO PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "9 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-18164",
@@ -7910,7 +7910,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "107 em estoque"
+      "estoqueTexto": "104 em estoque"
     },
     {
       "id": "gsm-18156",
@@ -7972,7 +7972,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "33 em estoque"
+      "estoqueTexto": "31 em estoque"
     },
     {
       "id": "gsm-18112",
@@ -9178,7 +9178,7 @@
         "ELETRO, CASA E COZINHA BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "20 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-17899",
@@ -9558,7 +9558,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "103 em estoque"
+      "estoqueTexto": "97 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -11657,7 +11657,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "20 em estoque"
+      "estoqueTexto": "19 em estoque"
     },
     {
       "id": "gsm-16005",
@@ -12786,7 +12786,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-15847",
@@ -13313,7 +13313,7 @@
         "BAZZE",
         "PAPELARIA"
       ],
-      "estoqueTexto": "38 em estoque"
+      "estoqueTexto": "37 em estoque"
     },
     {
       "id": "gsm-14952",
@@ -13817,7 +13817,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-14751",
@@ -13971,7 +13971,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "51 em estoque"
+      "estoqueTexto": "50 em estoque"
     },
     {
       "id": "gsm-14739",
@@ -14123,7 +14123,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "31 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-14722",
@@ -14342,7 +14342,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "89 em estoque"
+      "estoqueTexto": "88 em estoque"
     },
     {
       "id": "gsm-14704",
@@ -14614,7 +14614,7 @@
         "BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "27 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-14677",

@@ -1,31 +1,47 @@
 {
-  "executedAt": "2026-11-28T19:46:59.123Z",
-  "brasiliaTime": "28/11/2026, 16:46:59",
+  "executedAt": "2026-11-29T13:21:09.810Z",
+  "brasiliaTime": "29/11/2026, 10:21:09",
   "summary": {
-    "sousaTotal": 128,
-    "sousaNovos": 0,
+    "sousaTotal": 131,
+    "sousaNovos": 4,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1137,
-    "gsmNovos": 2,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1265
+    "totalGeralSincronizado": 1268
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1776778304522-yQqe8",
+          "nome": "PENDRIVE 128GB SANDISK ORIGINAL",
+          "preco": 64
+        },
+        {
+          "id": "sousa-1776778136466-yQqe8",
+          "nome": "PENDRIVE 16GB SANDISK ORIGINAL",
+          "preco": 33
+        },
+        {
+          "id": "sousa-1776778191686-yQqe8",
+          "nome": "PENDRIVE 32GB SANDISK ORIGINAL",
+          "preco": 36
+        },
+        {
+          "id": "sousa-1776778241849-yQqe8",
+          "nome": "PENDRIVE 64GB SANDISK ORIGINAL",
+          "preco": 43
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14676",
-          "nome": "VENTILADOR BMAX LED COM CONTROLE BM-F1755",
-          "precoCusto": 84.72
-        },
-        {
-          "id": "gsm-14675",
-          "nome": "SOPRADOR B-TEK TERMICO 48V BT-DZ63",
-          "precoCusto": 279.9
+          "id": "gsm-20868",
+          "nome": "BICICLETA ELÉTRICA STARMEGA Q7-B",
+          "precoCusto": 4344.44
         }
       ],
       "precosAlterados": []
