@@ -1,37 +1,27 @@
 {
-  "executedAt": "2026-11-29T13:21:09.810Z",
-  "brasiliaTime": "29/11/2026, 10:21:09",
+  "executedAt": "2026-11-29T15:24:54.939Z",
+  "brasiliaTime": "29/11/2026, 12:24:54",
   "summary": {
-    "sousaTotal": 131,
-    "sousaNovos": 4,
+    "sousaTotal": 132,
+    "sousaNovos": 2,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1137,
-    "gsmNovos": 1,
+    "gsmTotal": 1138,
+    "gsmNovos": 9,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1268
+    "totalGeralSincronizado": 1270
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1776778304522-yQqe8",
-          "nome": "PENDRIVE 128GB SANDISK ORIGINAL",
-          "preco": 64
+          "id": "sousa-1791562282624-yQqe8",
+          "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
+          "preco": 2600
         },
         {
-          "id": "sousa-1776778136466-yQqe8",
-          "nome": "PENDRIVE 16GB SANDISK ORIGINAL",
-          "preco": 33
-        },
-        {
-          "id": "sousa-1776778191686-yQqe8",
-          "nome": "PENDRIVE 32GB SANDISK ORIGINAL",
-          "preco": 36
-        },
-        {
-          "id": "sousa-1776778241849-yQqe8",
-          "nome": "PENDRIVE 64GB SANDISK ORIGINAL",
-          "preco": 43
+          "id": "sousa-1790268891614-yQqe8",
+          "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
+          "preco": 2600
         }
       ],
       "precosAlterados": []
@@ -39,9 +29,49 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-20868",
-          "nome": "BICICLETA ELÉTRICA STARMEGA Q7-B",
-          "precoCusto": 4344.44
+          "id": "gsm-17823",
+          "nome": "FONTE PEINING 45W PEI-333",
+          "precoCusto": 36.9
+        },
+        {
+          "id": "gsm-14674",
+          "nome": "TECLADO BMAX MECANICO BM-T14",
+          "precoCusto": 92.25
+        },
+        {
+          "id": "gsm-14672",
+          "nome": "LUMINARIA BMAX NOTURNA BM-F1430",
+          "precoCusto": 21.18
+        },
+        {
+          "id": "gsm-14671",
+          "nome": "PORTA CONDIMENTOS BMAX BM-F1717",
+          "precoCusto": 17.22
+        },
+        {
+          "id": "gsm-14669",
+          "nome": "MOUSE BMAX BM-616",
+          "precoCusto": 8
+        },
+        {
+          "id": "gsm-14668",
+          "nome": "GARRAFA TERMICA BM-P1982",
+          "precoCusto": 34.9
+        },
+        {
+          "id": "gsm-14667",
+          "nome": "GARRAFA TERMICA BM-P2014",
+          "precoCusto": 43.9
+        },
+        {
+          "id": "gsm-14666",
+          "nome": "GARRAFA TERMICA BM-P1925",
+          "precoCusto": 34.98
+        },
+        {
+          "id": "gsm-14664",
+          "nome": "GARRAFA TERMICA BM-P1970",
+          "precoCusto": 46.9
         }
       ],
       "precosAlterados": []
