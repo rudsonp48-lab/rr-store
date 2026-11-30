@@ -1,44 +1,38 @@
 {
-  "executedAt": "2026-11-29T17:29:19.588Z",
-  "brasiliaTime": "29/11/2026, 14:29:19",
+  "executedAt": "2026-11-30T02:34:52.170Z",
+  "brasiliaTime": "29/11/2026, 23:34:52",
   "summary": {
-    "sousaTotal": 129,
-    "sousaNovos": 2,
+    "sousaTotal": 132,
+    "sousaNovos": 3,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1138,
-    "gsmNovos": 2,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1267
+    "totalGeralSincronizado": 1270
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1780409973124-yQqe8",
-          "nome": "CEL.POCO X8 PRO MAX BRANCO 512GB 12RAM 5G",
-          "preco": 3530
+          "id": "sousa-1769514750722-yQqe8",
+          "nome": "CEL.POCO C71 PRETO 128GB 4RAM",
+          "preco": 810
         },
         {
-          "id": "sousa-1780409889303-yQqe8",
-          "nome": "CEL.POCO X8 PRO MAX PRETO 512GB 12RAM 5G",
-          "preco": 3530
+          "id": "sousa-1791562282624-yQqe8",
+          "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
+          "preco": 2600
+        },
+        {
+          "id": "sousa-1790268891614-yQqe8",
+          "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
+          "preco": 2600
         }
       ],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-20608",
-          "nome": "CABO DE DADOS RAPIDO 1M TY-5G 9.1A IMENSO IMS-1844",
-          "precoCusto": 6.4
-        },
-        {
-          "id": "gsm-18288",
-          "nome": "CARREGADOR USB+TPC IP PEINING PEI-329-4",
-          "precoCusto": 18.45
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     }
   }

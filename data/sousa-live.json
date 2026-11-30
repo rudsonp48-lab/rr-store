@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-11-29T17:29:13.512Z",
+  "syncedAt": "2026-11-30T02:34:45.896Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 129,
+  "count": 132,
   "products": [
     {
       "link": "/pt-BR/p/cel-honor-play20c-64gb-4ram-gold/1793116095145-yQqe8",
@@ -58,6 +58,24 @@
       "categoriaSousa": "celulares"
     },
     {
+      "link": "/pt-BR/p/cel-poco-c71-preto-128gb-4ram/1769514750722-yQqe8",
+      "nome": "CEL.POCO C71 PRETO 128GB 4RAM",
+      "preco": 810,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD78766C4-5D5B-4E88-8CA1-9968431EAFDD.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1769514750722-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-x8-pro-branco-256gb-8ram-5g/1791562282624-yQqe8",
+      "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1791562282624-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
       "link": "/pt-BR/p/cel-poco-x8-pro-max-branco-512gb-12ram-5g/1780409973124-yQqe8",
       "nome": "CEL.POCO X8 PRO MAX BRANCO 512GB 12RAM 5G",
       "preco": 3530,
@@ -73,6 +91,15 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F7BBEDF85-2877-4E6D-BA76-967B10ED9062.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1780409889303-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-x8-pro-preto-256gb-8ram-5g/1790268891614-yQqe8",
+      "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
+      "preco": 2600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1790268891614-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -1120,6 +1147,15 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
+    },
+    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -1136,15 +1172,6 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
-    },
-    {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/xiaomi-tag-apple-e-android-c-4unidades-um-rastreador-inteligente-bluetooth/1776779344151-yQqe8",
