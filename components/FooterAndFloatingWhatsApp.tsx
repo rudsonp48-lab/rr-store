@@ -194,21 +194,21 @@ export default function FooterAndFloatingWhatsApp({
         </div>
       </footer>
 
-      {/* Balão Flutuante de WhatsApp no Canto Direito (Visível no Celular e no Desktop) */}
-      <div className="hidden md:flex fixed bottom-6 right-6 z-40 items-center">
+      {/* Balão Flutuante de WhatsApp no Canto Direito (Desktop) */}
+      <div className="hidden lg:flex fixed bottom-6 right-6 z-40 items-center">
         <a
           href={buildConsultantWhatsAppUrl(selectedRegion.nome)}
           target="_blank"
           rel="noopener noreferrer"
           onClick={() => trackContact('Botao Flutuante WhatsApp')}
-          className="group relative flex items-center justify-center gap-2 bg-[#10B981] hover:bg-[#059669] text-[#0A0A0A] font-black w-11 h-11 md:w-auto md:h-auto md:px-4 md:py-3.5 rounded-full shadow-[0_8px_22px_rgba(16,185,129,0.5)] hover:shadow-[0_12px_36px_rgba(52,211,153,0.75)] transition-all duration-300 hover:scale-105"
+          className="group relative flex items-center justify-center gap-2 bg-[#10B981] hover:bg-[#059669] text-[#0A0A0A] font-black w-11 h-11 lg:w-auto lg:h-auto lg:px-4 lg:py-3.5 rounded-full shadow-[0_8px_22px_rgba(16,185,129,0.5)] hover:shadow-[0_12px_36px_rgba(52,211,153,0.75)] transition-all duration-300 hover:scale-105"
           aria-label="Falar no WhatsApp da RR Store"
           title="Atendimento Rápido no WhatsApp"
         >
           {/* Anel de Pulse Verde */}
           <span className="absolute -inset-1 rounded-full bg-[#34D399] opacity-35 animate-ping pointer-events-none" />
-          <MessageCircle className="w-5 h-5 md:w-6 md:h-6 fill-[#0A0A0A] text-[#10B981] relative z-10" />
-          <span className="hidden md:inline text-sm tracking-tight relative z-10">
+          <MessageCircle className="w-5 h-5 lg:w-6 lg:h-6 fill-[#0A0A0A] text-[#10B981] relative z-10" />
+          <span className="hidden lg:inline text-sm tracking-tight relative z-10">
             WhatsApp DF
           </span>
         </a>

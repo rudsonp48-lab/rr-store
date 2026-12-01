@@ -190,9 +190,10 @@ export default function MobileStorefront({
   }, [quickFilter, searchQuery]);
 
   return (
-    <div className="md:hidden min-h-screen bg-[#FAF8FE] text-[#1B1130] flex flex-col">
+    <div className="lg:hidden min-h-screen bg-[#FAF8FE] text-[#1B1130] flex flex-col">
       {/* 1. Topo Lavanda Suave com Busca e Avatar/Menu */}
       <header className="bg-gradient-to-b from-[#D7C9F6] via-[#E8DFFA] to-[#FAF8FE] pt-3.5 pb-7 px-4">
+        <div className="max-w-2xl mx-auto w-full">
         <div className="flex items-center gap-2">
           {/* Barra de Busca em Pílula Branca com Borda Refinada */}
           <div className="flex-1 min-w-0 bg-white rounded-full px-3.5 py-2.5 shadow-[0_2px_12px_rgba(45,27,78,0.05)] flex items-center gap-2 border border-[#E4DCF7] focus-within:border-[#7C4DFF] focus-within:ring-2 focus-within:ring-[#7C4DFF]/15 transition-all">
@@ -344,10 +345,12 @@ export default function MobileStorefront({
             )}
           </div>
         )}
+        </div>
       </header>
 
-      {/* 2. Sheet Principal Arredondada ("Novidades" + Pílulas + Grid 2 Colunas) */}
+      {/* 2. Sheet Principal Arredondada ("Novidades" + Pílulas + Grid) */}
       <main className="flex-1 bg-[#FAF8FE] rounded-t-[32px] -mt-3 pt-4 px-4 pb-28">
+        <div className="max-w-2xl mx-auto w-full">
         {/* Cabeçalho da Seção + Ícone 3 Linhas de Menu/Ordenação */}
         <div className="flex items-center justify-between mb-3">
           <div>
@@ -433,7 +436,7 @@ export default function MobileStorefront({
           </div>
         ) : (
           <>
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
               {visibleProducts.map((product) => {
                 const variantConfig = getProductVariantConfig(product, products);
                 const pureName = getPureModelName(product.nome);
@@ -512,6 +515,7 @@ export default function MobileStorefront({
             )}
           </>
         )}
+        </div>
       </main>
 
       {/* 3. Gaveta de Opções / Ordenação / Troca / Comparador / Região */}

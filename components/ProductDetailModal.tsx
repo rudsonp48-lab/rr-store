@@ -204,7 +204,7 @@ export default function ProductDetailModal({
           EXPERIÊNCIA MOBILE EXCLUSIVA (Modelo Lavanda / Apple App)
          ========================================================= */}
       <div
-        className="md:hidden fixed inset-0 z-50 bg-[#FAF8FE] flex flex-col overflow-hidden"
+        className="lg:hidden fixed inset-0 z-50 bg-[#FAF8FE] flex flex-col overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
         <div className="flex-1 overflow-y-auto pb-40">
@@ -461,7 +461,7 @@ export default function ProductDetailModal({
           EXPERIÊNCIA DESKTOP (100% PRESERVADA COMO ESTAVA)
          ========================================================= */}
       <div
-        className="hidden md:flex relative w-full max-w-3xl bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-zinc-200 overflow-hidden max-h-[92vh] flex-col my-auto"
+        className="hidden lg:flex relative w-full max-w-3xl bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-zinc-200 overflow-hidden max-h-[92vh] flex-col my-auto"
         onClick={(e) => e.stopPropagation()}
       >
         {/* Top Header Fixo */}

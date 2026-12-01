@@ -948,8 +948,8 @@ export default function RRStorePage() {
   };
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#FAF8FE] md:bg-[#0A0A0A]">
-      {/* Experiência Mobile Exclusiva (< 768px) */}
+    <div className="min-h-screen flex flex-col bg-[#FAF8FE] lg:bg-[#0A0A0A]">
+      {/* Experiência Mobile Exclusiva (< 1024px) */}
       <MobileStorefront
         products={products}
         filteredProducts={filteredProducts}
@@ -983,8 +983,8 @@ export default function RRStorePage() {
         filterCounts={quickFilterCounts}
       />
 
-      {/* Experiência Desktop Intacta (>= 768px) */}
-      <div className="hidden md:flex md:flex-col flex-1">
+      {/* Experiência PC / Desktop Intacta (>= 1024px) */}
+      <div className="hidden lg:flex lg:flex-col flex-1">
       {/* 2.1 Top Bar & Sticky Header */}
       <TopBarAndHeader
         searchQuery={searchQuery}
@@ -1366,8 +1366,8 @@ export default function RRStorePage() {
         allProducts={products}
       />
 
-      {/* 5. Seções Completas de Conversão & Footer (Desktop Intacto) */}
-      <div className="hidden md:block">
+      {/* 5. Seções Completas de Conversão & Footer (PC / Desktop Intacto) */}
+      <div className="hidden lg:block">
         <TrustAndTestimonials
           selectedRegion={selectedRegion}
           onExploreClick={scrollToCatalog}
@@ -1479,7 +1479,7 @@ export default function RRStorePage() {
 
       {/* Toast de Feedback Visual Rápido ao Adicionar Produto */}
       {toastProduct && !isCartOpen && (
-        <div className="hidden md:flex fixed bottom-20 right-5 z-40 bg-[#121212] text-white border border-[#10B981] rounded-2xl p-4 shadow-2xl max-w-xs items-center gap-3">
+        <div className="hidden lg:flex fixed bottom-20 right-5 z-40 bg-[#121212] text-white border border-[#10B981] rounded-2xl p-4 shadow-2xl max-w-xs items-center gap-3">
           <CheckCircle2 className="w-5 h-5 text-[#34D399] shrink-0" />
           <div className="flex-1 min-w-0">
             <p className="text-xs font-extrabold text-white truncate">

@@ -114,7 +114,7 @@ export default function LiveSocialProofToast() {
       aria-label="Atividades recentes na loja"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
-      className={`fixed bottom-20 md:bottom-6 left-3 sm:left-6 z-40 max-w-[340px] sm:max-w-sm transition-all duration-500 ease-out ${
+      className={`fixed bottom-20 lg:bottom-6 left-3 sm:left-6 z-40 max-w-[340px] sm:max-w-sm transition-all duration-500 ease-out ${
         isVisible
           ? 'opacity-100 translate-y-0 scale-100'
           : 'opacity-0 translate-y-4 scale-95 pointer-events-none'

@@ -32,7 +32,7 @@ export default function MobileFloatingNav({
   return (
     <nav
       aria-label="Menu principal mobile"
-      className="md:hidden fixed bottom-3.5 left-1/2 -translate-x-1/2 z-[60] bg-[#11131D] rounded-full p-1.5 flex items-center gap-3.5 shadow-[0_14px_34px_rgba(17,19,29,0.45)] border border-white/10"
+      className="lg:hidden fixed bottom-3.5 left-1/2 -translate-x-1/2 z-[60] bg-[#11131D] rounded-full p-1.5 flex items-center gap-3.5 shadow-[0_14px_34px_rgba(17,19,29,0.45)] border border-white/10"
     >
       {/* Casinha: Voltar para Página Inicial */}
       <button
