@@ -1,30 +1,159 @@
 {
-  "executedAt": "2026-12-01T13:22:36.799Z",
-  "brasiliaTime": "01/12/2026, 10:22:36",
+  "executedAt": "2026-12-01T19:40:47.275Z",
+  "brasiliaTime": "01/12/2026, 16:40:47",
   "summary": {
-    "sousaTotal": 128,
-    "sousaNovos": 0,
-    "sousaPrecosAlterados": 1,
-    "gsmTotal": 1138,
-    "gsmNovos": 0,
+    "sousaTotal": 142,
+    "sousaNovos": 24,
+    "sousaPrecosAlterados": 0,
+    "gsmTotal": 1139,
+    "gsmNovos": 3,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1266
+    "totalGeralSincronizado": 1281
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
-      "precosAlterados": [
+      "novos": [
         {
-          "id": "sousa-1791562282624-yQqe8",
-          "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
-          "precoAnterior": 2600,
-          "precoNovo": 2650,
-          "diferenca": 50
+          "id": "sousa-1792507862858-yQqe8",
+          "nome": "CEL.A7 PRO AZUL 64GB 4RAM",
+          "preco": 720
+        },
+        {
+          "id": "sousa-1791562517707-yQqe8",
+          "nome": "CEL.A7 PRO PRETO 64GB 4RAM",
+          "preco": 720
+        },
+        {
+          "id": "sousa-1790127076525-yQqe8",
+          "nome": "CEL.NOTE 17 AZUL 256GB 8RAM",
+          "preco": 1500
+        },
+        {
+          "id": "sousa-1789736359239-yQqe8",
+          "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
+          "preco": 1500
+        },
+        {
+          "id": "sousa-1790127235119-yQqe8",
+          "nome": "CEL.NOTE 17 ROXO 256GB 8RAM",
+          "preco": 1500
+        },
+        {
+          "id": "sousa-1796138092182-yQqe8",
+          "nome": "CEL.NOTE 17 VERDE 256GB 8RAM",
+          "preco": 1500
+        },
+        {
+          "id": "sousa-1772555627688-yQqe8",
+          "nome": "CEL.POCO C71 AZUL 128GB 4RAM",
+          "preco": 820
+        },
+        {
+          "id": "sousa-1768578859521-yQqe8",
+          "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
+          "preco": 1140
+        },
+        {
+          "id": "sousa-1778249015449-yQqe8",
+          "nome": "CEL.POCO X8 PRO PRETO 512GBGB 12RAM 5G",
+          "preco": 2850
+        },
+        {
+          "id": "sousa-1796139656373-yQqe8",
+          "nome": "REDMI HEADPHONE NEO XIAOMI",
+          "preco": 250
+        },
+        {
+          "id": "sousa-1796138992312-yQqe8",
+          "nome": "TV STICK ANDROID",
+          "preco": 120
+        },
+        {
+          "id": "sousa-1796138949846-yQqe8",
+          "nome": "REDMI PAD 2 VERDE C/CAPA 256GB 8RAM",
+          "preco": 1550
+        },
+        {
+          "id": "sousa-1723494410115-yQqe8",
+          "nome": "HAYLOU SOLAR PRO VERDE",
+          "preco": 110
+        },
+        {
+          "id": "sousa-1786563294462-yQqe8",
+          "nome": "Realme Watch 5 Preto",
+          "preco": 300
+        },
+        {
+          "id": "sousa-1770127079567-yQqe8",
+          "nome": "REDMI WATCH 5 PRETO",
+          "preco": 460
+        },
+        {
+          "id": "sousa-1796138767389-yQqe8",
+          "nome": "XIAOMI SMART BAND 10 SILVER",
+          "preco": 230
+        },
+        {
+          "id": "sousa-1796139213793-yQqe8",
+          "nome": "JBL GO5 AMARELO",
+          "preco": 240
+        },
+        {
+          "id": "sousa-1772205995714-yQqe8",
+          "nome": "JBL GO5 AZUL",
+          "preco": 240
+        },
+        {
+          "id": "sousa-1796139253166-yQqe8",
+          "nome": "JBL GO5 BRANCO",
+          "preco": 240
+        },
+        {
+          "id": "sousa-1773406437556-yQqe8",
+          "nome": "JBL GO5 CAMUFLADA",
+          "preco": 240
+        },
+        {
+          "id": "sousa-1796139330099-yQqe8",
+          "nome": "JBL GO5 LARANJA",
+          "preco": 240
+        },
+        {
+          "id": "sousa-1772205810646-yQqe8",
+          "nome": "JBL GO5 PRETA",
+          "preco": 240
+        },
+        {
+          "id": "sousa-1773406373013-yQqe8",
+          "nome": "JBL GO5 ROXO",
+          "preco": 240
+        },
+        {
+          "id": "sousa-1783086698902-yQqe8",
+          "nome": "JBL GO5 VERMELHA",
+          "preco": 240
         }
-      ]
+      ],
+      "precosAlterados": []
     },
     "gsm": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "gsm-21480",
+          "nome": "CAIXA DE SOM PORTÁTIL GRASEP D-4141",
+          "precoCusto": 78.99
+        },
+        {
+          "id": "gsm-21477",
+          "nome": "MASSAGEADOR MUSCULAR 4 ESTILOS LEHMOX NY-3397",
+          "precoCusto": 50.55
+        },
+        {
+          "id": "gsm-18099",
+          "nome": "RING LED PORTATIL BMAX BM-L29",
+          "precoCusto": 73.8
+        }
+      ],
       "precosAlterados": []
     }
   }

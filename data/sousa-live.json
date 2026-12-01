@@ -1,8 +1,26 @@
 {
-  "syncedAt": "2026-12-01T13:22:30.641Z",
+  "syncedAt": "2026-12-01T19:40:41.445Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 128,
+  "count": 142,
   "products": [
+    {
+      "link": "/pt-BR/p/cel-a7-pro-azul-64gb-4ram/1792507862858-yQqe8",
+      "nome": "CEL.A7 PRO AZUL 64GB 4RAM",
+      "preco": 720,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1792507862858-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-a7-pro-preto-64gb-4ram/1791562517707-yQqe8",
+      "nome": "CEL.A7 PRO PRETO 64GB 4RAM",
+      "preco": 720,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1791562517707-yQqe8",
+      "categoriaSousa": "celulares"
+    },
     {
       "link": "/pt-BR/p/cel-honor-play20c-64gb-4ram-gold/1793116095145-yQqe8",
       "nome": "CEL.HONOR PLAY20C 64GB 4RAM GOLD",
@@ -31,12 +49,48 @@
       "categoriaSousa": "celulares"
     },
     {
+      "link": "/pt-BR/p/cel-note-17-azul-256gb-8ram/1790127076525-yQqe8",
+      "nome": "CEL.NOTE 17 AZUL 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1790127076525-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-17-preto-256gb-8ram/1789736359239-yQqe8",
+      "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1789736359239-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
       "link": "/pt-BR/p/cel-note-17-pro-5g-preto-256gb-8ram/1791309655443-yQqe8",
       "nome": "CEL.NOTE 17 PRO 5G PRETO 256GB 8RAM",
       "preco": 2150,
       "imagem": "",
       "esgotado": false,
       "id": "sousa-1791309655443-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-17-roxo-256gb-8ram/1790127235119-yQqe8",
+      "nome": "CEL.NOTE 17 ROXO 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1790127235119-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-17-verde-256gb-8ram/1796138092182-yQqe8",
+      "nome": "CEL.NOTE 17 VERDE 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1796138092182-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -58,21 +112,30 @@
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-c71-preto-128gb-4ram/1769514750722-yQqe8",
-      "nome": "CEL.POCO C71 PRETO 128GB 4RAM",
-      "preco": 810,
+      "link": "/pt-BR/p/cel-poco-c71-azul-128gb-4ram/1772555627688-yQqe8",
+      "nome": "CEL.POCO C71 AZUL 128GB 4RAM",
+      "preco": 820,
       "imagem": "",
       "esgotado": false,
-      "id": "sousa-1769514750722-yQqe8",
+      "id": "sousa-1772555627688-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-x8-pro-branco-256gb-8ram-5g/1791562282624-yQqe8",
-      "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
-      "preco": 2650,
+      "link": "/pt-BR/p/cel-poco-c85-preto-256gb-8ram/1768578859521-yQqe8",
+      "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
+      "preco": 1140,
       "imagem": "",
       "esgotado": false,
-      "id": "sousa-1791562282624-yQqe8",
+      "id": "sousa-1768578859521-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-x8-pro-preto-512gbgb-12ram-5g/1778249015449-yQqe8",
+      "nome": "CEL.POCO X8 PRO PRETO 512GBGB 12RAM 5G",
+      "preco": 2850,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1778249015449-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -109,15 +172,6 @@
       "imagem": "",
       "esgotado": false,
       "id": "sousa-1771431200659-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-xiaomi-17t-preto-512gb-12ram/1787665411540-yQqe8",
-      "nome": "CEL.XIAOMI 17T PRETO 512GB 12RAM",
-      "preco": 3650,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1787665411540-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -184,15 +238,6 @@
       "categoriaSousa": "gamer"
     },
     {
-      "link": "/pt-BR/p/controle-xbox-preto-carbon-black/1728486715038-yQqe8",
-      "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
-      "preco": 320,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1728486715038-yQqe8",
-      "categoriaSousa": "gamer"
-    },
-    {
       "link": "/pt-BR/p/fone-bluetooth-philips-tah2209bt/1780587432237-yQqe8",
       "nome": "Fone Bluetooth Philips TAH2209BT",
       "preco": 105,
@@ -226,15 +271,6 @@
       "imagem": "",
       "esgotado": false,
       "id": "sousa-1793543489459-yQqe8",
-      "categoriaSousa": "fones"
-    },
-    {
-      "link": "/pt-BR/p/jbl-tune-530bt-preto/1772557471090-yQqe8",
-      "nome": "JBL TUNE 530BT PRETO",
-      "preco": 170,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1772557471090-yQqe8",
       "categoriaSousa": "fones"
     },
     {
@@ -280,6 +316,15 @@
       "imagem": "",
       "esgotado": false,
       "id": "sousa-1782832234308-yQqe8",
+      "categoriaSousa": "fones"
+    },
+    {
+      "link": "/pt-BR/p/redmi-headphone-neo-xiaomi/1796139656373-yQqe8",
+      "nome": "REDMI HEADPHONE NEO XIAOMI",
+      "preco": 250,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1796139656373-yQqe8",
       "categoriaSousa": "fones"
     },
     {
@@ -373,6 +418,15 @@
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
+      "link": "/pt-BR/p/tv-stick-android/1796138992312-yQqe8",
+      "nome": "TV STICK ANDROID",
+      "preco": 120,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1796138992312-yQqe8",
+      "categoriaSousa": "aparelhos-para-tv"
+    },
+    {
       "link": "/pt-BR/p/tv-stick-tomate/1781616044371-yQqe8",
       "nome": "TV STICK tomate",
       "preco": 145,
@@ -416,60 +470,6 @@
       "esgotado": false,
       "id": "sousa-1725373202955-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
-    },
-    {
-      "link": "/pt-BR/p/redmi-pad-2-gray-c-capa-256gb-8ram/1795545721127-yQqe8",
-      "nome": "REDMI PAD 2 GRAY C/CAPA 256GB 8RAM",
-      "preco": 1550,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1795545721127-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/redmi-pad-2-pro-roxo-256gb-8ram/1793978740202-yQqe8",
-      "nome": "REDMI PAD 2 PRO ROXO 256GB 8RAM",
-      "preco": 1730,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1793978740202-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
-      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
-      "preco": 850,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1793979913791-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/tab-honor-pad-x8a-gray-128gb-4ram-com-capa-tela-11/1795013177342-yQqe8",
-      "nome": "TAB.HONOR PAD X8a GRAY 128GB 4RAM COM CAPA TELA 11",
-      "preco": 1080,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1795013177342-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/tab-poco-pad-c1-azul-128gb-6ram/1793113977220-yQqe8",
-      "nome": "TAB.POCO PAD C1 AZUL 128GB 6RAM",
-      "preco": 1120,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1793113977220-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/tab-poco-pad-c1-gray-128gb-6ram/1793114100828-yQqe8",
-      "nome": "TAB.POCO PAD C1 GRAY 128GB 6RAM",
-      "preco": 1120,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1793114100828-yQqe8",
-      "categoriaSousa": "tabletes"
     },
     {
       "link": "/pt-BR/p/cabo-fortrek-usbc-to-usbc-2m-3a-u222-black-edition/1764877669056-yQqe8",
@@ -688,6 +688,60 @@
       "categoriaSousa": "fortrek"
     },
     {
+      "link": "/pt-BR/p/redmi-pad-2-gray-c-capa-256gb-8ram/1795545721127-yQqe8",
+      "nome": "REDMI PAD 2 GRAY C/CAPA 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1795545721127-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/redmi-pad-2-verde-c-capa-256gb-8ram/1796138949846-yQqe8",
+      "nome": "REDMI PAD 2 VERDE C/CAPA 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1796138949846-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
+      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
+      "preco": 850,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1793979913791-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/tab-honor-pad-x8a-gray-128gb-4ram-com-capa-tela-11/1795013177342-yQqe8",
+      "nome": "TAB.HONOR PAD X8a GRAY 128GB 4RAM COM CAPA TELA 11",
+      "preco": 1080,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1795013177342-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/tab-poco-pad-c1-azul-128gb-6ram/1793113977220-yQqe8",
+      "nome": "TAB.POCO PAD C1 AZUL 128GB 6RAM",
+      "preco": 1120,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1793113977220-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/tab-poco-pad-c1-gray-128gb-6ram/1793114100828-yQqe8",
+      "nome": "TAB.POCO PAD C1 GRAY 128GB 6RAM",
+      "preco": 1120,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1793114100828-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
       "link": "/pt-BR/p/amazfit-active-2-premium-quadrado-square/1772809438913-yQqe8",
       "nome": "AMAZFIT ACTIVE 2 PREMIUM QUADRADO (SQUARE)",
       "preco": 630,
@@ -805,6 +859,15 @@
       "categoriaSousa": "relogio"
     },
     {
+      "link": "/pt-BR/p/haylou-solar-pro-verde/1723494410115-yQqe8",
+      "nome": "HAYLOU SOLAR PRO VERDE",
+      "preco": 110,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1723494410115-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
       "link": "/pt-BR/p/haylou-vibe-preto/1777050913498-yQqe8",
       "nome": "HAYLOU VIBE PRETO",
       "preco": 175,
@@ -829,6 +892,24 @@
       "imagem": "",
       "esgotado": false,
       "id": "sousa-1795791070579-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
+      "link": "/pt-BR/p/realme-watch-5-preto/1786563294462-yQqe8",
+      "nome": "Realme Watch 5 Preto",
+      "preco": 300,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1786563294462-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
+      "link": "/pt-BR/p/redmi-watch-5-preto/1770127079567-yQqe8",
+      "nome": "REDMI WATCH 5 PRETO",
+      "preco": 460,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1770127079567-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
@@ -868,6 +949,15 @@
       "categoriaSousa": "relogio"
     },
     {
+      "link": "/pt-BR/p/xiaomi-smart-band-10-silver/1796138767389-yQqe8",
+      "nome": "XIAOMI SMART BAND 10 SILVER",
+      "preco": 230,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1796138767389-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
       "link": "/pt-BR/p/case-gaveta-ssd-nvme/1785864842873-yQqe8",
       "nome": "Case gaveta ssd nvme",
       "preco": 48,
@@ -904,12 +994,75 @@
       "categoriaSousa": "jbl"
     },
     {
-      "link": "/pt-BR/p/jbl-clip-5-preta/1775586078266-yQqe8",
-      "nome": "Jbl CLIP 5 PRETA",
-      "preco": 265,
+      "link": "/pt-BR/p/jbl-go5-amarelo/1796139213793-yQqe8",
+      "nome": "JBL GO5 AMARELO",
+      "preco": 240,
       "imagem": "",
       "esgotado": false,
-      "id": "sousa-1775586078266-yQqe8",
+      "id": "sousa-1796139213793-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-go5-azul/1772205995714-yQqe8",
+      "nome": "JBL GO5 AZUL",
+      "preco": 240,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1772205995714-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-go5-branco/1796139253166-yQqe8",
+      "nome": "JBL GO5 BRANCO",
+      "preco": 240,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1796139253166-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-go5-camuflada/1773406437556-yQqe8",
+      "nome": "JBL GO5 CAMUFLADA",
+      "preco": 240,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1773406437556-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-go5-laranja/1796139330099-yQqe8",
+      "nome": "JBL GO5 LARANJA",
+      "preco": 240,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1796139330099-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-go5-preta/1772205810646-yQqe8",
+      "nome": "JBL GO5 PRETA",
+      "preco": 240,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1772205810646-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-go5-roxo/1773406373013-yQqe8",
+      "nome": "JBL GO5 ROXO",
+      "preco": 240,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1773406373013-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
+      "link": "/pt-BR/p/jbl-go5-vermelha/1783086698902-yQqe8",
+      "nome": "JBL GO5 VERMELHA",
+      "preco": 240,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1783086698902-yQqe8",
       "categoriaSousa": "jbl"
     },
     {
@@ -949,6 +1102,15 @@
       "categoriaSousa": "jbl"
     },
     {
+      "link": "/pt-BR/p/jbl-tune-530bt-preto/1772557471090-yQqe8",
+      "nome": "JBL TUNE 530BT PRETO",
+      "preco": 170,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1772557471090-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
       "link": "/pt-BR/p/microfone-jbl-wireless/1785424390627-yQqe8",
       "nome": "MICROFONE JBL WIRELESS",
       "preco": 460,
@@ -956,42 +1118,6 @@
       "esgotado": false,
       "id": "sousa-1785424390627-yQqe8",
       "categoriaSousa": "jbl"
-    },
-    {
-      "link": "/pt-BR/p/memoria-128gb-micro-sandisk-ultra/1775831064751-yQqe8",
-      "nome": "MEMÓRIA 128GB MICRO SANDISK ULTRA",
-      "preco": 120,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1775831064751-yQqe8",
-      "categoriaSousa": "memorias"
-    },
-    {
-      "link": "/pt-BR/p/memoria-16gb-micro-sandisk-ultra/1791300741165-yQqe8",
-      "nome": "MEMÓRIA 16GB MICRO SANDISK ULTRA",
-      "preco": 58,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1791300741165-yQqe8",
-      "categoriaSousa": "memorias"
-    },
-    {
-      "link": "/pt-BR/p/memoria-32gb-micro-sandisk-ultra/1729275149803-yQqe8",
-      "nome": "MEMÓRIA 32GB MICRO SANDISK ULTRA",
-      "preco": 66,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1729275149803-yQqe8",
-      "categoriaSousa": "memorias"
-    },
-    {
-      "link": "/pt-BR/p/memoria-64gb-micro-sd-sandisk-ultra/1775830922132-yQqe8",
-      "nome": "MEMÓRIA 64GB MICRO SD SANDISK ULTRA",
-      "preco": 85,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1775830922132-yQqe8",
-      "categoriaSousa": "memorias"
     },
     {
       "link": "/pt-BR/p/fonte-20w-apple-original-anatel/1723502000706-yQqe8",
