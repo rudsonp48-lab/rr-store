@@ -1,35 +1,27 @@
 {
-  "executedAt": "2026-11-30T02:34:52.170Z",
-  "brasiliaTime": "29/11/2026, 23:34:52",
+  "executedAt": "2026-12-01T13:22:36.799Z",
+  "brasiliaTime": "01/12/2026, 10:22:36",
   "summary": {
-    "sousaTotal": 132,
-    "sousaNovos": 3,
-    "sousaPrecosAlterados": 0,
+    "sousaTotal": 128,
+    "sousaNovos": 0,
+    "sousaPrecosAlterados": 1,
     "gsmTotal": 1138,
     "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1270
+    "totalGeralSincronizado": 1266
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1769514750722-yQqe8",
-          "nome": "CEL.POCO C71 PRETO 128GB 4RAM",
-          "preco": 810
-        },
+      "novos": [],
+      "precosAlterados": [
         {
           "id": "sousa-1791562282624-yQqe8",
           "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
-          "preco": 2600
-        },
-        {
-          "id": "sousa-1790268891614-yQqe8",
-          "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
-          "preco": 2600
+          "precoAnterior": 2600,
+          "precoNovo": 2650,
+          "diferenca": 50
         }
-      ],
-      "precosAlterados": []
+      ]
     },
     "gsm": {
       "novos": [],
