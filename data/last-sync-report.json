@@ -1,137 +1,37 @@
 {
-  "executedAt": "2026-12-01T19:40:47.275Z",
-  "brasiliaTime": "01/12/2026, 16:40:47",
+  "executedAt": "2026-12-02T13:33:25.570Z",
+  "brasiliaTime": "02/12/2026, 10:33:25",
   "summary": {
-    "sousaTotal": 142,
-    "sousaNovos": 24,
+    "sousaTotal": 144,
+    "sousaNovos": 4,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1139,
-    "gsmNovos": 3,
-    "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1281
+    "gsmTotal": 1122,
+    "gsmNovos": 7,
+    "gsmPrecosAlterados": 1,
+    "totalGeralSincronizado": 1266
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1792507862858-yQqe8",
-          "nome": "CEL.A7 PRO AZUL 64GB 4RAM",
-          "preco": 720
-        },
-        {
-          "id": "sousa-1791562517707-yQqe8",
-          "nome": "CEL.A7 PRO PRETO 64GB 4RAM",
-          "preco": 720
-        },
-        {
-          "id": "sousa-1790127076525-yQqe8",
-          "nome": "CEL.NOTE 17 AZUL 256GB 8RAM",
-          "preco": 1500
-        },
-        {
-          "id": "sousa-1789736359239-yQqe8",
-          "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
-          "preco": 1500
-        },
-        {
-          "id": "sousa-1790127235119-yQqe8",
-          "nome": "CEL.NOTE 17 ROXO 256GB 8RAM",
-          "preco": 1500
-        },
-        {
-          "id": "sousa-1796138092182-yQqe8",
-          "nome": "CEL.NOTE 17 VERDE 256GB 8RAM",
-          "preco": 1500
-        },
-        {
-          "id": "sousa-1772555627688-yQqe8",
-          "nome": "CEL.POCO C71 AZUL 128GB 4RAM",
-          "preco": 820
-        },
-        {
-          "id": "sousa-1768578859521-yQqe8",
-          "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
-          "preco": 1140
-        },
-        {
-          "id": "sousa-1778249015449-yQqe8",
-          "nome": "CEL.POCO X8 PRO PRETO 512GBGB 12RAM 5G",
-          "preco": 2850
-        },
-        {
-          "id": "sousa-1796139656373-yQqe8",
-          "nome": "REDMI HEADPHONE NEO XIAOMI",
-          "preco": 250
-        },
-        {
-          "id": "sousa-1796138992312-yQqe8",
-          "nome": "TV STICK ANDROID",
+          "id": "sousa-1775831064751-yQqe8",
+          "nome": "MEMÓRIA 128GB MICRO SANDISK ULTRA",
           "preco": 120
         },
         {
-          "id": "sousa-1796138949846-yQqe8",
-          "nome": "REDMI PAD 2 VERDE C/CAPA 256GB 8RAM",
-          "preco": 1550
+          "id": "sousa-1791300741165-yQqe8",
+          "nome": "MEMÓRIA 16GB MICRO SANDISK ULTRA",
+          "preco": 58
         },
         {
-          "id": "sousa-1723494410115-yQqe8",
-          "nome": "HAYLOU SOLAR PRO VERDE",
-          "preco": 110
+          "id": "sousa-1729275149803-yQqe8",
+          "nome": "MEMÓRIA 32GB MICRO SANDISK ULTRA",
+          "preco": 66
         },
         {
-          "id": "sousa-1786563294462-yQqe8",
-          "nome": "Realme Watch 5 Preto",
-          "preco": 300
-        },
-        {
-          "id": "sousa-1770127079567-yQqe8",
-          "nome": "REDMI WATCH 5 PRETO",
-          "preco": 460
-        },
-        {
-          "id": "sousa-1796138767389-yQqe8",
-          "nome": "XIAOMI SMART BAND 10 SILVER",
-          "preco": 230
-        },
-        {
-          "id": "sousa-1796139213793-yQqe8",
-          "nome": "JBL GO5 AMARELO",
-          "preco": 240
-        },
-        {
-          "id": "sousa-1772205995714-yQqe8",
-          "nome": "JBL GO5 AZUL",
-          "preco": 240
-        },
-        {
-          "id": "sousa-1796139253166-yQqe8",
-          "nome": "JBL GO5 BRANCO",
-          "preco": 240
-        },
-        {
-          "id": "sousa-1773406437556-yQqe8",
-          "nome": "JBL GO5 CAMUFLADA",
-          "preco": 240
-        },
-        {
-          "id": "sousa-1796139330099-yQqe8",
-          "nome": "JBL GO5 LARANJA",
-          "preco": 240
-        },
-        {
-          "id": "sousa-1772205810646-yQqe8",
-          "nome": "JBL GO5 PRETA",
-          "preco": 240
-        },
-        {
-          "id": "sousa-1773406373013-yQqe8",
-          "nome": "JBL GO5 ROXO",
-          "preco": 240
-        },
-        {
-          "id": "sousa-1783086698902-yQqe8",
-          "nome": "JBL GO5 VERMELHA",
-          "preco": 240
+          "id": "sousa-1775830922132-yQqe8",
+          "nome": "MEMÓRIA 64GB MICRO SD SANDISK ULTRA",
+          "preco": 85
         }
       ],
       "precosAlterados": []
@@ -139,22 +39,50 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21480",
-          "nome": "CAIXA DE SOM PORTÁTIL GRASEP D-4141",
-          "precoCusto": 78.99
+          "id": "gsm-21069",
+          "nome": "POWER BANK PEINING INDUCAO 10000MAH WUP-1015",
+          "precoCusto": 129.15
         },
         {
-          "id": "gsm-21477",
-          "nome": "MASSAGEADOR MUSCULAR 4 ESTILOS LEHMOX NY-3397",
-          "precoCusto": 50.55
+          "id": "gsm-20977",
+          "nome": "SUPORTE RETRATIL PARA CARRO PEINING PEI-PH53",
+          "precoCusto": 15.99
         },
         {
-          "id": "gsm-18099",
-          "nome": "RING LED PORTATIL BMAX BM-L29",
-          "precoCusto": 73.8
+          "id": "gsm-20975",
+          "nome": "SUPORTE RETRATIL PARA CARRO PEINING PEI-PH51",
+          "precoCusto": 17.22
+        },
+        {
+          "id": "gsm-20686",
+          "nome": "FONE DE OUVIDO KINGO TYPE C -S40 PRETO",
+          "precoCusto": 8.89
+        },
+        {
+          "id": "gsm-19699",
+          "nome": "FONE DE OUVIDO SEM FIO PEINING PEI-P9A",
+          "precoCusto": 65.19
+        },
+        {
+          "id": "gsm-19203",
+          "nome": "CARREGADOR PEINING TYPE C PEI-218-3",
+          "precoCusto": 11.69
+        },
+        {
+          "id": "gsm-17600",
+          "nome": "FONE PEINING PEI-P9006",
+          "precoCusto": 51.66
         }
       ],
-      "precosAlterados": []
+      "precosAlterados": [
+        {
+          "id": "gsm-20687",
+          "nome": "FONE DE OUVIDO KINGO TYPE C -S40 BRANCO",
+          "precoAnterior": 9.56,
+          "precoNovo": 8.89,
+          "diferenca": -0.67
+        }
+      ]
     }
   }
 }
