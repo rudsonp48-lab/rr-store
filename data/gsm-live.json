@@ -1,8 +1,34 @@
 {
-  "syncedAt": "2026-12-02T13:33:25.541Z",
+  "syncedAt": "2026-12-02T15:40:26.641Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1122,
+  "count": 1124,
   "products": [
+    {
+      "id": "gsm-21546",
+      "originalId": 21546,
+      "nome": "HDMI KINGO PVC 1.5M (4K UHD) &#8211; PRETO",
+      "sku": "HDMI PVC 1.5M",
+      "precoCusto": 5.73,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-02T104429.379.png",
+      "categorias": [
+        "CABO E CARREGADOR PEINING",
+        "PEINING"
+      ],
+      "estoqueTexto": "120 em estoque"
+    },
+    {
+      "id": "gsm-21545",
+      "originalId": 21545,
+      "nome": "HDMI KINGO PVC 2.0M (4K UHD) &#8211; PRETO",
+      "sku": "HDMI PVC 2.0M",
+      "precoCusto": 6.69,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-02T114324.558.png",
+      "categorias": [
+        "CABO E CARREGADOR KINGO",
+        "KINGO"
+      ],
+      "estoqueTexto": "95 em estoque"
+    },
     {
       "id": "gsm-21498",
       "originalId": 21498,
@@ -40,7 +66,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "11 em estoque"
     },
     {
       "id": "gsm-21495",
@@ -118,7 +144,7 @@
         "ELETRO, CASA E COZINHA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "299 em estoque"
+      "estoqueTexto": "294 em estoque"
     },
     {
       "id": "gsm-21489",
@@ -160,7 +186,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "457 em estoque"
+      "estoqueTexto": "456 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -174,7 +200,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "966 em estoque"
+      "estoqueTexto": "963 em estoque"
     },
     {
       "id": "gsm-21484",
@@ -304,7 +330,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "17 em estoque"
     },
     {
       "id": "gsm-21423",
@@ -380,7 +406,7 @@
       "categorias": [
         "ULTRAMAX"
       ],
-      "estoqueTexto": "2693 em estoque"
+      "estoqueTexto": "2672 em estoque"
     },
     {
       "id": "gsm-21410",
@@ -1272,7 +1298,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "14 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-21175",
@@ -1766,7 +1792,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-20983",
@@ -2106,7 +2132,7 @@
         "LEHMOX",
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-20913",
@@ -2236,7 +2262,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "97 em estoque"
+      "estoqueTexto": "90 em estoque"
     },
     {
       "id": "gsm-20902",
@@ -2262,7 +2288,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "479 em estoque"
+      "estoqueTexto": "431 em estoque"
     },
     {
       "id": "gsm-20899",
@@ -2560,7 +2586,7 @@
         "BMAX",
         "CABO E CARREGADOR BMAX"
       ],
-      "estoqueTexto": "100 em estoque"
+      "estoqueTexto": "99 em estoque"
     },
     {
       "id": "gsm-20822",
@@ -3711,7 +3737,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "17 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-20498",
@@ -4393,7 +4419,7 @@
         "FAM",
         "INDUÇÃO FAM"
       ],
-      "estoqueTexto": "26 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-20331",
@@ -5094,7 +5120,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "223 em estoque"
+      "estoqueTexto": "215 em estoque"
     },
     {
       "id": "gsm-20061",
@@ -7277,19 +7303,6 @@
       "estoqueTexto": "179 em estoque"
     },
     {
-      "id": "gsm-18288",
-      "originalId": 18288,
-      "nome": "CARREGADOR USB+TPC IP PEINING PEI-329-4",
-      "sku": "PEI-329-4",
-      "precoCusto": 18.45,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/site-2026-04-04t091954-527-1bd6fde7eb5adc9b9217753052858230-1024-1024.png",
-      "categorias": [
-        "CABO E CARREGADOR PEINING",
-        "PEINING"
-      ],
-      "estoqueTexto": "4 em estoque"
-    },
-    {
       "id": "gsm-18284",
       "originalId": 18284,
       "nome": "CABO PEINING TYPE C/TYPE C PEI-J130-5",
@@ -7922,7 +7935,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "114 em estoque"
+      "estoqueTexto": "92 em estoque"
     },
     {
       "id": "gsm-18156",
@@ -9570,7 +9583,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "156 em estoque"
+      "estoqueTexto": "146 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -9635,7 +9648,7 @@
         "FONE LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "90 em estoque"
+      "estoqueTexto": "86 em estoque"
     },
     {
       "id": "gsm-17819",
@@ -9648,7 +9661,7 @@
         "INFORMÁTICA KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "24 em estoque"
+      "estoqueTexto": "22 em estoque"
     },
     {
       "id": "gsm-17814",
@@ -9829,7 +9842,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "100 em estoque"
+      "estoqueTexto": "99 em estoque"
     },
     {
       "id": "gsm-17595",
@@ -10184,7 +10197,7 @@
       "categorias": [
         "LEHMOX"
       ],
-      "estoqueTexto": "954 em estoque"
+      "estoqueTexto": "949 em estoque"
     },
     {
       "id": "gsm-17546",
@@ -10597,7 +10610,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "102 em estoque"
+      "estoqueTexto": "99 em estoque"
     },
     {
       "id": "gsm-17140",
@@ -10844,7 +10857,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "94 em estoque"
+      "estoqueTexto": "92 em estoque"
     },
     {
       "id": "gsm-16873",
@@ -11297,7 +11310,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "31 em estoque"
+      "estoqueTexto": "32 em estoque"
     },
     {
       "id": "gsm-16430",
@@ -13248,6 +13261,18 @@
         "IMENSO"
       ],
       "estoqueTexto": "8 em estoque"
+    },
+    {
+      "id": "gsm-15130",
+      "originalId": 15130,
+      "nome": "RESMA PAPEL REPORT",
+      "sku": "",
+      "precoCusto": 28.65,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_993965-MLA95937214629_102025-O.png",
+      "categorias": [
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "559 em estoque"
     },
     {
       "id": "gsm-15109",
