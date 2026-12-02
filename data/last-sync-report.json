@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-02T17:45:15.191Z",
-  "brasiliaTime": "02/12/2026, 14:45:15",
+  "executedAt": "2026-12-02T20:05:04.746Z",
+  "brasiliaTime": "02/12/2026, 17:05:04",
   "summary": {
-    "sousaTotal": 142,
+    "sousaTotal": 140,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1132,
-    "gsmNovos": 10,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1274
+    "totalGeralSincronizado": 1272
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -16,58 +16,7 @@
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-21544",
-          "nome": "HDMI KINGO PVC 3.0M (4K UHD) &#8211; PRETO",
-          "precoCusto": 7.65
-        },
-        {
-          "id": "gsm-21543",
-          "nome": "CARREGADOR PEINING TPC 35W TPC/IP PEI-PD086-4",
-          "precoCusto": 36.9
-        },
-        {
-          "id": "gsm-21542",
-          "nome": "HEADSET PEINING GAMER 2EM1 PEI-GM023",
-          "precoCusto": 142.68
-        },
-        {
-          "id": "gsm-21541",
-          "nome": "MOUSE PEINING SEM FIO PEI-ME02",
-          "precoCusto": 20.91
-        },
-        {
-          "id": "gsm-21539",
-          "nome": "MOCHILA PEINING NOTEBOOK PEI-BAG10",
-          "precoCusto": 83.64
-        },
-        {
-          "id": "gsm-21538",
-          "nome": "ANTERNA PEINING DIGITAL INT/EXT &#8211; HDTV WU-3005",
-          "precoCusto": 13.53
-        },
-        {
-          "id": "gsm-21537",
-          "nome": "POWER BANK PEINING 10000MAH WUP-1038",
-          "precoCusto": 55.35
-        },
-        {
-          "id": "gsm-21536",
-          "nome": "CARREGADOR PEINING TPC 35W TPC/TPC PEI-PD086-5",
-          "precoCusto": 36.9
-        },
-        {
-          "id": "gsm-21535",
-          "nome": "POWER BANK PEINING 20000MAH WUP-1040",
-          "precoCusto": 73.8
-        },
-        {
-          "id": "gsm-20171",
-          "nome": "CARREGADOR TPC 35w PEINING PEI-XC002",
-          "precoCusto": 20.24
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     }
   }
