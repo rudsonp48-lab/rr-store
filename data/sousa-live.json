@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-02T15:40:20.107Z",
+  "syncedAt": "2026-12-02T17:45:09.279Z",
   "source": "https://sousagamestecnologia.kyte.site",
   "count": 142,
   "products": [
@@ -1237,15 +1237,6 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
-    },
-    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -1262,6 +1253,15 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
+    },
+    {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/xiaomi-tag-apple-e-android-c-4unidades-um-rastreador-inteligente-bluetooth/1776779344151-yQqe8",
