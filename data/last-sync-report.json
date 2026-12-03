@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-03T15:38:43.695Z",
-  "brasiliaTime": "03/12/2026, 12:38:43",
+  "executedAt": "2026-12-03T17:48:22.267Z",
+  "brasiliaTime": "03/12/2026, 14:48:22",
   "summary": {
-    "sousaTotal": 139,
+    "sousaTotal": 138,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1134,
     "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1273
+    "totalGeralSincronizado": 1272
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,14 +18,14 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21531",
-          "nome": "SUPORTE PEINING MAGNETICO PARA CARRO PEI-PH54",
-          "precoCusto": 41.82
+          "id": "gsm-14695",
+          "nome": "BLOCO ADESIVO MAXPRINT NEON PEQUENO 741705",
+          "precoCusto": 2.92
         },
         {
-          "id": "gsm-21530",
-          "nome": "SUPORTE PEINING VEICULAR PEI-PH59",
-          "precoCusto": 79.95
+          "id": "gsm-14694",
+          "nome": "BLOCO ADESIVO MAXPRINT NEON MEDIO AMARELO 743344",
+          "precoCusto": 2.71
         }
       ],
       "precosAlterados": []
