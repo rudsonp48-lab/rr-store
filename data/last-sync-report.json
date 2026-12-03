@@ -1,32 +1,31 @@
 {
-  "executedAt": "2026-12-03T13:06:18.825Z",
-  "brasiliaTime": "03/12/2026, 10:06:18",
+  "executedAt": "2026-12-03T15:38:43.695Z",
+  "brasiliaTime": "03/12/2026, 12:38:43",
   "summary": {
     "sousaTotal": 139,
-    "sousaNovos": 1,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1132,
-    "gsmNovos": 1,
+    "gsmTotal": 1134,
+    "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1271
+    "totalGeralSincronizado": 1273
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1755875180148-yQqe8",
-          "nome": "HEADSET 7.1 FORTREK WISE PT",
-          "preco": 115
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14696",
-          "nome": "BLOCO ADESIVO MAXPRINT GRANDE PASTEL 74000011",
-          "precoCusto": 6.75
+          "id": "gsm-21531",
+          "nome": "SUPORTE PEINING MAGNETICO PARA CARRO PEI-PH54",
+          "precoCusto": 41.82
+        },
+        {
+          "id": "gsm-21530",
+          "nome": "SUPORTE PEINING VEICULAR PEI-PH59",
+          "precoCusto": 79.95
         }
       ],
       "precosAlterados": []
