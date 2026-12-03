@@ -1,31 +1,37 @@
 {
-  "executedAt": "2026-12-03T17:48:22.267Z",
-  "brasiliaTime": "03/12/2026, 14:48:22",
+  "executedAt": "2026-12-03T19:53:46.016Z",
+  "brasiliaTime": "03/12/2026, 16:53:46",
   "summary": {
-    "sousaTotal": 138,
-    "sousaNovos": 0,
+    "sousaTotal": 139,
+    "sousaNovos": 2,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1134,
-    "gsmNovos": 2,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1272
+    "totalGeralSincronizado": 1273
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1768506102878-yQqe8",
+          "nome": "CEL.SAMSUNG GALAXY A07 4GB 128GB PRETO",
+          "preco": 780
+        },
+        {
+          "id": "sousa-1780604222381-yQqe8",
+          "nome": "CABO HDMI 1.5M 4K 2.0 FORTREK HD201",
+          "preco": 10
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14695",
-          "nome": "BLOCO ADESIVO MAXPRINT NEON PEQUENO 741705",
-          "precoCusto": 2.92
-        },
-        {
-          "id": "gsm-14694",
-          "nome": "BLOCO ADESIVO MAXPRINT NEON MEDIO AMARELO 743344",
-          "precoCusto": 2.71
+          "id": "gsm-21192",
+          "nome": "FONE KIMASTER TWS350C",
+          "precoCusto": 48.03
         }
       ],
       "precosAlterados": []

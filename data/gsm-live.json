@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-03T17:48:22.247Z",
+  "syncedAt": "2026-12-03T19:53:46.008Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1134,
   "products": [
@@ -157,7 +157,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "93 em estoque"
+      "estoqueTexto": "88 em estoque"
     },
     {
       "id": "gsm-21530",
@@ -329,7 +329,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "431 em estoque"
+      "estoqueTexto": "426 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -343,7 +343,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "948 em estoque"
+      "estoqueTexto": "943 em estoque"
     },
     {
       "id": "gsm-21484",
@@ -549,7 +549,7 @@
       "categorias": [
         "ULTRAMAX"
       ],
-      "estoqueTexto": "2448 em estoque"
+      "estoqueTexto": "2428 em estoque"
     },
     {
       "id": "gsm-21410",
@@ -1233,7 +1233,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "354 em estoque"
+      "estoqueTexto": "336 em estoque"
     },
     {
       "id": "gsm-21222",
@@ -1338,6 +1338,19 @@
         "PEINING"
       ],
       "estoqueTexto": "24 em estoque"
+    },
+    {
+      "id": "gsm-21192",
+      "originalId": 21192,
+      "nome": "FONE KIMASTER TWS350C",
+      "sku": "TWS350C",
+      "precoCusto": 48.03,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/10/image-2026-10-22T165920.743.png",
+      "categorias": [
+        "FONE KIMASTER",
+        "KIMASTER"
+      ],
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -2013,7 +2026,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "100 em estoque"
+      "estoqueTexto": "96 em estoque"
     },
     {
       "id": "gsm-20976",
@@ -2079,7 +2092,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "36 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-20968",
@@ -2184,7 +2197,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "26 em estoque"
+      "estoqueTexto": "22 em estoque"
     },
     {
       "id": "gsm-20957",
@@ -2275,7 +2288,7 @@
         "LEHMOX",
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "5 em estoque"
     },
     {
       "id": "gsm-20913",
@@ -2431,7 +2444,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "316 em estoque"
+      "estoqueTexto": "306 em estoque"
     },
     {
       "id": "gsm-20899",
@@ -2794,7 +2807,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "36 em estoque"
+      "estoqueTexto": "34 em estoque"
     },
     {
       "id": "gsm-20816",
@@ -2807,7 +2820,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "508 em estoque"
+      "estoqueTexto": "502 em estoque"
     },
     {
       "id": "gsm-20815",
@@ -2820,7 +2833,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "187 em estoque"
+      "estoqueTexto": "183 em estoque"
     },
     {
       "id": "gsm-20814",
@@ -3854,7 +3867,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "47 em estoque"
+      "estoqueTexto": "42 em estoque"
     },
     {
       "id": "gsm-20499",
@@ -4415,7 +4428,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "9 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-20343",
@@ -4793,7 +4806,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-20131",
@@ -4806,7 +4819,7 @@
         "CAIXA DE SOM KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-20130",
@@ -4819,7 +4832,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "12 em estoque"
     },
     {
       "id": "gsm-20127",
@@ -5722,7 +5735,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "25 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-19909",
@@ -6441,7 +6454,7 @@
         "1HORA",
         "CAIXA DE SOM 1HORA"
       ],
-      "estoqueTexto": "199 em estoque"
+      "estoqueTexto": "197 em estoque"
     },
     {
       "id": "gsm-19139",
@@ -6558,7 +6571,7 @@
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "174 em estoque"
+      "estoqueTexto": "168 em estoque"
     },
     {
       "id": "gsm-19129",
@@ -7027,7 +7040,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "83 em estoque"
+      "estoqueTexto": "82 em estoque"
     },
     {
       "id": "gsm-18848",
@@ -7157,7 +7170,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "46 em estoque"
+      "estoqueTexto": "42 em estoque"
     },
     {
       "id": "gsm-18810",
@@ -7378,7 +7391,7 @@
         "FONE LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "48 em estoque"
+      "estoqueTexto": "44 em estoque"
     },
     {
       "id": "gsm-18297",
@@ -8166,7 +8179,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "47 em estoque"
+      "estoqueTexto": "39 em estoque"
     },
     {
       "id": "gsm-18104",
@@ -9569,7 +9582,7 @@
         "BOMVINK",
         "ELETRO, CASA E COZINHA BOMVINK"
       ],
-      "estoqueTexto": "163 em estoque"
+      "estoqueTexto": "157 em estoque"
     },
     {
       "id": "gsm-17869",
@@ -9687,7 +9700,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "114 em estoque"
+      "estoqueTexto": "109 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -9726,7 +9739,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "81 em estoque"
+      "estoqueTexto": "80 em estoque"
     },
     {
       "id": "gsm-17821",
@@ -10301,7 +10314,7 @@
       "categorias": [
         "LEHMOX"
       ],
-      "estoqueTexto": "709 em estoque"
+      "estoqueTexto": "694 em estoque"
     },
     {
       "id": "gsm-17546",
@@ -11478,7 +11491,7 @@
         "CABO E CARREGADOR KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "93 em estoque"
+      "estoqueTexto": "84 em estoque"
     },
     {
       "id": "gsm-16285",
@@ -14435,7 +14448,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "117 em estoque"
+      "estoqueTexto": "105 em estoque"
     },
     {
       "id": "gsm-14707",
@@ -14459,7 +14472,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "119 em estoque"
+      "estoqueTexto": "114 em estoque"
     },
     {
       "id": "gsm-14705",
@@ -14601,19 +14614,6 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "30 em estoque"
-    },
-    {
-      "id": "gsm-14694",
-      "originalId": 14694,
-      "nome": "BLOCO ADESIVO MAXPRINT NEON MEDIO AMARELO 743344",
-      "sku": "C19SC743344",
-      "precoCusto": 2.71,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/41VVOFVDmhL.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "6 em estoque"
     }
   ]
 }
