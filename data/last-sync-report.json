@@ -1,85 +1,44 @@
 {
-  "executedAt": "2026-12-04T15:11:48.090Z",
-  "brasiliaTime": "04/12/2026, 12:11:48",
+  "executedAt": "2026-12-04T17:19:30.970Z",
+  "brasiliaTime": "04/12/2026, 14:19:30",
   "summary": {
     "sousaTotal": 138,
-    "sousaNovos": 6,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1118,
-    "gsmNovos": 3,
-    "gsmPrecosAlterados": 2,
+    "gsmNovos": 4,
+    "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1256
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1787665411540-yQqe8",
-          "nome": "CEL.XIAOMI 17T PRETO 512GB 12RAM",
-          "preco": 3600
-        },
-        {
-          "id": "sousa-1778861532381-yQqe8",
-          "nome": "POCO PAD M1 GRAY 256GB 8RAM",
-          "preco": 1800
-        },
-        {
-          "id": "sousa-1795545721127-yQqe8",
-          "nome": "REDMI PAD 2 GRAY C/CAPA 256GB 8RAM",
-          "preco": 1550
-        },
-        {
-          "id": "sousa-1788532818213-yQqe8",
-          "nome": "REDMI PAD 2 PRO SILVER 256GB 8RAM",
-          "preco": 1800
-        },
-        {
-          "id": "sousa-1796138949846-yQqe8",
-          "nome": "REDMI PAD 2 VERDE C/CAPA 256GB 8RAM",
-          "preco": 1550
-        },
-        {
-          "id": "sousa-1775831217110-yQqe8",
-          "nome": "MEMÓRIA 256GB MICRO SD SANDISK ULTRA",
-          "preco": 240
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-20463",
-          "nome": "SUPORTE IMA LEHMOX LEY-2322",
-          "precoCusto": 17.07
+          "id": "gsm-19006",
+          "nome": "TRIPE GIMBAL BMAX BMG-85",
+          "precoCusto": 60.27
         },
         {
-          "id": "gsm-19501",
-          "nome": "PROJETOR KNUP KP-PJ013",
-          "precoCusto": 415.46
+          "id": "gsm-18167",
+          "nome": "FONE FAM A071N",
+          "precoCusto": 103.86
         },
         {
-          "id": "gsm-14949",
-          "nome": "CARREGADOR LEHMOX V8 LE-508-2",
-          "precoCusto": 8.61
+          "id": "gsm-17193",
+          "nome": "RING LIGHT BMAX BM-L35",
+          "precoCusto": 135.3
+        },
+        {
+          "id": "gsm-15215",
+          "nome": "CAIXA IMENSO 100W IMS-X39",
+          "precoCusto": 375.42
         }
       ],
-      "precosAlterados": [
-        {
-          "id": "gsm-21192",
-          "nome": "FONE KIMASTER TWS350C",
-          "precoAnterior": 48.03,
-          "precoNovo": 44.49,
-          "diferenca": -3.54
-        },
-        {
-          "id": "gsm-15109",
-          "nome": "SUPORTE KINGO S600",
-          "precoAnterior": 9.22,
-          "precoNovo": 9.84,
-          "diferenca": 0.62
-        }
-      ]
+      "precosAlterados": []
     }
   }
 }
