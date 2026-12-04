@@ -1,66 +1,34 @@
 {
-  "executedAt": "2026-12-04T19:27:33.004Z",
-  "brasiliaTime": "04/12/2026, 16:27:33",
+  "executedAt": "2026-12-04T22:01:11.580Z",
+  "brasiliaTime": "04/12/2026, 19:01:11",
   "summary": {
-    "sousaTotal": 137,
+    "sousaTotal": 136,
     "sousaNovos": 0,
-    "sousaPrecosAlterados": 2,
+    "sousaPrecosAlterados": 0,
     "gsmTotal": 1118,
-    "gsmNovos": 1,
-    "gsmPrecosAlterados": 3,
-    "totalGeralSincronizado": 1255
+    "gsmNovos": 2,
+    "gsmPrecosAlterados": 0,
+    "totalGeralSincronizado": 1254
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [],
-      "precosAlterados": [
-        {
-          "id": "sousa-1795634038785-yQqe8",
-          "nome": "JBL BOOMBOX 4 AZUL",
-          "precoAnterior": 2050,
-          "precoNovo": 2100,
-          "diferenca": 50
-        },
-        {
-          "id": "sousa-1767798485755-yQqe8",
-          "nome": "JBL BOOMBOX 4 PRETA",
-          "precoAnterior": 2050,
-          "precoNovo": 2100,
-          "diferenca": 50
-        }
-      ]
+      "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-18514",
-          "nome": "SUPORTE LEHMOX TV 14&#8243;A 55&#8243; LEY-1526D",
-          "precoCusto": 49.2
+          "id": "gsm-18168",
+          "nome": "FONE FAM A072N",
+          "precoCusto": 127.15
+        },
+        {
+          "id": "gsm-14895",
+          "nome": "FONTE FAM 20W GAN FCA-PD28",
+          "precoCusto": 16.4
         }
       ],
-      "precosAlterados": [
-        {
-          "id": "gsm-18513",
-          "nome": "SUPORTE TV LEHMOX LEY-1524C",
-          "precoAnterior": 54.66,
-          "precoNovo": 49.2,
-          "diferenca": -5.46
-        },
-        {
-          "id": "gsm-17193",
-          "nome": "RING LIGHT BMAX BM-L35",
-          "precoAnterior": 135.3,
-          "precoNovo": 116.85,
-          "diferenca": -18.45
-        },
-        {
-          "id": "gsm-17186",
-          "nome": "MINI BALANÇA DIGITAL BMAX BM-A26",
-          "precoAnterior": 14.64,
-          "precoNovo": 12.92,
-          "diferenca": -1.72
-        }
-      ]
+      "precosAlterados": []
     }
   }
 }
