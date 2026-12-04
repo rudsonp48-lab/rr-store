@@ -1,12 +1,12 @@
 {
-  "executedAt": "2026-12-03T19:53:46.016Z",
-  "brasiliaTime": "03/12/2026, 16:53:46",
+  "executedAt": "2026-12-04T13:06:44.492Z",
+  "brasiliaTime": "04/12/2026, 10:06:44",
   "summary": {
     "sousaTotal": 139,
-    "sousaNovos": 2,
+    "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1134,
-    "gsmNovos": 1,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1273
   },
@@ -14,26 +14,15 @@
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1768506102878-yQqe8",
-          "nome": "CEL.SAMSUNG GALAXY A07 4GB 128GB PRETO",
-          "preco": 780
-        },
-        {
-          "id": "sousa-1780604222381-yQqe8",
-          "nome": "CABO HDMI 1.5M 4K 2.0 FORTREK HD201",
-          "preco": 10
+          "id": "sousa-1789669551058-yQqe8",
+          "nome": "CEL.SAMSUNG A27 5G 256GB 8RAM PRETO",
+          "preco": 1450
         }
       ],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-21192",
-          "nome": "FONE KIMASTER TWS350C",
-          "precoCusto": 48.03
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     }
   }
