@@ -1,37 +1,46 @@
 {
-  "executedAt": "2026-12-05T18:11:01.955Z",
-  "brasiliaTime": "05/12/2026, 15:11:01",
+  "executedAt": "2026-12-05T20:18:36.983Z",
+  "brasiliaTime": "05/12/2026, 17:18:36",
   "summary": {
-    "sousaTotal": 123,
-    "sousaNovos": 1,
+    "sousaTotal": 122,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1119,
-    "gsmNovos": 2,
+    "gsmNovos": 5,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1242
+    "totalGeralSincronizado": 1241
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1789736359239-yQqe8",
-          "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
-          "preco": 1550
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14738",
-          "nome": "PILHA ALCALINA MAXPRINT AA 1,5V 10UN 75000034",
-          "precoCusto": 12.18
+          "id": "gsm-14735",
+          "nome": "CAIXA KNUP MULTIMIDIA KP-RO837",
+          "precoCusto": 39.9
         },
         {
-          "id": "gsm-14737",
-          "nome": "PILHA ALCALINA MAXPRINT AAA 1,5V 10UN 75000035",
-          "precoCusto": 8.52
+          "id": "gsm-14734",
+          "nome": "KIT TECLADO/MOUSE MAXPRINT SEM FIO 60000070",
+          "precoCusto": 51.79
+        },
+        {
+          "id": "gsm-14733",
+          "nome": "LAPISEIRA MAXPRINT BLISS 0,7MM 70000116",
+          "precoCusto": 35.38
+        },
+        {
+          "id": "gsm-14732",
+          "nome": "LAPISEIRA MAXPRINT BOLD 0,7MM 70000118",
+          "precoCusto": 35.38
+        },
+        {
+          "id": "gsm-14731",
+          "nome": "LAPISEIRA MAXPRINT EASY VERMELHA 0,5MM 709194",
+          "precoCusto": 9.42
         }
       ],
       "precosAlterados": []
