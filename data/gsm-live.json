@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-05T16:06:39.532Z",
+  "syncedAt": "2026-12-05T18:11:01.950Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1118,
+  "count": 1119,
   "products": [
     {
       "id": "gsm-21601",
@@ -84,7 +84,7 @@
         "INFORMÁTICA KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "17 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-21595",
@@ -161,7 +161,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "75 em estoque"
+      "estoqueTexto": "74 em estoque"
     },
     {
       "id": "gsm-21570",
@@ -247,7 +247,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "117 em estoque"
+      "estoqueTexto": "64 em estoque"
     },
     {
       "id": "gsm-21545",
@@ -273,7 +273,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "167 em estoque"
+      "estoqueTexto": "149 em estoque"
     },
     {
       "id": "gsm-21543",
@@ -860,7 +860,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-21351",
@@ -992,7 +992,7 @@
         "BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "58 em estoque"
+      "estoqueTexto": "53 em estoque"
     },
     {
       "id": "gsm-21329",
@@ -1466,7 +1466,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "260 em estoque"
+      "estoqueTexto": "250 em estoque"
     },
     {
       "id": "gsm-21222",
@@ -1583,7 +1583,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "793 em estoque"
+      "estoqueTexto": "789 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -2338,7 +2338,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "24 em estoque"
+      "estoqueTexto": "23 em estoque"
     },
     {
       "id": "gsm-20967",
@@ -2417,7 +2417,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "46 em estoque"
+      "estoqueTexto": "45 em estoque"
     },
     {
       "id": "gsm-20958",
@@ -2430,7 +2430,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "16 em estoque"
+      "estoqueTexto": "14 em estoque"
     },
     {
       "id": "gsm-20957",
@@ -3668,19 +3668,6 @@
       "estoqueTexto": "3 em estoque"
     },
     {
-      "id": "gsm-20612",
-      "originalId": 20612,
-      "nome": "SACO A VACUO BMAX BP-15012",
-      "sku": "BP-15012",
-      "precoCusto": 20.91,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-29T154753.411.png",
-      "categorias": [
-        "BMAX",
-        "ELETRO, CASA E COZINHA BMAX"
-      ],
-      "estoqueTexto": "2 em estoque"
-    },
-    {
       "id": "gsm-20611",
       "originalId": 20611,
       "nome": "CAIXA DE SOM IMENSO 40W IMS-6600",
@@ -3879,7 +3866,7 @@
       "precoCusto": 20.5,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T124717.455.png",
       "categorias": [],
-      "estoqueTexto": "46 em estoque"
+      "estoqueTexto": "41 em estoque"
     },
     {
       "id": "gsm-20517",
@@ -4061,7 +4048,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-20502",
@@ -4074,7 +4061,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "30 em estoque"
+      "estoqueTexto": "28 em estoque"
     },
     {
       "id": "gsm-20501",
@@ -4165,7 +4152,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-20489",
@@ -4270,7 +4257,7 @@
         "ELETRO, CASA E COZINHA BMAX",
         "UMIDIFICADOR BMAX"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "12 em estoque"
     },
     {
       "id": "gsm-20476",
@@ -4336,7 +4323,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "46 em estoque"
+      "estoqueTexto": "36 em estoque"
     },
     {
       "id": "gsm-20471",
@@ -4427,7 +4414,7 @@
         "LEHMOX",
         "SUPORTE LEHMOX"
       ],
-      "estoqueTexto": "99 em estoque"
+      "estoqueTexto": "89 em estoque"
     },
     {
       "id": "gsm-20461",
@@ -5401,7 +5388,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "217 em estoque"
+      "estoqueTexto": "207 em estoque"
     },
     {
       "id": "gsm-20072",
@@ -5919,7 +5906,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "919 em estoque"
+      "estoqueTexto": "909 em estoque"
     },
     {
       "id": "gsm-19915",
@@ -6077,7 +6064,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "57 em estoque"
+      "estoqueTexto": "52 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6674,7 +6661,7 @@
         "1HORA",
         "CAIXA DE SOM 1HORA"
       ],
-      "estoqueTexto": "187 em estoque"
+      "estoqueTexto": "183 em estoque"
     },
     {
       "id": "gsm-19139",
@@ -7442,7 +7429,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "53 em estoque"
+      "estoqueTexto": "50 em estoque"
     },
     {
       "id": "gsm-18756",
@@ -7637,7 +7624,7 @@
         "FONE LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "24 em estoque"
     },
     {
       "id": "gsm-18297",
@@ -8311,7 +8298,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "31 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-18165",
@@ -8737,7 +8724,7 @@
         "BOMVINK",
         "ELETRO, CASA E COZINHA BOMVINK"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-18067",
@@ -9565,7 +9552,7 @@
       "precoCusto": 266.49,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/61SzxNyos5L._AC_UF8941000_QL80_.png",
       "categorias": [],
-      "estoqueTexto": "48 em estoque"
+      "estoqueTexto": "43 em estoque"
     },
     {
       "id": "gsm-17900",
@@ -9959,7 +9946,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "101 em estoque"
+      "estoqueTexto": "96 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -10076,7 +10063,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-17802",
@@ -13752,7 +13739,7 @@
         "B-TEK",
         "FERRAMENTA BMAX"
       ],
-      "estoqueTexto": "119 em estoque"
+      "estoqueTexto": "117 em estoque"
     },
     {
       "id": "gsm-14951",
@@ -14345,7 +14332,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "90 em estoque"
+      "estoqueTexto": "88 em estoque"
     },
     {
       "id": "gsm-14744",
@@ -14410,7 +14397,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "50 em estoque"
+      "estoqueTexto": "43 em estoque"
     },
     {
       "id": "gsm-14739",
@@ -14424,6 +14411,30 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "38 em estoque"
+    },
+    {
+      "id": "gsm-14738",
+      "originalId": 14738,
+      "nome": "PILHA ALCALINA MAXPRINT AA 1,5V 10UN 75000034",
+      "sku": "C19SC775000034",
+      "precoCusto": 12.18,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/75000034.png",
+      "categorias": [
+        "MAXPRINT"
+      ],
+      "estoqueTexto": "63 em estoque"
+    },
+    {
+      "id": "gsm-14737",
+      "originalId": 14737,
+      "nome": "PILHA ALCALINA MAXPRINT AAA 1,5V 10UN 75000035",
+      "sku": "C19SC75000035",
+      "precoCusto": 8.52,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/75000035.png",
+      "categorias": [
+        "MAXPRINT"
+      ],
+      "estoqueTexto": "26 em estoque"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-05T16:06:33.992Z",
+  "syncedAt": "2026-12-05T18:10:55.368Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 127,
+  "count": 123,
   "products": [
     {
       "link": "/pt-BR/p/cel-honor-play20c-64gb-4ram-gold/1793116095145-yQqe8",
@@ -31,12 +31,12 @@
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-note-60x-preto-128gb-4ram-4g/1769515135229-yQqe8",
-      "nome": "CEL.NOTE 60X PRETO 128GB 4RAM 4G",
-      "preco": 800,
+      "link": "/pt-BR/p/cel-note-17-preto-256gb-8ram/1789736359239-yQqe8",
+      "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
+      "preco": 1550,
       "imagem": "",
       "esgotado": false,
-      "id": "sousa-1769515135229-yQqe8",
+      "id": "sousa-1789736359239-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -92,15 +92,6 @@
       "esgotado": false,
       "id": "sousa-1787665411540-yQqe8",
       "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/base-carregamento-dualsense-ps5/1767963983753-yQqe8",
-      "nome": "BASE CARREGAMENTO DUALSENSE PS5",
-      "preco": 150,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1767963983753-yQqe8",
-      "categoriaSousa": "gamer"
     },
     {
       "link": "/pt-BR/p/controle-play-5-branco/1767716581479-yQqe8",
@@ -841,39 +832,12 @@
       "categoriaSousa": "ssd"
     },
     {
-      "link": "/pt-BR/p/jbl-boombox-4-azul/1795634038785-yQqe8",
-      "nome": "JBL BOOMBOX 4 AZUL",
-      "preco": 2100,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1795634038785-yQqe8",
-      "categoriaSousa": "jbl"
-    },
-    {
-      "link": "/pt-BR/p/jbl-boombox-4-preta/1767798485755-yQqe8",
-      "nome": "JBL BOOMBOX 4 PRETA",
-      "preco": 2100,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1767798485755-yQqe8",
-      "categoriaSousa": "jbl"
-    },
-    {
       "link": "/pt-BR/p/jbl-go5-amarelo/1796139213793-yQqe8",
       "nome": "JBL GO5 AMARELO",
       "preco": 240,
       "imagem": "",
       "esgotado": false,
       "id": "sousa-1796139213793-yQqe8",
-      "categoriaSousa": "jbl"
-    },
-    {
-      "link": "/pt-BR/p/jbl-go5-azul/1772205995714-yQqe8",
-      "nome": "JBL GO5 AZUL",
-      "preco": 240,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1772205995714-yQqe8",
       "categoriaSousa": "jbl"
     },
     {
