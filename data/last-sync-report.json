@@ -1,47 +1,107 @@
 {
-  "executedAt": "2026-12-05T14:00:32.581Z",
-  "brasiliaTime": "05/12/2026, 11:00:32",
+  "executedAt": "2026-12-05T16:06:39.540Z",
+  "brasiliaTime": "05/12/2026, 13:06:39",
   "summary": {
-    "sousaTotal": 131,
+    "sousaTotal": 127,
     "sousaNovos": 0,
-    "sousaPrecosAlterados": 0,
-    "gsmTotal": 1103,
-    "gsmNovos": 3,
-    "gsmPrecosAlterados": 1,
-    "totalGeralSincronizado": 1234
+    "sousaPrecosAlterados": 1,
+    "gsmTotal": 1118,
+    "gsmNovos": 15,
+    "gsmPrecosAlterados": 0,
+    "totalGeralSincronizado": 1245
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [],
-      "precosAlterados": []
+      "precosAlterados": [
+        {
+          "id": "sousa-1769515135229-yQqe8",
+          "nome": "CEL.NOTE 60X PRETO 128GB 4RAM 4G",
+          "precoAnterior": 780,
+          "precoNovo": 800,
+          "diferenca": 20
+        }
+      ]
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21601",
-          "nome": "COLCHÃO KNUP DE CASAL INFLÁVEL N-CQCD003",
-          "precoCusto": 359.59
+          "id": "gsm-21598",
+          "nome": "ÓCULOS KNUP INTELIGENTES CÂMERA W AI3",
+          "precoCusto": 270.6
         },
         {
-          "id": "gsm-21600",
-          "nome": "MONITOR KNUP GAMER 32&#8243; N-ZXR32-165HZ",
-          "precoCusto": 1094.42
+          "id": "gsm-21597",
+          "nome": "CONTROLE KNUP DE JOGOS KP-GM041",
+          "precoCusto": 150.33
         },
         {
-          "id": "gsm-21599",
-          "nome": "MONITOR KNUP GAMER 23.8&#8243; N-ZXR24-165HZ",
-          "precoCusto": 745.65
+          "id": "gsm-21596",
+          "nome": "CONTROLE KNUP DE JOGOS KP-GM042",
+          "precoCusto": 264.59
+        },
+        {
+          "id": "gsm-21595",
+          "nome": "SMARTWATCH KNUP REVENGER RG-W90",
+          "precoCusto": 126.28
+        },
+        {
+          "id": "gsm-21594",
+          "nome": "LUMINARIA BMAX DE ACAMPAMENTO COM VENTILADOR BM-8565",
+          "precoCusto": 34.17
+        },
+        {
+          "id": "gsm-21591",
+          "nome": "GARRAFA BTOP TERMICA 1000ML BP-11014",
+          "precoCusto": 43.05
+        },
+        {
+          "id": "gsm-21590",
+          "nome": "FACA BMAX BM-DJ906",
+          "precoCusto": 30.75
+        },
+        {
+          "id": "gsm-21572",
+          "nome": "MOUSE PEINING PAD COM APOIO PEI-PAD01",
+          "precoCusto": 12.92
+        },
+        {
+          "id": "gsm-21571",
+          "nome": "ÓCULOS PEINING DE GRAVACAO IA PEI-GLS02",
+          "precoCusto": 332.1
+        },
+        {
+          "id": "gsm-21570",
+          "nome": "DOMINO ALTOMEX AL-1241",
+          "precoCusto": 15.72
+        },
+        {
+          "id": "gsm-21569",
+          "nome": "PENDRIVE ALTOMEX 8GB EL-AU-8",
+          "precoCusto": 24.6
+        },
+        {
+          "id": "gsm-21567",
+          "nome": "CARTAO ALTOMEX DE MEMORIA 32GB AL-MO-32",
+          "precoCusto": 53.3
+        },
+        {
+          "id": "gsm-21566",
+          "nome": "BRINQUEDO ALTOMEX BOLHA DE SABÃO PPJ-90",
+          "precoCusto": 20.5
+        },
+        {
+          "id": "gsm-21565",
+          "nome": "PENDRIVE ALTOMEX 16GB EL-BU-16",
+          "precoCusto": 25.98
+        },
+        {
+          "id": "gsm-21564",
+          "nome": "SUPORTE KINGO PARA HEADSET T-12",
+          "precoCusto": 10.93
         }
       ],
-      "precosAlterados": [
-        {
-          "id": "gsm-20986",
-          "nome": "ELECTRIC SCOOTER NY-GT11",
-          "precoAnterior": 2190,
-          "precoNovo": 2172.21,
-          "diferenca": -17.79
-        }
-      ]
+      "precosAlterados": []
     }
   }
 }
