@@ -1,8 +1,49 @@
 {
-  "syncedAt": "2026-12-04T22:01:11.576Z",
+  "syncedAt": "2026-12-05T14:00:32.565Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1118,
+  "count": 1103,
   "products": [
+    {
+      "id": "gsm-21601",
+      "originalId": 21601,
+      "nome": "COLCHÃO KNUP DE CASAL INFLÁVEL N-CQCD003",
+      "sku": "N-CQCD003",
+      "precoCusto": 359.59,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-05T102703.443.png",
+      "categorias": [
+        "ELETRO, CASA E COZINHA KNUP",
+        "KNUP"
+      ],
+      "estoqueTexto": "6 em estoque"
+    },
+    {
+      "id": "gsm-21600",
+      "originalId": 21600,
+      "nome": "MONITOR KNUP GAMER 32&#8243; N-ZXR32-165HZ",
+      "sku": "N-ZXR32-165HZ",
+      "precoCusto": 1094.42,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-05T102904.031.png",
+      "categorias": [
+        "GAMER KNUP",
+        "INFORMÁTICA KNUP",
+        "KNUP"
+      ],
+      "estoqueTexto": "4 em estoque"
+    },
+    {
+      "id": "gsm-21599",
+      "originalId": 21599,
+      "nome": "MONITOR KNUP GAMER 23.8&#8243; N-ZXR24-165HZ",
+      "sku": "N-ZXR24-165HZ",
+      "precoCusto": 745.65,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-05T105500.962.png",
+      "categorias": [
+        "GAMER KNUP",
+        "INFORMÁTICA KNUP",
+        "KNUP"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
     {
       "id": "gsm-21546",
       "originalId": 21546,
@@ -105,7 +146,7 @@
         "ILUMINAÇÃO PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "60 em estoque"
+      "estoqueTexto": "54 em estoque"
     },
     {
       "id": "gsm-21537",
@@ -144,7 +185,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "77 em estoque"
+      "estoqueTexto": "76 em estoque"
     },
     {
       "id": "gsm-21531",
@@ -614,7 +655,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-21352",
@@ -720,7 +761,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "11 em estoque"
     },
     {
       "id": "gsm-21337",
@@ -811,7 +852,7 @@
         "APARADOR BMAX",
         "BMAX"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-21301",
@@ -1350,7 +1391,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "867 em estoque"
+      "estoqueTexto": "851 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -1519,7 +1560,7 @@
         "ELETRO, CASA E COZINHA SUMERX",
         "SUMEXR"
       ],
-      "estoqueTexto": "49 em estoque"
+      "estoqueTexto": "48 em estoque"
     },
     {
       "id": "gsm-21080",
@@ -1942,7 +1983,7 @@
       "originalId": 20986,
       "nome": "ELECTRIC SCOOTER NY-GT11",
       "sku": "NY-GT11",
-      "precoCusto": 2190,
+      "precoCusto": 2172.21,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/10/image-2026-10-02T171456.318.png",
       "categorias": [
         "BICICLETA ELÉTRICA",
@@ -2013,7 +2054,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "72 em estoque"
+      "estoqueTexto": "68 em estoque"
     },
     {
       "id": "gsm-20977",
@@ -2197,7 +2238,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "16 em estoque"
     },
     {
       "id": "gsm-20957",
@@ -2716,7 +2757,7 @@
         "APARADOR BMAX",
         "BMAX"
       ],
-      "estoqueTexto": "27 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-20824",
@@ -2976,7 +3017,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "281 em estoque"
+      "estoqueTexto": "278 em estoque"
     },
     {
       "id": "gsm-20687",
@@ -2989,7 +3030,7 @@
         "FONE KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "102 em estoque"
+      "estoqueTexto": "91 em estoque"
     },
     {
       "id": "gsm-20686",
@@ -3002,7 +3043,7 @@
         "FONE KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "87 em estoque"
+      "estoqueTexto": "82 em estoque"
     },
     {
       "id": "gsm-20684",
@@ -3106,7 +3147,7 @@
         "BMAX",
         "CABO E CARREGADOR BMAX"
       ],
-      "estoqueTexto": "272 em estoque"
+      "estoqueTexto": "262 em estoque"
     },
     {
       "id": "gsm-20666",
@@ -3132,7 +3173,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-20656",
@@ -3646,7 +3687,7 @@
       "precoCusto": 20.5,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T124717.455.png",
       "categorias": [],
-      "estoqueTexto": "54 em estoque"
+      "estoqueTexto": "51 em estoque"
     },
     {
       "id": "gsm-20517",
@@ -3971,7 +4012,7 @@
         "APARADOR BMAX",
         "BMAX"
       ],
-      "estoqueTexto": "20 em estoque"
+      "estoqueTexto": "18 em estoque"
     },
     {
       "id": "gsm-20482",
@@ -4050,7 +4091,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "24 em estoque"
+      "estoqueTexto": "23 em estoque"
     },
     {
       "id": "gsm-20475",
@@ -5142,7 +5183,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "169 em estoque"
+      "estoqueTexto": "166 em estoque"
     },
     {
       "id": "gsm-20074",
@@ -5312,7 +5353,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "24 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-20040",
@@ -6350,7 +6391,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "26 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-19172",
@@ -6363,7 +6404,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "35 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-19171",
@@ -6441,7 +6482,7 @@
         "1HORA",
         "CAIXA DE SOM 1HORA"
       ],
-      "estoqueTexto": "192 em estoque"
+      "estoqueTexto": "190 em estoque"
     },
     {
       "id": "gsm-19139",
@@ -6805,7 +6846,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "39 em estoque"
+      "estoqueTexto": "37 em estoque"
     },
     {
       "id": "gsm-18868",
@@ -6870,7 +6911,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "56 em estoque"
+      "estoqueTexto": "55 em estoque"
     },
     {
       "id": "gsm-18862",
@@ -7066,7 +7107,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "88 em estoque"
+      "estoqueTexto": "86 em estoque"
     },
     {
       "id": "gsm-18846",
@@ -9726,7 +9767,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "63 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -11401,7 +11442,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "155 em estoque"
+      "estoqueTexto": "154 em estoque"
     },
     {
       "id": "gsm-16487",
@@ -11414,7 +11455,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "69 em estoque"
+      "estoqueTexto": "66 em estoque"
     },
     {
       "id": "gsm-16486",
@@ -11504,7 +11545,7 @@
         "CABO E CARREGADOR KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "67 em estoque"
+      "estoqueTexto": "64 em estoque"
     },
     {
       "id": "gsm-16285",
@@ -12150,7 +12191,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "86 em estoque"
+      "estoqueTexto": "85 em estoque"
     },
     {
       "id": "gsm-15980",
@@ -13247,7 +13288,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-15547",
@@ -13545,7 +13586,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "789 em estoque"
+      "estoqueTexto": "761 em estoque"
     },
     {
       "id": "gsm-14937",
@@ -14191,232 +14232,6 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "38 em estoque"
-    },
-    {
-      "id": "gsm-14738",
-      "originalId": 14738,
-      "nome": "PILHA ALCALINA MAXPRINT AA 1,5V 10UN 75000034",
-      "sku": "C19SC775000034",
-      "precoCusto": 12.18,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/75000034.png",
-      "categorias": [
-        "MAXPRINT"
-      ],
-      "estoqueTexto": "63 em estoque"
-    },
-    {
-      "id": "gsm-14737",
-      "originalId": 14737,
-      "nome": "PILHA ALCALINA MAXPRINT AAA 1,5V 10UN 75000035",
-      "sku": "C19SC75000035",
-      "precoCusto": 8.52,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/75000035.png",
-      "categorias": [
-        "MAXPRINT"
-      ],
-      "estoqueTexto": "26 em estoque"
-    },
-    {
-      "id": "gsm-14735",
-      "originalId": 14735,
-      "nome": "CAIXA KNUP MULTIMIDIA KP-RO837",
-      "sku": "KP-RO837",
-      "precoCusto": 39.9,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_934353-MLB79344903719_092024-O.png",
-      "categorias": [
-        "CAIXA DE SOM KNUP",
-        "KNUP"
-      ],
-      "estoqueTexto": "15 em estoque"
-    },
-    {
-      "id": "gsm-14734",
-      "originalId": 14734,
-      "nome": "KIT TECLADO/MOUSE MAXPRINT SEM FIO 60000070",
-      "sku": "C19SC60000070",
-      "precoCusto": 51.79,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/071000B.png",
-      "categorias": [
-        "MAXPRINT"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
-      "id": "gsm-14733",
-      "originalId": 14733,
-      "nome": "LAPISEIRA MAXPRINT BLISS 0,7MM 70000116",
-      "sku": "C19SC70000116",
-      "precoCusto": 35.38,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_2X_812680-MLU76030045332_052024-F.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "29 em estoque"
-    },
-    {
-      "id": "gsm-14732",
-      "originalId": 14732,
-      "nome": "LAPISEIRA MAXPRINT BOLD 0,7MM 70000118",
-      "sku": "C19SC70000118",
-      "precoCusto": 35.38,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/70000118-1.jpg-1.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "8 em estoque"
-    },
-    {
-      "id": "gsm-14731",
-      "originalId": 14731,
-      "nome": "LAPISEIRA MAXPRINT EASY VERMELHA 0,5MM 709194",
-      "sku": "9,90",
-      "precoCusto": 9.42,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_2X_818902-MLU70335811042_072023-F-1.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "61 em estoque"
-    },
-    {
-      "id": "gsm-14730",
-      "originalId": 14730,
-      "nome": "LAPISEIRA MAXPRINT EASY AZUL 0,7MM 709209",
-      "sku": "C19SC709209",
-      "precoCusto": 9.42,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_2X_790763-MLU74021425210_012024-F.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "40 em estoque"
-    },
-    {
-      "id": "gsm-14729",
-      "originalId": 14729,
-      "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
-      "sku": "C19SC709213",
-      "precoCusto": 9.42,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/71hEEjbloCL._AC_SY879_-1.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "47 em estoque"
-    },
-    {
-      "id": "gsm-14723",
-      "originalId": 14723,
-      "nome": "MARCADOR PERMANENTE MAXPRINT AZUL CX12UN 709070",
-      "sku": "C19SC709070",
-      "precoCusto": 12.97,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/master_caneta-marcador-permanente-5-7mm-caixa-com-12-unidades-azul-maxprint-709070-1c9d3dad.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "30 em estoque"
-    },
-    {
-      "id": "gsm-14722",
-      "originalId": 14722,
-      "nome": "MARCADOR PERMANENTE MAXPRINT PRETO CX12UN 709084",
-      "sku": "C19SC709084",
-      "precoCusto": 12.97,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/master_caneta-marcador-permanente-5-7mm-caixa-com-12-unidades-preto-maxprint-709084-99586ee0.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "26 em estoque"
-    },
-    {
-      "id": "gsm-14721",
-      "originalId": 14721,
-      "nome": "MARCADOR PERMANENTE MAXPRINT VERMELHO CX12UN 709099",
-      "sku": "C19SC709099",
-      "precoCusto": 12.97,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/marcador-permanente-maxprint-vermelho.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "45 em estoque"
-    },
-    {
-      "id": "gsm-14720",
-      "originalId": 14720,
-      "nome": "MARCADOR QUADRO BRANCO MAXPRINT AZUL 709118",
-      "sku": "C19SC709118",
-      "precoCusto": 14.89,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_Q_NP_2X_686789-MLU69585263078_052023-F.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "31 em estoque"
-    },
-    {
-      "id": "gsm-14719",
-      "originalId": 14719,
-      "nome": "MARCADOR QUADRO BRANCO MAXPRINT PRETO 709122",
-      "sku": "C19SC709122",
-      "precoCusto": 14.89,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_2X_714292-MLB94673855122_102025-F.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "22 em estoque"
-    },
-    {
-      "id": "gsm-14718",
-      "originalId": 14718,
-      "nome": "MARCADOR QUADRO BRANCO MAXPRINT VERMELHO 709137",
-      "sku": "C19SC709137",
-      "precoCusto": 14.89,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_2X_638438-MLU71913210383_092023-F.png",
-      "categorias": [],
-      "estoqueTexto": "45 em estoque"
-    },
-    {
-      "id": "gsm-14717",
-      "originalId": 14717,
-      "nome": "MARCADOR QUADRO BRANCO MAXPRINT VERDE 709141",
-      "sku": "C19SC709141",
-      "precoCusto": 14.89,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/7091411_1.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "69 em estoque"
-    },
-    {
-      "id": "gsm-14716",
-      "originalId": 14716,
-      "nome": "PILHA ALCALINA MAXPRINT AA 1,5V CX2UN 756339",
-      "sku": "C19SC756339",
-      "precoCusto": 2.58,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/756339.png",
-      "categorias": [
-        "MAXPRINT"
-      ],
-      "estoqueTexto": "14 em estoque"
-    },
-    {
-      "id": "gsm-14715",
-      "originalId": 14715,
-      "nome": "PILHA ALCALINA MAXPRINT AA 1,5V CX4UN 756343",
-      "sku": "C19SC756343",
-      "precoCusto": 5.62,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/756343.png",
-      "categorias": [
-        "MAXPRINT"
-      ],
-      "estoqueTexto": "55 em estoque"
     }
   ]
 }

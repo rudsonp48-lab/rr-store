@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-04T22:01:11.580Z",
-  "brasiliaTime": "04/12/2026, 19:01:11",
+  "executedAt": "2026-12-05T14:00:32.581Z",
+  "brasiliaTime": "05/12/2026, 11:00:32",
   "summary": {
-    "sousaTotal": 136,
+    "sousaTotal": 131,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1118,
-    "gsmNovos": 2,
-    "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1254
+    "gsmTotal": 1103,
+    "gsmNovos": 3,
+    "gsmPrecosAlterados": 1,
+    "totalGeralSincronizado": 1234
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,17 +18,30 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-18168",
-          "nome": "FONE FAM A072N",
-          "precoCusto": 127.15
+          "id": "gsm-21601",
+          "nome": "COLCHÃO KNUP DE CASAL INFLÁVEL N-CQCD003",
+          "precoCusto": 359.59
         },
         {
-          "id": "gsm-14895",
-          "nome": "FONTE FAM 20W GAN FCA-PD28",
-          "precoCusto": 16.4
+          "id": "gsm-21600",
+          "nome": "MONITOR KNUP GAMER 32&#8243; N-ZXR32-165HZ",
+          "precoCusto": 1094.42
+        },
+        {
+          "id": "gsm-21599",
+          "nome": "MONITOR KNUP GAMER 23.8&#8243; N-ZXR24-165HZ",
+          "precoCusto": 745.65
         }
       ],
-      "precosAlterados": []
+      "precosAlterados": [
+        {
+          "id": "gsm-20986",
+          "nome": "ELECTRIC SCOOTER NY-GT11",
+          "precoAnterior": 2190,
+          "precoNovo": 2172.21,
+          "diferenca": -17.79
+        }
+      ]
     }
   }
 }
