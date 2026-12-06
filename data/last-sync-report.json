@@ -1,55 +1,31 @@
 {
-  "executedAt": "2026-12-06T14:58:11.310Z",
-  "brasiliaTime": "06/12/2026, 11:58:11",
+  "executedAt": "2026-12-06T17:59:01.602Z",
+  "brasiliaTime": "06/12/2026, 14:59:01",
   "summary": {
     "sousaTotal": 122,
-    "sousaNovos": 0,
+    "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1123,
-    "gsmNovos": 7,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1245
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1782832234308-yQqe8",
+          "nome": "REDMI BUDS 8 ACTIVE BRANCO",
+          "preco": 105
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21275",
-          "nome": "MASSAGEADOR CORPORAL KNUP KP-EM89",
-          "precoCusto": 54.12
-        },
-        {
-          "id": "gsm-14730",
-          "nome": "LAPISEIRA MAXPRINT EASY AZUL 0,7MM 709209",
-          "precoCusto": 9.42
-        },
-        {
-          "id": "gsm-14729",
-          "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
-          "precoCusto": 9.42
-        },
-        {
-          "id": "gsm-14723",
-          "nome": "MARCADOR PERMANENTE MAXPRINT AZUL CX12UN 709070",
-          "precoCusto": 12.97
-        },
-        {
-          "id": "gsm-14722",
-          "nome": "MARCADOR PERMANENTE MAXPRINT PRETO CX12UN 709084",
-          "precoCusto": 12.97
-        },
-        {
-          "id": "gsm-14721",
-          "nome": "MARCADOR PERMANENTE MAXPRINT VERMELHO CX12UN 709099",
-          "precoCusto": 12.97
-        },
-        {
-          "id": "gsm-14720",
-          "nome": "MARCADOR QUADRO BRANCO MAXPRINT AZUL 709118",
+          "id": "gsm-14719",
+          "nome": "MARCADOR QUADRO BRANCO MAXPRINT PRETO 709122",
           "precoCusto": 14.89
         }
       ],
