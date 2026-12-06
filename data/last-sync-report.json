@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-05T20:18:36.983Z",
-  "brasiliaTime": "05/12/2026, 17:18:36",
+  "executedAt": "2026-12-06T14:58:11.310Z",
+  "brasiliaTime": "06/12/2026, 11:58:11",
   "summary": {
     "sousaTotal": 122,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1119,
-    "gsmNovos": 5,
+    "gsmTotal": 1123,
+    "gsmNovos": 7,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1241
+    "totalGeralSincronizado": 1245
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,29 +18,39 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14735",
-          "nome": "CAIXA KNUP MULTIMIDIA KP-RO837",
-          "precoCusto": 39.9
+          "id": "gsm-21275",
+          "nome": "MASSAGEADOR CORPORAL KNUP KP-EM89",
+          "precoCusto": 54.12
         },
         {
-          "id": "gsm-14734",
-          "nome": "KIT TECLADO/MOUSE MAXPRINT SEM FIO 60000070",
-          "precoCusto": 51.79
-        },
-        {
-          "id": "gsm-14733",
-          "nome": "LAPISEIRA MAXPRINT BLISS 0,7MM 70000116",
-          "precoCusto": 35.38
-        },
-        {
-          "id": "gsm-14732",
-          "nome": "LAPISEIRA MAXPRINT BOLD 0,7MM 70000118",
-          "precoCusto": 35.38
-        },
-        {
-          "id": "gsm-14731",
-          "nome": "LAPISEIRA MAXPRINT EASY VERMELHA 0,5MM 709194",
+          "id": "gsm-14730",
+          "nome": "LAPISEIRA MAXPRINT EASY AZUL 0,7MM 709209",
           "precoCusto": 9.42
+        },
+        {
+          "id": "gsm-14729",
+          "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
+          "precoCusto": 9.42
+        },
+        {
+          "id": "gsm-14723",
+          "nome": "MARCADOR PERMANENTE MAXPRINT AZUL CX12UN 709070",
+          "precoCusto": 12.97
+        },
+        {
+          "id": "gsm-14722",
+          "nome": "MARCADOR PERMANENTE MAXPRINT PRETO CX12UN 709084",
+          "precoCusto": 12.97
+        },
+        {
+          "id": "gsm-14721",
+          "nome": "MARCADOR PERMANENTE MAXPRINT VERMELHO CX12UN 709099",
+          "precoCusto": 12.97
+        },
+        {
+          "id": "gsm-14720",
+          "nome": "MARCADOR QUADRO BRANCO MAXPRINT AZUL 709118",
+          "precoCusto": 14.89
         }
       ],
       "precosAlterados": []

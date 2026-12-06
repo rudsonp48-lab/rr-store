@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-05T20:18:36.968Z",
+  "syncedAt": "2026-12-06T14:58:11.307Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1119,
+  "count": 1123,
   "products": [
     {
       "id": "gsm-21601",
@@ -109,7 +109,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "48 em estoque"
+      "estoqueTexto": "23 em estoque"
     },
     {
       "id": "gsm-21591",
@@ -148,7 +148,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "291 em estoque"
+      "estoqueTexto": "90 em estoque"
     },
     {
       "id": "gsm-21571",
@@ -209,7 +209,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "183 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-21565",
@@ -312,7 +312,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "188 em estoque"
+      "estoqueTexto": "184 em estoque"
     },
     {
       "id": "gsm-21539",
@@ -338,7 +338,7 @@
         "ILUMINAÇÃO PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "54 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-21537",
@@ -364,7 +364,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "76 em estoque"
+      "estoqueTexto": "70 em estoque"
     },
     {
       "id": "gsm-21535",
@@ -377,7 +377,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "71 em estoque"
+      "estoqueTexto": "43 em estoque"
     },
     {
       "id": "gsm-21531",
@@ -403,7 +403,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "36 em estoque"
+      "estoqueTexto": "35 em estoque"
     },
     {
       "id": "gsm-21498",
@@ -416,7 +416,7 @@
         "LEHMOX",
         "SUPORTE LEHMOX"
       ],
-      "estoqueTexto": "485 em estoque"
+      "estoqueTexto": "479 em estoque"
     },
     {
       "id": "gsm-21497",
@@ -468,7 +468,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "39 em estoque"
+      "estoqueTexto": "38 em estoque"
     },
     {
       "id": "gsm-21493",
@@ -507,7 +507,7 @@
         "LEHMOX",
         "SUPORTE LEHMOX"
       ],
-      "estoqueTexto": "70 em estoque"
+      "estoqueTexto": "67 em estoque"
     },
     {
       "id": "gsm-21490",
@@ -562,7 +562,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "421 em estoque"
+      "estoqueTexto": "415 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -576,7 +576,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "930 em estoque"
+      "estoqueTexto": "924 em estoque"
     },
     {
       "id": "gsm-21484",
@@ -602,7 +602,7 @@
         "CAIXA DE SOM KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "6 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-21477",
@@ -696,19 +696,6 @@
       "estoqueTexto": "15 em estoque"
     },
     {
-      "id": "gsm-21431",
-      "originalId": 21431,
-      "nome": "FONE DE OUVIDO TWS PEINING PEI-P3306",
-      "sku": "PEI-P3306",
-      "precoCusto": 43.05,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/11/image-2026-11-18T091252.813.png",
-      "categorias": [
-        "FONE E MICROFONE PEINING",
-        "PEINING"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-21423",
       "originalId": 21423,
       "nome": "CAPACETE DE MOTOCICLETA STARMEGA COM VISEIRA ST-1119",
@@ -719,7 +706,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-21422",
@@ -744,7 +731,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "24 em estoque"
+      "estoqueTexto": "22 em estoque"
     },
     {
       "id": "gsm-21420",
@@ -757,7 +744,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "32 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-21419",
@@ -770,7 +757,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "27 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-21411",
@@ -782,7 +769,7 @@
       "categorias": [
         "ULTRAMAX"
       ],
-      "estoqueTexto": "2362 em estoque"
+      "estoqueTexto": "2349 em estoque"
     },
     {
       "id": "gsm-21410",
@@ -795,7 +782,7 @@
         "DESTAQUES",
         "ULTRAMAX"
       ],
-      "estoqueTexto": "1596 em estoque"
+      "estoqueTexto": "1496 em estoque"
     },
     {
       "id": "gsm-21406",
@@ -822,7 +809,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "31 em estoque"
     },
     {
       "id": "gsm-21354",
@@ -1018,7 +1005,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-21323",
@@ -1084,7 +1071,7 @@
         "CAIXA DE SOM KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-21282",
@@ -1178,6 +1165,19 @@
         "KNUP"
       ],
       "estoqueTexto": "56 em estoque"
+    },
+    {
+      "id": "gsm-21275",
+      "originalId": 21275,
+      "nome": "MASSAGEADOR CORPORAL KNUP KP-EM89",
+      "sku": "KP-EM89",
+      "precoCusto": 54.12,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/10/image-2026-10-29T160227.713.png",
+      "categorias": [
+        "ELETRO, CASA E COZINHA KNUP",
+        "KNUP"
+      ],
+      "estoqueTexto": "19 em estoque"
     },
     {
       "id": "gsm-21274",
@@ -1284,7 +1284,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "109 em estoque"
+      "estoqueTexto": "104 em estoque"
     },
     {
       "id": "gsm-21246",
@@ -1453,7 +1453,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "126 em estoque"
+      "estoqueTexto": "75 em estoque"
     },
     {
       "id": "gsm-21222",
@@ -1570,7 +1570,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "788 em estoque"
+      "estoqueTexto": "181 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -1739,7 +1739,7 @@
         "ELETRO, CASA E COZINHA SUMERX",
         "SUMEXR"
       ],
-      "estoqueTexto": "17 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-21080",
@@ -1765,7 +1765,7 @@
         "ELETRO, CASA E COZINHA SUMERX",
         "SUMEXR"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "16 em estoque"
     },
     {
       "id": "gsm-21078",
@@ -1804,7 +1804,7 @@
         "ELETRO, CASA E COZINHA SUMERX",
         "SUMEXR"
       ],
-      "estoqueTexto": "252 em estoque"
+      "estoqueTexto": "251 em estoque"
     },
     {
       "id": "gsm-21073",
@@ -1869,7 +1869,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "95 em estoque"
+      "estoqueTexto": "65 em estoque"
     },
     {
       "id": "gsm-21068",
@@ -2103,7 +2103,7 @@
         "CAIXA DE SOM KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-21008",
@@ -2233,7 +2233,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "65 em estoque"
+      "estoqueTexto": "61 em estoque"
     },
     {
       "id": "gsm-20977",
@@ -2599,7 +2599,7 @@
         "LEHMOX",
         "SUPORTE LEHMOX"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-20905",
@@ -2664,7 +2664,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "106 em estoque"
+      "estoqueTexto": "6 em estoque"
     },
     {
       "id": "gsm-20899",
@@ -2793,7 +2793,7 @@
       "categorias": [
         "DESTAQUES"
       ],
-      "estoqueTexto": "141 em estoque"
+      "estoqueTexto": "140 em estoque"
     },
     {
       "id": "gsm-20855",
@@ -2988,7 +2988,7 @@
         "APARADOR BMAX",
         "BMAX"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "31 em estoque"
     },
     {
       "id": "gsm-20820",
@@ -3040,7 +3040,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "502 em estoque"
+      "estoqueTexto": "482 em estoque"
     },
     {
       "id": "gsm-20815",
@@ -3053,7 +3053,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "177 em estoque"
+      "estoqueTexto": "167 em estoque"
     },
     {
       "id": "gsm-20814",
@@ -3066,7 +3066,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "54 em estoque"
+      "estoqueTexto": "52 em estoque"
     },
     {
       "id": "gsm-20804",
@@ -3118,7 +3118,7 @@
         "CABO E CARREGADOR KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "24 em estoque"
+      "estoqueTexto": "22 em estoque"
     },
     {
       "id": "gsm-20800",
@@ -3196,7 +3196,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "278 em estoque"
+      "estoqueTexto": "273 em estoque"
     },
     {
       "id": "gsm-20687",
@@ -3853,7 +3853,7 @@
       "precoCusto": 20.5,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T124717.455.png",
       "categorias": [],
-      "estoqueTexto": "40 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-20517",
@@ -4074,7 +4074,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "42 em estoque"
+      "estoqueTexto": "41 em estoque"
     },
     {
       "id": "gsm-20499",
@@ -4427,7 +4427,7 @@
         "ILUMINAÇÃO PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "33 em estoque"
+      "estoqueTexto": "32 em estoque"
     },
     {
       "id": "gsm-20442",
@@ -4612,7 +4612,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "11 em estoque"
     },
     {
       "id": "gsm-20346",
@@ -4708,7 +4708,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "10 em estoque"
     },
     {
       "id": "gsm-20338",
@@ -4835,7 +4835,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "137 em estoque"
+      "estoqueTexto": "129 em estoque"
     },
     {
       "id": "gsm-20326",
@@ -4900,7 +4900,7 @@
         "FONE LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "92 em estoque"
+      "estoqueTexto": "11 em estoque"
     },
     {
       "id": "gsm-20306",
@@ -5245,7 +5245,7 @@
         "ELETRO, CASA E COZINHA KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20085",
@@ -5349,7 +5349,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "159 em estoque"
+      "estoqueTexto": "149 em estoque"
     },
     {
       "id": "gsm-20074",
@@ -5362,7 +5362,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "52 em estoque"
+      "estoqueTexto": "48 em estoque"
     },
     {
       "id": "gsm-20073",
@@ -5662,7 +5662,7 @@
         "CABO E CARREGADOR IMENSO",
         "IMENSO"
       ],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-20009",
@@ -5993,7 +5993,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "280 em estoque"
+      "estoqueTexto": "278 em estoque"
     },
     {
       "id": "gsm-19781",
@@ -6028,7 +6028,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "52 em estoque"
+      "estoqueTexto": "51 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6274,7 +6274,7 @@
         "KNUP",
         "PROJETOR KNUP"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-19472",
@@ -6378,7 +6378,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "103 em estoque"
+      "estoqueTexto": "101 em estoque"
     },
     {
       "id": "gsm-19303",
@@ -6521,7 +6521,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "54 em estoque"
+      "estoqueTexto": "48 em estoque"
     },
     {
       "id": "gsm-19173",
@@ -6807,7 +6807,7 @@
         "CABO E CARREGADOR IMENSO",
         "IMENSO"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-19062",
@@ -6833,7 +6833,7 @@
         "CABO E CARREGADOR KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "106 em estoque"
+      "estoqueTexto": "102 em estoque"
     },
     {
       "id": "gsm-19059",
@@ -6859,7 +6859,7 @@
         "CABO E CARREGADOR KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "146 em estoque"
+      "estoqueTexto": "143 em estoque"
     },
     {
       "id": "gsm-19057",
@@ -6898,7 +6898,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "28 em estoque"
+      "estoqueTexto": "26 em estoque"
     },
     {
       "id": "gsm-19005",
@@ -7380,7 +7380,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "50 em estoque"
+      "estoqueTexto": "44 em estoque"
     },
     {
       "id": "gsm-18756",
@@ -8249,7 +8249,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "30 em estoque"
+      "estoqueTexto": "28 em estoque"
     },
     {
       "id": "gsm-18165",
@@ -8288,7 +8288,7 @@
         "FAM",
         "FONE FAM"
       ],
-      "estoqueTexto": "262 em estoque"
+      "estoqueTexto": "260 em estoque"
     },
     {
       "id": "gsm-18126",
@@ -8363,7 +8363,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "30 em estoque"
+      "estoqueTexto": "29 em estoque"
     },
     {
       "id": "gsm-18107",
@@ -8389,7 +8389,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "36 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-18104",
@@ -8974,7 +8974,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-18016",
@@ -9503,7 +9503,7 @@
       "precoCusto": 266.49,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/61SzxNyos5L._AC_UF8941000_QL80_.png",
       "categorias": [],
-      "estoqueTexto": "43 em estoque"
+      "estoqueTexto": "38 em estoque"
     },
     {
       "id": "gsm-17900",
@@ -9871,7 +9871,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-17828",
@@ -9897,7 +9897,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "92 em estoque"
+      "estoqueTexto": "85 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -9936,7 +9936,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "68 em estoque"
+      "estoqueTexto": "58 em estoque"
     },
     {
       "id": "gsm-17821",
@@ -10169,7 +10169,7 @@
         "BATERIA PORTÁTIL FAM",
         "KIMASTER"
       ],
-      "estoqueTexto": "259 em estoque"
+      "estoqueTexto": "256 em estoque"
     },
     {
       "id": "gsm-17594",
@@ -10511,7 +10511,7 @@
       "categorias": [
         "LEHMOX"
       ],
-      "estoqueTexto": "614 em estoque"
+      "estoqueTexto": "604 em estoque"
     },
     {
       "id": "gsm-17546",
@@ -10612,7 +10612,7 @@
         "FAM",
         "VEICULAR FAM"
       ],
-      "estoqueTexto": "74 em estoque"
+      "estoqueTexto": "67 em estoque"
     },
     {
       "id": "gsm-17276",
@@ -10836,19 +10836,6 @@
       "estoqueTexto": "103 em estoque"
     },
     {
-      "id": "gsm-17185",
-      "originalId": 17185,
-      "nome": "ESCORREDOR DE LOUÇAS BMAX BM-F1158",
-      "sku": "BM-F1158",
-      "precoCusto": 86.1,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/03/71RL7J9tfnL._AC_SL1250_.png",
-      "categorias": [
-        "BMAX",
-        "ELETRO, CASA E COZINHA BMAX"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-17184",
       "originalId": 17184,
       "nome": "CINTA POSTURAL BMAX BM-F1464",
@@ -10924,7 +10911,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "88 em estoque"
+      "estoqueTexto": "81 em estoque"
     },
     {
       "id": "gsm-17140",
@@ -10950,7 +10937,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "38 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-17138",
@@ -11184,7 +11171,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-16852",
@@ -11471,7 +11458,7 @@
         "INFORMÁTICA LEHMOX",
         "KNUP"
       ],
-      "estoqueTexto": "17 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-16593",
@@ -11520,7 +11507,7 @@
         "ILUMINAÇÃO PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "20 em estoque"
+      "estoqueTexto": "19 em estoque"
     },
     {
       "id": "gsm-16541",
@@ -11585,7 +11572,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "66 em estoque"
+      "estoqueTexto": "56 em estoque"
     },
     {
       "id": "gsm-16486",
@@ -11662,7 +11649,7 @@
         "LEHMOX",
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
-      "estoqueTexto": "233 em estoque"
+      "estoqueTexto": "218 em estoque"
     },
     {
       "id": "gsm-16338",
@@ -11918,7 +11905,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "14 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-16010",
@@ -11957,7 +11944,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "20 em estoque"
+      "estoqueTexto": "19 em estoque"
     },
     {
       "id": "gsm-16007",
@@ -11970,7 +11957,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "20 em estoque"
+      "estoqueTexto": "19 em estoque"
     },
     {
       "id": "gsm-16006",
@@ -12425,7 +12412,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "25 em estoque"
+      "estoqueTexto": "24 em estoque"
     },
     {
       "id": "gsm-15971",
@@ -12618,7 +12605,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "69 em estoque"
+      "estoqueTexto": "68 em estoque"
     },
     {
       "id": "gsm-15956",
@@ -13102,19 +13089,6 @@
       "estoqueTexto": "1 em estoque"
     },
     {
-      "id": "gsm-15916",
-      "originalId": 15916,
-      "nome": "15/704-70 STABILO BOSS C/4-1132012",
-      "sku": "1132012",
-      "precoCusto": 39.13,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/01/51N2iTV0fkL._AC_SL1000_.png",
-      "categorias": [
-        "CIS",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-15847",
       "originalId": 15847,
       "nome": "GARRAFA TÉRMICA BM-P2093",
@@ -13151,7 +13125,7 @@
         "B-TEK",
         "FERRAMENTA BMAX"
       ],
-      "estoqueTexto": "81 em estoque"
+      "estoqueTexto": "80 em estoque"
     },
     {
       "id": "gsm-15839",
@@ -13203,7 +13177,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "17 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-15674",
@@ -13379,7 +13353,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-15549",
@@ -13573,7 +13547,7 @@
       "categorias": [
         "PAPELARIA"
       ],
-      "estoqueTexto": "549 em estoque"
+      "estoqueTexto": "548 em estoque"
     },
     {
       "id": "gsm-15109",
@@ -13703,7 +13677,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "739 em estoque"
+      "estoqueTexto": "627 em estoque"
     },
     {
       "id": "gsm-14937",
@@ -13755,7 +13729,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-14932",
@@ -14064,7 +14038,7 @@
         "CARREGADOR FAM",
         "FAM"
       ],
-      "estoqueTexto": "202 em estoque"
+      "estoqueTexto": "142 em estoque"
     },
     {
       "id": "gsm-14893",
@@ -14077,7 +14051,7 @@
         "CARREGADOR FAM",
         "FAM"
       ],
-      "estoqueTexto": "92 em estoque"
+      "estoqueTexto": "32 em estoque"
     },
     {
       "id": "gsm-14835",
@@ -14142,7 +14116,7 @@
         "CAIXA DE SOM KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-14824",
@@ -14437,6 +14411,84 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "61 em estoque"
+    },
+    {
+      "id": "gsm-14730",
+      "originalId": 14730,
+      "nome": "LAPISEIRA MAXPRINT EASY AZUL 0,7MM 709209",
+      "sku": "C19SC709209",
+      "precoCusto": 9.42,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_NQ_NP_2X_790763-MLU74021425210_012024-F.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "40 em estoque"
+    },
+    {
+      "id": "gsm-14729",
+      "originalId": 14729,
+      "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
+      "sku": "C19SC709213",
+      "precoCusto": 9.42,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/71hEEjbloCL._AC_SY879_-1.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "47 em estoque"
+    },
+    {
+      "id": "gsm-14723",
+      "originalId": 14723,
+      "nome": "MARCADOR PERMANENTE MAXPRINT AZUL CX12UN 709070",
+      "sku": "C19SC709070",
+      "precoCusto": 12.97,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/master_caneta-marcador-permanente-5-7mm-caixa-com-12-unidades-azul-maxprint-709070-1c9d3dad.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "30 em estoque"
+    },
+    {
+      "id": "gsm-14722",
+      "originalId": 14722,
+      "nome": "MARCADOR PERMANENTE MAXPRINT PRETO CX12UN 709084",
+      "sku": "C19SC709084",
+      "precoCusto": 12.97,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/master_caneta-marcador-permanente-5-7mm-caixa-com-12-unidades-preto-maxprint-709084-99586ee0.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "26 em estoque"
+    },
+    {
+      "id": "gsm-14721",
+      "originalId": 14721,
+      "nome": "MARCADOR PERMANENTE MAXPRINT VERMELHO CX12UN 709099",
+      "sku": "C19SC709099",
+      "precoCusto": 12.97,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/marcador-permanente-maxprint-vermelho.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "45 em estoque"
+    },
+    {
+      "id": "gsm-14720",
+      "originalId": 14720,
+      "nome": "MARCADOR QUADRO BRANCO MAXPRINT AZUL 709118",
+      "sku": "C19SC709118",
+      "precoCusto": 14.89,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/D_Q_NP_2X_686789-MLU69585263078_052023-F.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "31 em estoque"
     }
   ]
 }
