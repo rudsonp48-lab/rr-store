@@ -1,31 +1,25 @@
 {
-  "executedAt": "2026-12-06T17:59:01.602Z",
-  "brasiliaTime": "06/12/2026, 14:59:01",
+  "executedAt": "2026-12-07T05:20:18.318Z",
+  "brasiliaTime": "07/12/2026, 02:20:18",
   "summary": {
-    "sousaTotal": 122,
-    "sousaNovos": 1,
+    "sousaTotal": 119,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1123,
     "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1245
+    "totalGeralSincronizado": 1242
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1782832234308-yQqe8",
-          "nome": "REDMI BUDS 8 ACTIVE BRANCO",
-          "preco": 105
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14719",
-          "nome": "MARCADOR QUADRO BRANCO MAXPRINT PRETO 709122",
+          "id": "gsm-14718",
+          "nome": "MARCADOR QUADRO BRANCO MAXPRINT VERMELHO 709137",
           "precoCusto": 14.89
         }
       ],
