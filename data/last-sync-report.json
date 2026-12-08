@@ -1,22 +1,82 @@
 {
-  "executedAt": "2026-12-08T17:25:25.170Z",
-  "brasiliaTime": "08/12/2026, 14:25:25",
+  "executedAt": "2026-12-08T20:34:25.954Z",
+  "brasiliaTime": "08/12/2026, 17:34:25",
   "summary": {
-    "sousaTotal": 113,
-    "sousaNovos": 1,
+    "sousaTotal": 122,
+    "sousaNovos": 13,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1126,
-    "gsmNovos": 10,
-    "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1239
+    "gsmTotal": 1122,
+    "gsmNovos": 3,
+    "gsmPrecosAlterados": 2,
+    "totalGeralSincronizado": 1244
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1772809438913-yQqe8",
-          "nome": "AMAZFIT ACTIVE 2 PREMIUM QUADRADO (SQUARE)",
-          "preco": 630
+          "id": "sousa-1772555627688-yQqe8",
+          "nome": "CEL.POCO C71 AZUL 128GB 4RAM",
+          "preco": 820
+        },
+        {
+          "id": "sousa-1769514750722-yQqe8",
+          "nome": "CEL.POCO C71 PRETO 128GB 4RAM",
+          "preco": 820
+        },
+        {
+          "id": "sousa-1769793158353-yQqe8",
+          "nome": "CEL.REALME C73 VERDE 256GB 8RAM",
+          "preco": 1070
+        },
+        {
+          "id": "sousa-1770126815835-yQqe8",
+          "nome": "FIRE TV STICK 4K AMAZON",
+          "preco": 270
+        },
+        {
+          "id": "sousa-1767729945813-yQqe8",
+          "nome": "KIT STARLINK MINI X INTERNET VIA SATELITE (ANTENA MINI + ROUTER)",
+          "preco": 419.99
+        },
+        {
+          "id": "sousa-1796138992312-yQqe8",
+          "nome": "TV STICK ANDROID",
+          "preco": 120
+        },
+        {
+          "id": "sousa-1781277290055-yQqe8",
+          "nome": "Unitv S1",
+          "preco": 370
+        },
+        {
+          "id": "sousa-1781277236695-yQqe8",
+          "nome": "Unitv v10",
+          "preco": 230
+        },
+        {
+          "id": "sousa-1781277158613-yQqe8",
+          "nome": "UNITV V12",
+          "preco": 280
+        },
+        {
+          "id": "sousa-1725373202955-yQqe8",
+          "nome": "XIAOMI SMART TV STICK 4K 2ND GEN",
+          "preco": 415
+        },
+        {
+          "id": "sousa-1796751918135-yQqe8",
+          "nome": "REDMI PAD 2 ROXO C/CAPA 256GB 8RAM",
+          "preco": 1550
+        },
+        {
+          "id": "sousa-1770129718932-yQqe8",
+          "nome": "XIAOMI SMART BAND 9 ACTIVE PRETA",
+          "preco": 140
+        },
+        {
+          "id": "sousa-1723502000706-yQqe8",
+          "nome": "FONTE 20W APPLE ORIGINAL ANATEL",
+          "preco": 125
         }
       ],
       "precosAlterados": []
@@ -24,57 +84,37 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21578",
-          "nome": "CONTROLE LEHMOX CAMUFLADO PS4 NY-3287",
-          "precoCusto": 53.3
+          "id": "gsm-21083",
+          "nome": "COPO TERMICO SUMERX 1200 COLOR YT-2025",
+          "precoCusto": 28.71
         },
         {
-          "id": "gsm-21577",
-          "nome": "CONTROLE LEHMOX CAMUFLADO PS3 NY-3292",
-          "precoCusto": 35.52
+          "id": "gsm-21081",
+          "nome": "GARRAFA 600ML SUMEXR YT-1072",
+          "precoCusto": 25.98
         },
         {
-          "id": "gsm-21576",
-          "nome": "CONTROLE LEHMOX PRETO PS4 NY-3392",
-          "precoCusto": 45.09
-        },
-        {
-          "id": "gsm-21433",
-          "nome": "CAIXA DE SOM SEM FIO 350W PEINING PEI-S138",
-          "precoCusto": 959.4
-        },
-        {
-          "id": "gsm-20171",
-          "nome": "CARREGADOR TPC 35w PEINING PEI-XC002",
-          "precoCusto": 20.24
-        },
-        {
-          "id": "gsm-20119",
-          "nome": "RADIO LEHMOX LES1088A",
-          "precoCusto": 61.5
-        },
-        {
-          "id": "gsm-19610",
-          "nome": "FONE LEHMOX GATO LEF-1032B",
-          "precoCusto": 49.2
-        },
-        {
-          "id": "gsm-14897",
-          "nome": "CABO LEHMOX IOS LE-2212-IOS",
-          "precoCusto": 3.14
-        },
-        {
-          "id": "gsm-14717",
-          "nome": "MARCADOR QUADRO BRANCO MAXPRINT VERDE 709141",
-          "precoCusto": 14.89
-        },
-        {
-          "id": "gsm-14716",
-          "nome": "PILHA ALCALINA MAXPRINT AA 1,5V CX2UN 756339",
-          "precoCusto": 2.58
+          "id": "gsm-19314",
+          "nome": "MINI VENTILADOR COM SPRAY BMAX BM-F1753",
+          "precoCusto": 46.46
         }
       ],
-      "precosAlterados": []
+      "precosAlterados": [
+        {
+          "id": "gsm-21080",
+          "nome": "GARRAFA 800ML SUMEXR YT-1073",
+          "precoAnterior": 25.97,
+          "precoNovo": 28.02,
+          "diferenca": 2.05
+        },
+        {
+          "id": "gsm-21077",
+          "nome": "GARRAFA SUMEXR 800ML YT-1065",
+          "precoAnterior": 25.97,
+          "precoNovo": 28.71,
+          "diferenca": 2.74
+        }
+      ]
     }
   }
 }
