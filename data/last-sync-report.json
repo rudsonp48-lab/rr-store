@@ -1,26 +1,77 @@
 {
-  "executedAt": "2026-12-07T05:20:18.318Z",
-  "brasiliaTime": "07/12/2026, 02:20:18",
+  "executedAt": "2026-12-08T17:25:25.170Z",
+  "brasiliaTime": "08/12/2026, 14:25:25",
   "summary": {
-    "sousaTotal": 119,
-    "sousaNovos": 0,
+    "sousaTotal": 113,
+    "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1123,
-    "gsmNovos": 1,
+    "gsmTotal": 1126,
+    "gsmNovos": 10,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1242
+    "totalGeralSincronizado": 1239
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1772809438913-yQqe8",
+          "nome": "AMAZFIT ACTIVE 2 PREMIUM QUADRADO (SQUARE)",
+          "preco": 630
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14718",
-          "nome": "MARCADOR QUADRO BRANCO MAXPRINT VERMELHO 709137",
+          "id": "gsm-21578",
+          "nome": "CONTROLE LEHMOX CAMUFLADO PS4 NY-3287",
+          "precoCusto": 53.3
+        },
+        {
+          "id": "gsm-21577",
+          "nome": "CONTROLE LEHMOX CAMUFLADO PS3 NY-3292",
+          "precoCusto": 35.52
+        },
+        {
+          "id": "gsm-21576",
+          "nome": "CONTROLE LEHMOX PRETO PS4 NY-3392",
+          "precoCusto": 45.09
+        },
+        {
+          "id": "gsm-21433",
+          "nome": "CAIXA DE SOM SEM FIO 350W PEINING PEI-S138",
+          "precoCusto": 959.4
+        },
+        {
+          "id": "gsm-20171",
+          "nome": "CARREGADOR TPC 35w PEINING PEI-XC002",
+          "precoCusto": 20.24
+        },
+        {
+          "id": "gsm-20119",
+          "nome": "RADIO LEHMOX LES1088A",
+          "precoCusto": 61.5
+        },
+        {
+          "id": "gsm-19610",
+          "nome": "FONE LEHMOX GATO LEF-1032B",
+          "precoCusto": 49.2
+        },
+        {
+          "id": "gsm-14897",
+          "nome": "CABO LEHMOX IOS LE-2212-IOS",
+          "precoCusto": 3.14
+        },
+        {
+          "id": "gsm-14717",
+          "nome": "MARCADOR QUADRO BRANCO MAXPRINT VERDE 709141",
           "precoCusto": 14.89
+        },
+        {
+          "id": "gsm-14716",
+          "nome": "PILHA ALCALINA MAXPRINT AA 1,5V CX2UN 756339",
+          "precoCusto": 2.58
         }
       ],
       "precosAlterados": []
