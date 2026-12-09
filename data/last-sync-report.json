@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-09T18:01:13.533Z",
-  "brasiliaTime": "09/12/2026, 15:01:13",
+  "executedAt": "2026-12-09T20:06:01.947Z",
+  "brasiliaTime": "09/12/2026, 17:06:01",
   "summary": {
-    "sousaTotal": 122,
+    "sousaTotal": 118,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1124,
-    "gsmNovos": 0,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1246
+    "totalGeralSincronizado": 1242
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -16,7 +16,13 @@
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "gsm-20609",
+          "nome": "CABO DE DADOS RAPIDO 1M TY-TY 9.1A IMENSO IMS-1843",
+          "precoCusto": 6.4
+        }
+      ],
       "precosAlterados": []
     }
   }
