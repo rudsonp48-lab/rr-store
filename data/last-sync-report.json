@@ -1,120 +1,49 @@
 {
-  "executedAt": "2026-12-08T20:34:25.954Z",
-  "brasiliaTime": "08/12/2026, 17:34:25",
+  "executedAt": "2026-12-09T13:49:48.480Z",
+  "brasiliaTime": "09/12/2026, 10:49:48",
   "summary": {
     "sousaTotal": 122,
-    "sousaNovos": 13,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1122,
-    "gsmNovos": 3,
-    "gsmPrecosAlterados": 2,
-    "totalGeralSincronizado": 1244
+    "gsmTotal": 1127,
+    "gsmNovos": 5,
+    "gsmPrecosAlterados": 0,
+    "totalGeralSincronizado": 1249
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1772555627688-yQqe8",
-          "nome": "CEL.POCO C71 AZUL 128GB 4RAM",
-          "preco": 820
-        },
-        {
-          "id": "sousa-1769514750722-yQqe8",
-          "nome": "CEL.POCO C71 PRETO 128GB 4RAM",
-          "preco": 820
-        },
-        {
-          "id": "sousa-1769793158353-yQqe8",
-          "nome": "CEL.REALME C73 VERDE 256GB 8RAM",
-          "preco": 1070
-        },
-        {
-          "id": "sousa-1770126815835-yQqe8",
-          "nome": "FIRE TV STICK 4K AMAZON",
-          "preco": 270
-        },
-        {
-          "id": "sousa-1767729945813-yQqe8",
-          "nome": "KIT STARLINK MINI X INTERNET VIA SATELITE (ANTENA MINI + ROUTER)",
-          "preco": 419.99
-        },
-        {
-          "id": "sousa-1796138992312-yQqe8",
-          "nome": "TV STICK ANDROID",
-          "preco": 120
-        },
-        {
-          "id": "sousa-1781277290055-yQqe8",
-          "nome": "Unitv S1",
-          "preco": 370
-        },
-        {
-          "id": "sousa-1781277236695-yQqe8",
-          "nome": "Unitv v10",
-          "preco": 230
-        },
-        {
-          "id": "sousa-1781277158613-yQqe8",
-          "nome": "UNITV V12",
-          "preco": 280
-        },
-        {
-          "id": "sousa-1725373202955-yQqe8",
-          "nome": "XIAOMI SMART TV STICK 4K 2ND GEN",
-          "preco": 415
-        },
-        {
-          "id": "sousa-1796751918135-yQqe8",
-          "nome": "REDMI PAD 2 ROXO C/CAPA 256GB 8RAM",
-          "preco": 1550
-        },
-        {
-          "id": "sousa-1770129718932-yQqe8",
-          "nome": "XIAOMI SMART BAND 9 ACTIVE PRETA",
-          "preco": 140
-        },
-        {
-          "id": "sousa-1723502000706-yQqe8",
-          "nome": "FONTE 20W APPLE ORIGINAL ANATEL",
-          "preco": 125
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21083",
-          "nome": "COPO TERMICO SUMERX 1200 COLOR YT-2025",
-          "precoCusto": 28.71
+          "id": "gsm-21637",
+          "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1015",
+          "precoCusto": 25.29
         },
         {
-          "id": "gsm-21081",
-          "nome": "GARRAFA 600ML SUMEXR YT-1072",
-          "precoCusto": 25.98
+          "id": "gsm-21636",
+          "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1023-20",
+          "precoCusto": 25.29
         },
         {
-          "id": "gsm-19314",
-          "nome": "MINI VENTILADOR COM SPRAY BMAX BM-F1753",
-          "precoCusto": 46.46
+          "id": "gsm-21635",
+          "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1023-20-PRETO",
+          "precoCusto": 25.29
+        },
+        {
+          "id": "gsm-21634",
+          "nome": "FONE LEHMOX GATINHO BLUETOOTH 5.3 LEF-1058A",
+          "precoCusto": 24.6
+        },
+        {
+          "id": "gsm-21593",
+          "nome": "GARRAFA BTOP TERMICA 430ML BP-11041",
+          "precoCusto": 25.97
         }
       ],
-      "precosAlterados": [
-        {
-          "id": "gsm-21080",
-          "nome": "GARRAFA 800ML SUMEXR YT-1073",
-          "precoAnterior": 25.97,
-          "precoNovo": 28.02,
-          "diferenca": 2.05
-        },
-        {
-          "id": "gsm-21077",
-          "nome": "GARRAFA SUMEXR 800ML YT-1065",
-          "precoAnterior": 25.97,
-          "precoNovo": 28.71,
-          "diferenca": 2.74
-        }
-      ]
+      "precosAlterados": []
     }
   }
 }

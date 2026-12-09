@@ -1,8 +1,60 @@
 {
-  "syncedAt": "2026-12-08T20:34:25.939Z",
+  "syncedAt": "2026-12-09T13:49:48.472Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1122,
+  "count": 1127,
   "products": [
+    {
+      "id": "gsm-21637",
+      "originalId": 21637,
+      "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1015",
+      "sku": "YT-1015",
+      "precoCusto": 25.29,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-09T092228.396.png",
+      "categorias": [
+        "SUMEXR"
+      ],
+      "estoqueTexto": "98 em estoque"
+    },
+    {
+      "id": "gsm-21636",
+      "originalId": 21636,
+      "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1023-20",
+      "sku": "YT-1023-20",
+      "precoCusto": 25.29,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-09T095052.189-1.png",
+      "categorias": [
+        "ELETRO, CASA E COZINHA SUMERX",
+        "SUMEXR"
+      ],
+      "estoqueTexto": "86 em estoque"
+    },
+    {
+      "id": "gsm-21635",
+      "originalId": 21635,
+      "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1023-20-PRETO",
+      "sku": "YT-1023-20-PRETO",
+      "precoCusto": 25.29,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-09T095328.674.png",
+      "categorias": [
+        "ELETRO, CASA E COZINHA SUMERX",
+        "SUMEXR"
+      ],
+      "estoqueTexto": "100 em estoque"
+    },
+    {
+      "id": "gsm-21634",
+      "originalId": 21634,
+      "nome": "FONE LEHMOX GATINHO BLUETOOTH 5.3 LEF-1058A",
+      "sku": "LEF-1058A",
+      "precoCusto": 24.6,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-09T091932.176.png",
+      "categorias": [
+        "FONE LEHMOX",
+        "LEHMOX",
+        "SOM E ILUMINAÇÃO LEHMOX"
+      ],
+      "estoqueTexto": "98 em estoque"
+    },
     {
       "id": "gsm-21601",
       "originalId": 21601,
@@ -112,6 +164,19 @@
       "estoqueTexto": "21 em estoque"
     },
     {
+      "id": "gsm-21593",
+      "originalId": 21593,
+      "nome": "GARRAFA BTOP TERMICA 430ML BP-11041",
+      "sku": "BP-11041",
+      "precoCusto": 25.97,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-09T095852.265.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "50 em estoque"
+    },
+    {
       "id": "gsm-21591",
       "originalId": 21591,
       "nome": "GARRAFA BTOP TERMICA 1000ML BP-11014",
@@ -203,7 +268,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "71 em estoque"
+      "estoqueTexto": "69 em estoque"
     },
     {
       "id": "gsm-21570",
@@ -406,7 +471,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-21531",
@@ -811,7 +876,7 @@
         "DESTAQUES",
         "ULTRAMAX"
       ],
-      "estoqueTexto": "1488 em estoque"
+      "estoqueTexto": "1477 em estoque"
     },
     {
       "id": "gsm-21406",
@@ -1586,7 +1651,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "139 em estoque"
+      "estoqueTexto": "124 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -1781,7 +1846,7 @@
         "ELETRO, CASA E COZINHA SUMERX",
         "SUMEXR"
       ],
-      "estoqueTexto": "50 em estoque"
+      "estoqueTexto": "27 em estoque"
     },
     {
       "id": "gsm-21080",
@@ -1794,7 +1859,7 @@
         "ELETRO, CASA E COZINHA SUMERX",
         "SUMEXR"
       ],
-      "estoqueTexto": "51 em estoque"
+      "estoqueTexto": "45 em estoque"
     },
     {
       "id": "gsm-21079",
@@ -2667,7 +2732,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "2486 em estoque"
+      "estoqueTexto": "2386 em estoque"
     },
     {
       "id": "gsm-20899",
@@ -5364,7 +5429,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20073",
@@ -5390,7 +5455,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "102 em estoque"
+      "estoqueTexto": "99 em estoque"
     },
     {
       "id": "gsm-20069",
@@ -6419,7 +6484,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "253 em estoque"
+      "estoqueTexto": "243 em estoque"
     },
     {
       "id": "gsm-19201",
@@ -6536,7 +6601,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "25 em estoque"
+      "estoqueTexto": "21 em estoque"
     },
     {
       "id": "gsm-19172",
@@ -6549,7 +6614,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "29 em estoque"
+      "estoqueTexto": "26 em estoque"
     },
     {
       "id": "gsm-19171",
@@ -6679,7 +6744,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "30 em estoque"
+      "estoqueTexto": "27 em estoque"
     },
     {
       "id": "gsm-19135",
@@ -8391,7 +8456,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "27 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-18104",
@@ -9873,7 +9938,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "37 em estoque"
+      "estoqueTexto": "35 em estoque"
     },
     {
       "id": "gsm-17828",
@@ -9925,7 +9990,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "53 em estoque"
+      "estoqueTexto": "52 em estoque"
     },
     {
       "id": "gsm-17821",
@@ -11483,7 +11548,7 @@
         "ILUMINAÇÃO PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "31 em estoque"
+      "estoqueTexto": "29 em estoque"
     },
     {
       "id": "gsm-16542",
@@ -11651,7 +11716,7 @@
         "CABO E CARREGADOR KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "18 em estoque"
     },
     {
       "id": "gsm-16285",
