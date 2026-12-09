@@ -1,13 +1,13 @@
 {
-  "executedAt": "2026-12-09T15:54:44.829Z",
-  "brasiliaTime": "09/12/2026, 12:54:44",
+  "executedAt": "2026-12-09T18:01:13.533Z",
+  "brasiliaTime": "09/12/2026, 15:01:13",
   "summary": {
     "sousaTotal": 122,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1124,
-    "gsmNovos": 5,
-    "gsmPrecosAlterados": 2,
+    "gsmNovos": 0,
+    "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1246
   },
   "alteracoesDetectadas": {
@@ -16,49 +16,8 @@
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-21575",
-          "nome": "CAIXA PEINING DE SOM 200W PEI-S134",
-          "precoCusto": 448.95
-        },
-        {
-          "id": "gsm-21574",
-          "nome": "MOUSE PEINING PAD COM RGB 40&#215;90 PEI-PAD02",
-          "precoCusto": 55.35
-        },
-        {
-          "id": "gsm-21573",
-          "nome": "ÓCULOS PEINING ESPORTIVO C/ IA PEI-GLS01",
-          "precoCusto": 369
-        },
-        {
-          "id": "gsm-21249",
-          "nome": "SMARTWATCH REVENGER RG-W72",
-          "precoCusto": 69.77
-        },
-        {
-          "id": "gsm-16596",
-          "nome": "SMARWATCH RG-W86MN",
-          "precoCusto": 78.17
-        }
-      ],
-      "precosAlterados": [
-        {
-          "id": "gsm-20082",
-          "nome": "FONTE KNUP COMPUTADOR 400W KP-532",
-          "precoAnterior": 86.59,
-          "precoNovo": 84.19,
-          "diferenca": -2.4
-        },
-        {
-          "id": "gsm-20080",
-          "nome": "SMART WATCH RG-W78",
-          "precoAnterior": 162.36,
-          "precoNovo": 119.06,
-          "diferenca": -43.3
-        }
-      ]
+      "novos": [],
+      "precosAlterados": []
     }
   }
 }
