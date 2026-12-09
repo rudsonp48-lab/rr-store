@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-09T13:49:48.480Z",
-  "brasiliaTime": "09/12/2026, 10:49:48",
+  "executedAt": "2026-12-09T15:54:44.829Z",
+  "brasiliaTime": "09/12/2026, 12:54:44",
   "summary": {
     "sousaTotal": 122,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1127,
+    "gsmTotal": 1124,
     "gsmNovos": 5,
-    "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1249
+    "gsmPrecosAlterados": 2,
+    "totalGeralSincronizado": 1246
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,32 +18,47 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21637",
-          "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1015",
-          "precoCusto": 25.29
+          "id": "gsm-21575",
+          "nome": "CAIXA PEINING DE SOM 200W PEI-S134",
+          "precoCusto": 448.95
         },
         {
-          "id": "gsm-21636",
-          "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1023-20",
-          "precoCusto": 25.29
+          "id": "gsm-21574",
+          "nome": "MOUSE PEINING PAD COM RGB 40&#215;90 PEI-PAD02",
+          "precoCusto": 55.35
         },
         {
-          "id": "gsm-21635",
-          "nome": "GARRAFA SUMEXR TERMICA 800ML YT-1023-20-PRETO",
-          "precoCusto": 25.29
+          "id": "gsm-21573",
+          "nome": "ÓCULOS PEINING ESPORTIVO C/ IA PEI-GLS01",
+          "precoCusto": 369
         },
         {
-          "id": "gsm-21634",
-          "nome": "FONE LEHMOX GATINHO BLUETOOTH 5.3 LEF-1058A",
-          "precoCusto": 24.6
+          "id": "gsm-21249",
+          "nome": "SMARTWATCH REVENGER RG-W72",
+          "precoCusto": 69.77
         },
         {
-          "id": "gsm-21593",
-          "nome": "GARRAFA BTOP TERMICA 430ML BP-11041",
-          "precoCusto": 25.97
+          "id": "gsm-16596",
+          "nome": "SMARWATCH RG-W86MN",
+          "precoCusto": 78.17
         }
       ],
-      "precosAlterados": []
+      "precosAlterados": [
+        {
+          "id": "gsm-20082",
+          "nome": "FONTE KNUP COMPUTADOR 400W KP-532",
+          "precoAnterior": 86.59,
+          "precoNovo": 84.19,
+          "diferenca": -2.4
+        },
+        {
+          "id": "gsm-20080",
+          "nome": "SMART WATCH RG-W78",
+          "precoAnterior": 162.36,
+          "precoNovo": 119.06,
+          "diferenca": -43.3
+        }
+      ]
     }
   }
 }
