@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-10T12:55:22.024Z",
+  "syncedAt": "2026-12-10T14:59:40.949Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 118,
+  "count": 117,
   "products": [
     {
       "link": "/pt-BR/p/cel-honor-play20c-64gb-4ram-gold/1793116095145-yQqe8",
@@ -805,15 +805,6 @@
       "categoriaSousa": "jbl"
     },
     {
-      "link": "/pt-BR/p/jbl-go5-camuflada/1773406437556-yQqe8",
-      "nome": "JBL GO5 CAMUFLADA",
-      "preco": 240,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1773406437556-yQqe8",
-      "categoriaSousa": "jbl"
-    },
-    {
       "link": "/pt-BR/p/jbl-go5-laranja/1796139330099-yQqe8",
       "nome": "JBL GO5 LARANJA",
       "preco": 240,
@@ -1021,6 +1012,15 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
+    },
+    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -1037,15 +1037,6 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
-    },
-    {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/xiaomi-tag-apple-e-android-c-4unidades-um-rastreador-inteligente-bluetooth/1776779344151-yQqe8",

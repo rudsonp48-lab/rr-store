@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-10T12:55:27.872Z",
-  "brasiliaTime": "10/12/2026, 09:55:27",
+  "executedAt": "2026-12-10T14:59:46.677Z",
+  "brasiliaTime": "10/12/2026, 11:59:46",
   "summary": {
-    "sousaTotal": 118,
+    "sousaTotal": 117,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1124,
-    "gsmNovos": 1,
+    "gsmNovos": 4,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1242
+    "totalGeralSincronizado": 1241
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,9 +18,24 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14729",
-          "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
-          "precoCusto": 9.42
+          "id": "gsm-19906",
+          "nome": "DOMINÓ KAPBOM KA-6949",
+          "precoCusto": 24.35
+        },
+        {
+          "id": "gsm-14723",
+          "nome": "MARCADOR PERMANENTE MAXPRINT AZUL CX12UN 709070",
+          "precoCusto": 12.97
+        },
+        {
+          "id": "gsm-14722",
+          "nome": "MARCADOR PERMANENTE MAXPRINT PRETO CX12UN 709084",
+          "precoCusto": 12.97
+        },
+        {
+          "id": "gsm-14721",
+          "nome": "MARCADOR PERMANENTE MAXPRINT VERMELHO CX12UN 709099",
+          "precoCusto": 12.97
         }
       ],
       "precosAlterados": []
