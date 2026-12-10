@@ -1,12 +1,12 @@
 {
-  "executedAt": "2026-12-10T14:59:46.677Z",
-  "brasiliaTime": "10/12/2026, 11:59:46",
+  "executedAt": "2026-12-10T17:18:32.185Z",
+  "brasiliaTime": "10/12/2026, 14:18:32",
   "summary": {
     "sousaTotal": 117,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1124,
-    "gsmNovos": 4,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1241
   },
@@ -18,24 +18,9 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-19906",
-          "nome": "DOMINÓ KAPBOM KA-6949",
-          "precoCusto": 24.35
-        },
-        {
-          "id": "gsm-14723",
-          "nome": "MARCADOR PERMANENTE MAXPRINT AZUL CX12UN 709070",
-          "precoCusto": 12.97
-        },
-        {
-          "id": "gsm-14722",
-          "nome": "MARCADOR PERMANENTE MAXPRINT PRETO CX12UN 709084",
-          "precoCusto": 12.97
-        },
-        {
-          "id": "gsm-14721",
-          "nome": "MARCADOR PERMANENTE MAXPRINT VERMELHO CX12UN 709099",
-          "precoCusto": 12.97
+          "id": "gsm-14720",
+          "nome": "MARCADOR QUADRO BRANCO MAXPRINT AZUL 709118",
+          "precoCusto": 14.89
         }
       ],
       "precosAlterados": []
