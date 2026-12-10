@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-10T17:18:32.185Z",
-  "brasiliaTime": "10/12/2026, 14:18:32",
+  "executedAt": "2026-12-10T19:23:29.307Z",
+  "brasiliaTime": "10/12/2026, 16:23:29",
   "summary": {
     "sousaTotal": 117,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1124,
-    "gsmNovos": 1,
+    "gsmTotal": 1123,
+    "gsmNovos": 8,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1241
+    "totalGeralSincronizado": 1240
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,9 +18,44 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14720",
-          "nome": "MARCADOR QUADRO BRANCO MAXPRINT AZUL 709118",
-          "precoCusto": 14.89
+          "id": "gsm-21658",
+          "nome": "MONITOR KNUP LCD 17,3 KP-TV17/B",
+          "precoCusto": 661.46
+        },
+        {
+          "id": "gsm-21657",
+          "nome": "EXTENSÃO KNUP COM 6 TOMADAS SL7006",
+          "precoCusto": 20.44
+        },
+        {
+          "id": "gsm-21656",
+          "nome": "PLACA KNUP DE TOMADA UNT-302BC",
+          "precoCusto": 19.25
+        },
+        {
+          "id": "gsm-21653",
+          "nome": "MOUSE KNUP COM FIO KP-MU008",
+          "precoCusto": 24.05
+        },
+        {
+          "id": "gsm-21652",
+          "nome": "LÂMPADA LEHMOX LED COLORIDA NY-33",
+          "precoCusto": 15.03
+        },
+        {
+          "id": "gsm-21651",
+          "nome": "MASSAGEADOR KNUP CORPORAL 3 EM 1 KP-EM19",
+          "precoCusto": 108.24
+        },
+        {
+          "id": "gsm-21650",
+          "nome": "MOUSE KNUP PARA COMPUTADOR KP-MU021",
+          "precoCusto": 48.11
+        },
+        {
+          "id": "gsm-17826",
+          "nome": "FONE DE OUVIDO TWS PEINING PEI-P3302",
+          "precoCusto": 23.32
         }
       ],
       "precosAlterados": []
