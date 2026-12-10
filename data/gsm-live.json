@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T20:06:01.938Z",
+  "syncedAt": "2026-12-10T12:55:27.865Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1124,
   "products": [
@@ -459,7 +459,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "163 em estoque"
+      "estoqueTexto": "159 em estoque"
     },
     {
       "id": "gsm-21539",
@@ -762,7 +762,7 @@
         "ELETRO, CASA E COZINHA KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-21451",
@@ -943,7 +943,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-21354",
@@ -1048,7 +1048,7 @@
         "ELETRO, CASA E COZINHA BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-21338",
@@ -1365,7 +1365,7 @@
         "CÂMERA KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-21269",
@@ -1678,7 +1678,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-21214",
@@ -1704,7 +1704,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "96 em estoque"
+      "estoqueTexto": "92 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -3018,7 +3018,7 @@
         "ELETRO, CASA E COZINHA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-20847",
@@ -3031,7 +3031,7 @@
         "LEHMOX",
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
-      "estoqueTexto": "373 em estoque"
+      "estoqueTexto": "363 em estoque"
     },
     {
       "id": "gsm-20846",
@@ -4276,19 +4276,6 @@
       "estoqueTexto": "9 em estoque"
     },
     {
-      "id": "gsm-20487",
-      "originalId": 20487,
-      "nome": "SMARTWATCH KAPBOM KA-W59 MINI",
-      "sku": "KA-W59 MINI",
-      "precoCusto": 94.1,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-13T105902.988.png",
-      "categorias": [
-        "KAPBOM",
-        "SMARTWATCH KAPBOM"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-20484",
       "originalId": 20484,
       "nome": "BARBEADOR BMAX BM-C082",
@@ -4521,7 +4508,7 @@
         "ILUMINAÇÃO PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "28 em estoque"
+      "estoqueTexto": "26 em estoque"
     },
     {
       "id": "gsm-20442",
@@ -4560,7 +4547,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "251 em estoque"
+      "estoqueTexto": "243 em estoque"
     },
     {
       "id": "gsm-20439",
@@ -4838,7 +4825,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-20335",
@@ -5665,7 +5652,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-20035",
@@ -5977,7 +5964,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "126 em estoque"
+      "estoqueTexto": "107 em estoque"
     },
     {
       "id": "gsm-19962",
@@ -6148,7 +6135,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "87 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6407,7 +6394,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "175 em estoque"
+      "estoqueTexto": "174 em estoque"
     },
     {
       "id": "gsm-19315",
@@ -6550,7 +6537,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-19200",
@@ -6745,7 +6732,7 @@
         "1HORA",
         "CAIXA DE SOM 1HORA"
       ],
-      "estoqueTexto": "170 em estoque"
+      "estoqueTexto": "168 em estoque"
     },
     {
       "id": "gsm-19139",
@@ -7591,7 +7578,7 @@
         "INFORMÁTICA KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "15 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-18514",
@@ -8395,7 +8382,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "1645 em estoque"
+      "estoqueTexto": "1635 em estoque"
     },
     {
       "id": "gsm-18156",
@@ -8408,7 +8395,7 @@
         "FAM",
         "FONE FAM"
       ],
-      "estoqueTexto": "237 em estoque"
+      "estoqueTexto": "227 em estoque"
     },
     {
       "id": "gsm-18126",
@@ -10082,7 +10069,7 @@
         "INFORMÁTICA KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "17 em estoque"
     },
     {
       "id": "gsm-17814",
@@ -10706,7 +10693,7 @@
         "FAM",
         "VEICULAR FAM"
       ],
-      "estoqueTexto": "44 em estoque"
+      "estoqueTexto": "24 em estoque"
     },
     {
       "id": "gsm-17276",
@@ -11756,7 +11743,7 @@
         "LEHMOX",
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
-      "estoqueTexto": "211 em estoque"
+      "estoqueTexto": "209 em estoque"
     },
     {
       "id": "gsm-16338",
@@ -13654,7 +13641,7 @@
         "KINGO",
         "SUPORTE KINGO"
       ],
-      "estoqueTexto": "201 em estoque"
+      "estoqueTexto": "91 em estoque"
     },
     {
       "id": "gsm-15108",
@@ -14505,6 +14492,19 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "40 em estoque"
+    },
+    {
+      "id": "gsm-14729",
+      "originalId": 14729,
+      "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
+      "sku": "C19SC709213",
+      "precoCusto": 9.42,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/71hEEjbloCL._AC_SY879_-1.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "47 em estoque"
     }
   ]
 }

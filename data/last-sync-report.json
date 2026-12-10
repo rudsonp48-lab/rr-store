@@ -1,6 +1,6 @@
 {
-  "executedAt": "2026-12-09T20:06:01.947Z",
-  "brasiliaTime": "09/12/2026, 17:06:01",
+  "executedAt": "2026-12-10T12:55:27.872Z",
+  "brasiliaTime": "10/12/2026, 09:55:27",
   "summary": {
     "sousaTotal": 118,
     "sousaNovos": 0,
@@ -18,9 +18,9 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-20609",
-          "nome": "CABO DE DADOS RAPIDO 1M TY-TY 9.1A IMENSO IMS-1843",
-          "precoCusto": 6.4
+          "id": "gsm-14729",
+          "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
+          "precoCusto": 9.42
         }
       ],
       "precosAlterados": []
