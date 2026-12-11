@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-11T14:35:56.734Z",
+  "syncedAt": "2026-12-11T16:39:52.062Z",
   "source": "https://sousagamestecnologia.kyte.site",
   "count": 113,
   "products": [
@@ -28,6 +28,15 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FEDF1A0D5-1EE3-457A-A4B0-748734B761D0.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1793116216207-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-14-azul-256gb-8ram-4g/1768937300639-yQqe8",
+      "nome": "CEL.NOTE 14 AZUL 256GB 8RAM 4G",
+      "preco": 1500,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F9235781E-AEF2-4AB8-BDDF-87D681947419.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1768937300639-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -730,15 +739,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBC644D42-6DE0-4B5E-917E-650272183A13.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1787759064308-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
-      "link": "/pt-BR/p/smart-band-11-active-preto/1787236098621-yQqe8",
-      "nome": "SMART BAND 11 ACTIVE PRETO",
-      "preco": 160,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F62FE655E-3ECA-41D0-AD8F-3FF93D0F2257.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1787236098621-yQqe8",
       "categoriaSousa": "relogio"
     },
     {

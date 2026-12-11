@@ -1,22 +1,22 @@
 {
-  "executedAt": "2026-12-11T14:36:07.592Z",
-  "brasiliaTime": "11/12/2026, 11:36:07",
+  "executedAt": "2026-12-11T16:39:57.740Z",
+  "brasiliaTime": "11/12/2026, 13:39:57",
   "summary": {
     "sousaTotal": 113,
     "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1123,
-    "gsmNovos": 3,
+    "gsmTotal": 1124,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1236
+    "totalGeralSincronizado": 1237
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1728486715038-yQqe8",
-          "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
-          "preco": 320
+          "id": "sousa-1768937300639-yQqe8",
+          "nome": "CEL.NOTE 14 AZUL 256GB 8RAM 4G",
+          "preco": 1500
         }
       ],
       "precosAlterados": []
@@ -24,18 +24,8 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14733",
-          "nome": "LAPISEIRA MAXPRINT BLISS 0,7MM 70000116",
-          "precoCusto": 35.38
-        },
-        {
-          "id": "gsm-14732",
-          "nome": "LAPISEIRA MAXPRINT BOLD 0,7MM 70000118",
-          "precoCusto": 35.38
-        },
-        {
-          "id": "gsm-14731",
-          "nome": "LAPISEIRA MAXPRINT EASY VERMELHA 0,5MM 709194",
+          "id": "gsm-14730",
+          "nome": "LAPISEIRA MAXPRINT EASY AZUL 0,7MM 709209",
           "precoCusto": 9.42
         }
       ],
