@@ -1,61 +1,42 @@
 {
-  "executedAt": "2026-12-10T19:23:29.307Z",
-  "brasiliaTime": "10/12/2026, 16:23:29",
+  "executedAt": "2026-12-11T14:36:07.592Z",
+  "brasiliaTime": "11/12/2026, 11:36:07",
   "summary": {
-    "sousaTotal": 117,
-    "sousaNovos": 0,
+    "sousaTotal": 113,
+    "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1123,
-    "gsmNovos": 8,
+    "gsmNovos": 3,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1240
+    "totalGeralSincronizado": 1236
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1728486715038-yQqe8",
+          "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
+          "preco": 320
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21658",
-          "nome": "MONITOR KNUP LCD 17,3 KP-TV17/B",
-          "precoCusto": 661.46
+          "id": "gsm-14733",
+          "nome": "LAPISEIRA MAXPRINT BLISS 0,7MM 70000116",
+          "precoCusto": 35.38
         },
         {
-          "id": "gsm-21657",
-          "nome": "EXTENSÃO KNUP COM 6 TOMADAS SL7006",
-          "precoCusto": 20.44
+          "id": "gsm-14732",
+          "nome": "LAPISEIRA MAXPRINT BOLD 0,7MM 70000118",
+          "precoCusto": 35.38
         },
         {
-          "id": "gsm-21656",
-          "nome": "PLACA KNUP DE TOMADA UNT-302BC",
-          "precoCusto": 19.25
-        },
-        {
-          "id": "gsm-21653",
-          "nome": "MOUSE KNUP COM FIO KP-MU008",
-          "precoCusto": 24.05
-        },
-        {
-          "id": "gsm-21652",
-          "nome": "LÂMPADA LEHMOX LED COLORIDA NY-33",
-          "precoCusto": 15.03
-        },
-        {
-          "id": "gsm-21651",
-          "nome": "MASSAGEADOR KNUP CORPORAL 3 EM 1 KP-EM19",
-          "precoCusto": 108.24
-        },
-        {
-          "id": "gsm-21650",
-          "nome": "MOUSE KNUP PARA COMPUTADOR KP-MU021",
-          "precoCusto": 48.11
-        },
-        {
-          "id": "gsm-17826",
-          "nome": "FONE DE OUVIDO TWS PEINING PEI-P3302",
-          "precoCusto": 23.32
+          "id": "gsm-14731",
+          "nome": "LAPISEIRA MAXPRINT EASY VERMELHA 0,5MM 709194",
+          "precoCusto": 9.42
         }
       ],
       "precosAlterados": []
