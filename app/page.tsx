@@ -52,7 +52,7 @@ type QuickFilterId =
   | 'ssd';
 
 // Cache da última versão publicada pelo painel (abre a loja instantaneamente na próxima visita)
-const SETTINGS_CACHE_KEY = 'rr_store_settings_cache_v15';
+const SETTINGS_CACHE_KEY = 'rr_store_settings_cache_v16';
 const CURRENT_PRICE_CATALOG_VERSION = 15;
 
 const LOCAL_CURATED_MAP = new Map<string, Product>(PRODUCTS.map((p) => [p.id, p]));
@@ -599,6 +599,7 @@ export default function RRStorePage() {
       localStorage.removeItem('rr_store_settings_cache_v3');
       localStorage.removeItem('rr_store_settings_cache_v4');
       localStorage.removeItem('rr_store_settings_cache_v5');
+      localStorage.removeItem('rr_store_settings_cache_v15');
 
       const cached = localStorage.getItem(SETTINGS_CACHE_KEY);
       if (cached) {

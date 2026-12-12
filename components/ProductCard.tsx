@@ -46,11 +46,17 @@ function ProductCard({
 }: ProductCardProps) {
   const [justAdded, setJustAdded] = useState(false);
   const [activeProduct, setActiveProduct] = useState<Product>(product);
+  const [imgFailed, setImgFailed] = useState(false);
 
   // Sincroniza se o produto mudar externamente
   React.useEffect(() => {
     setActiveProduct(product);
+    setImgFailed(false);
   }, [product]);
+
+  React.useEffect(() => {
+    setImgFailed(false);
+  }, [activeProduct.imagem]);
 
   // Variantes e Irmãos Reais do Catálogo
   const variantConfig = useMemo(
@@ -168,15 +174,29 @@ function ProductCard({
           isApple ? 'bg-white p-3' : 'bg-[#F8F9FA]'
         } overflow-hidden select-none`}
       >
-        <img
-          src={activeProduct.imagem}
-          alt={activeProduct.nome}
-          loading="lazy"
-          decoding="async"
-          className={`w-full h-full ${
-            isApple ? 'object-contain' : 'object-cover'
-          } object-center group-hover:scale-105 transition-transform duration-500 ease-out`}
-        />
+        {activeProduct.imagem && !imgFailed ? (
+          <img
+            src={activeProduct.imagem}
+            alt={activeProduct.nome}
+            loading="lazy"
+            decoding="async"
+            onError={() => setImgFailed(true)}
+            className={`w-full h-full ${
+              isApple ? 'object-contain' : 'object-cover'
+            } object-center group-hover:scale-105 transition-transform duration-500 ease-out`}
+          />
+        ) : (
+          <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-zinc-100 to-zinc-200/70 p-4 text-center">
+            <img
+              src="/rr-mobile-logo.jpg"
+              alt="RR Mobile"
+              className="w-14 h-14 rounded-2xl object-cover shadow-md mb-2 opacity-90"
+            />
+            <span className="text-[10px] font-bold uppercase tracking-wider text-zinc-500">
+              RR Mobile DF
+            </span>
+          </div>
+        )}
 
         {/* Setas Laterais para Deslizar Cores (quando houver +1 cor) */}
         {variantConfig.hasColorOptions && (

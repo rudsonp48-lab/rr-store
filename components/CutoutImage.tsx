@@ -301,48 +301,82 @@ interface CutoutImageProps {
 }
 
 export default function CutoutImage({ src, alt, className = '', style }: CutoutImageProps) {
-  const isStaticCutout = src.startsWith('/apple-cutouts/');
+  const safeSrc = (src || '').trim();
+  const isStaticCutout = safeSrc.startsWith('/apple-cutouts/');
+  const [imgFailed, setImgFailed] = useState(false);
   const [state, setState] = useState<{ src: string; url: string | null; done: boolean }>(() => ({
-    src,
-    url: isStaticCutout ? src : cache.get(src) ?? null,
-    done: isStaticCutout || cache.has(src),
+    src: safeSrc,
+    url: isStaticCutout ? safeSrc : cache.get(safeSrc) ?? null,
+    done: !safeSrc || isStaticCutout || cache.has(safeSrc),
   }));
 
   useEffect(() => {
     let alive = true;
-    if (src.startsWith('/apple-cutouts/')) {
-      cache.set(src, src);
-      setState({ src, url: src, done: true });
+    setImgFailed(false);
+    if (!safeSrc) {
+      setState({ src: '', url: null, done: true });
       return;
     }
-    if (cache.has(src)) {
-      setState({ src, url: cache.get(src) ?? null, done: true });
+    if (safeSrc.startsWith('/apple-cutouts/')) {
+      cache.set(safeSrc, safeSrc);
+      setState({ src: safeSrc, url: safeSrc, done: true });
       return;
     }
-    setState({ src, url: null, done: false });
-    getCutout(src).then((url) => {
-      if (alive) setState({ src, url, done: true });
+    if (cache.has(safeSrc)) {
+      setState({ src: safeSrc, url: cache.get(safeSrc) ?? null, done: true });
+      return;
+    }
+    setState({ src: safeSrc, url: null, done: false });
+    getCutout(safeSrc).then((url) => {
+      if (alive) setState({ src: safeSrc, url, done: true });
     });
     return () => {
       alive = false;
     };
-  }, [src]);
+  }, [safeSrc]);
 
-  const ready = state.src === src && state.done;
+  if (!safeSrc || imgFailed) {
+    return (
+      <div
+        aria-label={alt}
+        className={`${className} flex items-center justify-center`}
+        style={style}
+      >
+        <img
+          src="/rr-mobile-logo.jpg"
+          alt={alt}
+          className="w-16 h-16 rounded-2xl object-cover opacity-85 shadow-sm"
+          draggable={false}
+        />
+      </div>
+    );
+  }
+
+  const ready = state.src === safeSrc && state.done;
 
   if (ready && state.url) {
-    return <img src={state.url} alt={alt} className={className} style={style} draggable={false} />;
+    return (
+      <img
+        src={state.url}
+        alt={alt}
+        className={className}
+        style={style}
+        draggable={false}
+        onError={() => setImgFailed(true)}
+      />
+    );
   }
 
   if (ready && !state.url) {
     // Foto com cenário: mostra original com cantos arredondados
     return (
       <img
-        src={src}
+        src={safeSrc}
         alt={alt}
         className={`${className} rounded-[32px]`}
         style={style}
         draggable={false}
+        onError={() => setImgFailed(true)}
       />
     );
   }

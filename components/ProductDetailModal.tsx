@@ -251,8 +251,15 @@ export default function ProductDetailModal({
                 />
               ) : (
                 <img
-                  src={currentMainImage}
+                  src={currentMainImage || '/rr-mobile-logo.jpg'}
                   alt={activeProduct.nome}
+                  onError={(e) => {
+                    const img = e.currentTarget;
+                    if (!img.dataset.fallback) {
+                      img.dataset.fallback = '1';
+                      img.src = '/rr-mobile-logo.jpg';
+                    }
+                  }}
                   className="max-h-full max-w-full object-contain rounded-[24px] shadow-[0_20px_38px_rgba(45,27,78,0.22)] transition-all duration-300"
                 />
               )}
@@ -496,8 +503,15 @@ export default function ProductDetailModal({
               className="relative w-full max-w-md sm:max-w-lg aspect-square rounded-3xl bg-[#F8F9FA] border border-zinc-200/90 overflow-hidden flex items-center justify-center p-4 sm:p-8 select-none shadow-xs"
             >
               <img
-                src={currentMainImage}
+                src={currentMainImage || '/rr-mobile-logo.jpg'}
                 alt={activeProduct.nome}
+                onError={(e) => {
+                  const img = e.currentTarget;
+                  if (!img.dataset.fallback) {
+                    img.dataset.fallback = '1';
+                    img.src = '/rr-mobile-logo.jpg';
+                  }
+                }}
                 className="w-full h-full object-contain hover:scale-105 transition-transform duration-500"
               />
 

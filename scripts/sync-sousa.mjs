@@ -67,6 +67,25 @@ function parsePrice(txt) {
   return Number(m.replace(/\./g, '').replace(',', '.')) || 0;
 }
 
+function extractCardImage(part) {
+  const imgTags = part.match(/<img\b[^>]*>/gi) || [];
+  for (const tag of imgTags) {
+    const alt = (tag.match(/\balt="([^"]*)"/i)?.[1] || '').trim();
+    const cls = tag.match(/\bclass="([^"]*)"/i)?.[1] || '';
+    const src = tag.match(/\bsrc="([^"]+)"/i)?.[1] || '';
+    if (!src || src.startsWith('data:')) continue;
+    if (/^blur-/i.test(alt) || /\bblur-\[/.test(cls)) continue;
+    return decode(src).replace('thumb_280_', '');
+  }
+  for (const tag of imgTags) {
+    const src = tag.match(/\bsrc="([^"]+)"/i)?.[1] || '';
+    if (src && !src.startsWith('data:')) {
+      return decode(src).replace('thumb_280_', '');
+    }
+  }
+  return '';
+}
+
 function parseCards(html) {
   const items = [];
   // cada card de produto é um <a href="/pt-BR/p/<slug>/<id>">...</a>
@@ -75,13 +94,12 @@ function parseCards(html) {
     const link = part.match(/^href="(\/pt-BR\/p\/[^"]+)"/);
     const name = part.match(/data-testid="name-product-home"[^>]*>([^<]*)</);
     const price = part.match(/data-testid="price-product-home"[^>]*>([^<]*)</);
-    const img = part.match(/<img[^>]*alt="(?!blur-)[^"]*"[^>]*src="([^"]+)"/);
     if (!name || !price) continue;
     items.push({
       link: link ? link[1] : '',
       nome: decode(name[1]).replace(/\s+/g, ' '),
       preco: parsePrice(price[1]),
-      imagem: img ? decode(img[1]).replace('thumb_280_', '') : '',
+      imagem: extractCardImage(part),
       esgotado: /esgotado|sem estoque/i.test(part.slice(0, 2500)),
     });
   }

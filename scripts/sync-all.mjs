@@ -85,6 +85,25 @@ function parsePrice(txt) {
   return Number(m.replace(/\./g, '').replace(',', '.')) || 0;
 }
 
+function extractSousaImage(part) {
+  const imgTags = part.match(/<img\b[^>]*>/gi) || [];
+  for (const tag of imgTags) {
+    const alt = (tag.match(/\balt="([^"]*)"/i)?.[1] || '').trim();
+    const cls = tag.match(/\bclass="([^"]*)"/i)?.[1] || '';
+    const src = tag.match(/\bsrc="([^"]+)"/i)?.[1] || '';
+    if (!src || src.startsWith('data:')) continue;
+    if (/^blur-/i.test(alt) || /\bblur-\[/.test(cls)) continue;
+    return decodeHtml(src).replace('thumb_280_', '');
+  }
+  for (const tag of imgTags) {
+    const src = tag.match(/\bsrc="([^"]+)"/i)?.[1] || '';
+    if (src && !src.startsWith('data:')) {
+      return decodeHtml(src).replace('thumb_280_', '');
+    }
+  }
+  return '';
+}
+
 function parseSousaCards(html) {
   const items = [];
   const parts = html.split(/(?=href="\/pt-BR\/p\/)/).slice(1);
@@ -92,13 +111,12 @@ function parseSousaCards(html) {
     const link = part.match(/^href="(\/pt-BR\/p\/[^"]+)"/);
     const name = part.match(/data-testid="name-product-home"[^>]*>([^<]*)</);
     const price = part.match(/data-testid="price-product-home"[^>]*>([^<]*)</);
-    const img = part.match(/<img[^>]*alt="(?!blur-)[^"]*"[^>]*src="([^"]+)"/);
     if (!name || !price) continue;
     items.push({
       link: link ? link[1] : '',
       nome: decodeHtml(name[1]).replace(/\s+/g, ' '),
       preco: parsePrice(price[1]),
-      imagem: img ? decodeHtml(img[1]).replace('thumb_280_', '') : '',
+      imagem: extractSousaImage(part),
       esgotado: /esgotado|sem estoque/i.test(part.slice(0, 2500)),
     });
   }
@@ -176,6 +194,9 @@ async function syncSousa() {
 
   for (const curr of currentProducts) {
     const prev = prevMap.get(curr.id) || prevMap.get(curr.link) || prevMap.get(curr.nome);
+    if (!curr.imagem && prev?.imagem) {
+      curr.imagem = prev.imagem;
+    }
     if (!prev) {
       newItems.push({ id: curr.id, nome: curr.nome, preco: curr.preco });
     } else if (Math.abs(prev.preco - curr.preco) >= 1) {
