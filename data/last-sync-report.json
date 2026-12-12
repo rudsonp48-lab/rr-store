@@ -1,107 +1,47 @@
 {
-  "executedAt": "2026-12-11T18:43:20.936Z",
-  "brasiliaTime": "11/12/2026, 15:43:20",
+  "executedAt": "2026-12-12T12:19:44.366Z",
+  "brasiliaTime": "12/12/2026, 09:19:44",
   "summary": {
-    "sousaTotal": 129,
-    "sousaNovos": 18,
+    "sousaTotal": 134,
+    "sousaNovos": 6,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1124,
+    "gsmTotal": 1123,
     "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1253
+    "totalGeralSincronizado": 1257
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1770773474074-yQqe8",
-          "nome": "CEL.NOTE 14S AZUL 256GB 8RAM",
-          "preco": 1500
+          "id": "sousa-1768506102878-yQqe8",
+          "nome": "CEL.SAMSUNG GALAXY A07 4GB 128GB PRETO",
+          "preco": 780
         },
         {
-          "id": "sousa-1770773426066-yQqe8",
-          "nome": "CEL.NOTE 14S PRETO 256GB 8RAM",
-          "preco": 1500
+          "id": "sousa-1772809438913-yQqe8",
+          "nome": "AMAZFIT ACTIVE 2 PREMIUM QUADRADO (SQUARE)",
+          "preco": 600
         },
         {
-          "id": "sousa-1772545321513-yQqe8",
-          "nome": "CEL.NOTE 15 PRO 5G PRETO 256GB 8RAM",
-          "preco": 2000
+          "id": "sousa-1726663840199-yQqe8",
+          "nome": "REDMI WATCH 5 ACTIVE PRETO",
+          "preco": 210
         },
         {
-          "id": "sousa-1772544689166-yQqe8",
-          "nome": "CEL.NOTE 15 PRO PLUS AZUL 512GB 5G",
-          "preco": 2600
+          "id": "sousa-1787083435883-yQqe8",
+          "nome": "MEMÓRIA MICRO SD 4k EXTREME 64GB 170MB/s",
+          "preco": 160
         },
         {
-          "id": "sousa-1797008385559-yQqe8",
-          "nome": "CEL.NOTE 15 PRO PLUS MARRON 512GB 5G",
-          "preco": 2600
+          "id": "sousa-1797015220821-yQqe8",
+          "nome": "MEMÓRIA MICRO SD 4k EXTREME PRO 128GB 200MB/s",
+          "preco": 210
         },
         {
-          "id": "sousa-1797008335074-yQqe8",
-          "nome": "CEL.NOTE 15 PRO PLUS PRETO 512GB 5G",
-          "preco": 2600
-        },
-        {
-          "id": "sousa-1768578859521-yQqe8",
-          "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
-          "preco": 1150
-        },
-        {
-          "id": "sousa-1768579573916-yQqe8",
-          "nome": "CEL.POCO C85 ROXO 256GB 8RAM",
-          "preco": 1150
-        },
-        {
-          "id": "sousa-1768579777674-yQqe8",
-          "nome": "CEL.POCO C85 VERDE 256GB 8RAM",
-          "preco": 1150
-        },
-        {
-          "id": "sousa-1797008950384-yQqe8",
-          "nome": "CEL.POCO X8 PRO AMARELO 256GB 8RAM 5G",
-          "preco": 2600
-        },
-        {
-          "id": "sousa-1791562282624-yQqe8",
-          "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
-          "preco": 2600
-        },
-        {
-          "id": "sousa-1790268891614-yQqe8",
-          "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
-          "preco": 2600
-        },
-        {
-          "id": "sousa-1797008884970-yQqe8",
-          "nome": "CEL.POCO X8 PRO VERDE 256GB 8RAM 5G",
-          "preco": 2600
-        },
-        {
-          "id": "sousa-1774976321957-yQqe8",
-          "nome": "CEL.X7 PRO 512GB VERDE 12RAM 5G",
-          "preco": 2500
-        },
-        {
-          "id": "sousa-1770384233054-yQqe8",
-          "nome": "CEL.X7 PRO PRETO 512GB 12RAM 5G",
-          "preco": 2500
-        },
-        {
-          "id": "sousa-1797010520579-yQqe8",
-          "nome": "AMAZFIT BALANCE 3",
-          "preco": 1600
-        },
-        {
-          "id": "sousa-1742936334049-yQqe8",
-          "nome": "HAYLOU SOLAR LITE 2 PRETO",
-          "preco": 145
-        },
-        {
-          "id": "sousa-1770386302523-yQqe8",
-          "nome": "HAYLOU SOLAR ULTRA PRETO",
-          "preco": 300
+          "id": "sousa-1797015424107-yQqe8",
+          "nome": "MEMÓRIA MICRO SD 4k EXTREME PRO 256GB 200MB/s",
+          "preco": 430
         }
       ],
       "precosAlterados": []
@@ -109,9 +49,9 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14729",
-          "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
-          "precoCusto": 9.42
+          "id": "gsm-21535",
+          "nome": "POWER BANK PEINING 20000MAH WUP-1040",
+          "precoCusto": 73.8
         }
       ],
       "precosAlterados": []
