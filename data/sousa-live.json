@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-12T14:47:01.801Z",
+  "syncedAt": "2026-12-12T18:02:41.302Z",
   "source": "https://sousagamestecnologia.kyte.site",
   "count": 118,
   "products": [
@@ -364,24 +364,6 @@
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
-      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
-      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
-      "preco": 850,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793979913791-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/tab-honor-pad-x8a-gray-128gb-4ram-com-capa-tela-11/1795013177342-yQqe8",
-      "nome": "TAB.HONOR PAD X8a GRAY 128GB 4RAM COM CAPA TELA 11",
-      "preco": 1080,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFEE0778-900B-49AD-9F9D-8C5010C7EA20.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795013177342-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
       "link": "/pt-BR/p/cabo-fortrek-usbc-to-usbc-2m-3a-u222-black-edition/1764877669056-yQqe8",
       "nome": "CABO FORTREK USB-C to USB-C 2M 3A U222 BLACK EDITION",
       "preco": 13,
@@ -598,6 +580,24 @@
       "categoriaSousa": "fortrek"
     },
     {
+      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
+      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
+      "preco": 850,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1793979913791-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/tab-honor-pad-x8a-gray-128gb-4ram-com-capa-tela-11/1795013177342-yQqe8",
+      "nome": "TAB.HONOR PAD X8a GRAY 128GB 4RAM COM CAPA TELA 11",
+      "preco": 1080,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFEE0778-900B-49AD-9F9D-8C5010C7EA20.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795013177342-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
       "link": "/pt-BR/p/amazfit-active-2-premium-quadrado-square/1772809438913-yQqe8",
       "nome": "AMAZFIT ACTIVE 2 PREMIUM QUADRADO (SQUARE)",
       "preco": 600,
@@ -733,6 +733,15 @@
       "categoriaSousa": "relogio"
     },
     {
+      "link": "/pt-BR/p/haylou-watch-3-1atm-preto/1786195687658-yQqe8",
+      "nome": "HAYLOU WATCH 3 1ATM PRETO",
+      "preco": 150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE09E7736-AD2E-4DFC-A12B-1EA0DC40E572.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1786195687658-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
       "link": "/pt-BR/p/mibro-lite-3-pro-khaki-rose-gold/1795791070579-yQqe8",
       "nome": "MIBRO LITE 3 PRO KHAKI ROSE GOLD",
       "preco": 250,
@@ -812,15 +821,6 @@
       "esgotado": false,
       "id": "sousa-1785864842873-yQqe8",
       "categoriaSousa": "ssd"
-    },
-    {
-      "link": "/pt-BR/p/jbl-go5-amarelo/1796139213793-yQqe8",
-      "nome": "JBL GO5 AMARELO",
-      "preco": 240,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD0EFB309-67FD-4A41-9BF8-6A1FAC3FDE14.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1796139213793-yQqe8",
-      "categoriaSousa": "jbl"
     },
     {
       "link": "/pt-BR/p/jbl-go5-vermelha/1783086698902-yQqe8",

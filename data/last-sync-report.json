@@ -1,22 +1,22 @@
 {
-  "executedAt": "2026-12-12T14:47:07.965Z",
-  "brasiliaTime": "12/12/2026, 11:47:07",
+  "executedAt": "2026-12-12T18:02:47.652Z",
+  "brasiliaTime": "12/12/2026, 15:02:47",
   "summary": {
     "sousaTotal": 118,
     "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1127,
-    "gsmNovos": 5,
+    "gsmTotal": 1131,
+    "gsmNovos": 7,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1245
+    "totalGeralSincronizado": 1249
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1723501191518-yQqe8",
-          "nome": "CARREGADOR TOSHIBA AA C/4 2.600mAh",
-          "preco": 99
+          "id": "sousa-1786195687658-yQqe8",
+          "nome": "HAYLOU WATCH 3 1ATM PRETO",
+          "preco": 150
         }
       ],
       "precosAlterados": []
@@ -24,29 +24,39 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21679",
-          "nome": "SUPORTE PARA ESPELHO RETROVISOR DE CARRO OBERON OR-SP29",
-          "precoCusto": 10.22
+          "id": "gsm-21675",
+          "nome": "SUPORTE UNIVERSAL DE PAREDE PARA TVS OBERON OR-SP81",
+          "precoCusto": 54.12
         },
         {
-          "id": "gsm-21678",
-          "nome": "CONTROLE DE JOGOS KNUP KP-GM044",
-          "precoCusto": 96.21
+          "id": "gsm-21674",
+          "nome": "BASE DE CARREGAMENTO PARA CONTROLES DE PS4 KNUP KP-LC01",
+          "precoCusto": 24.05
         },
         {
-          "id": "gsm-21677",
-          "nome": "SUPORTE AUTOMOTIVO PARA SMARTPHONE OBERON OR-SP33",
-          "precoCusto": 10.22
+          "id": "gsm-21673",
+          "nome": "COOLER KNUP PARA PROCESSADOR CPU G-VR240",
+          "precoCusto": 206.85
         },
         {
-          "id": "gsm-21676",
-          "nome": "FONTE DE ALIMENTAÇÃO PARA PC KNUP KP-534",
-          "precoCusto": 120.26
+          "id": "gsm-21672",
+          "nome": "COOLER KNUP PARA PROCESSADOR CPU G-VR360PRO",
+          "precoCusto": 307.88
         },
         {
-          "id": "gsm-14730",
-          "nome": "LAPISEIRA MAXPRINT EASY AZUL 0,7MM 709209",
+          "id": "gsm-14729",
+          "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
           "precoCusto": 9.42
+        },
+        {
+          "id": "gsm-14723",
+          "nome": "MARCADOR PERMANENTE MAXPRINT AZUL CX12UN 709070",
+          "precoCusto": 12.97
+        },
+        {
+          "id": "gsm-14722",
+          "nome": "MARCADOR PERMANENTE MAXPRINT PRETO CX12UN 709084",
+          "precoCusto": 12.97
         }
       ],
       "precosAlterados": []
