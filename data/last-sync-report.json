@@ -1,46 +1,28 @@
 {
-  "executedAt": "2026-12-13T14:39:52.087Z",
-  "brasiliaTime": "13/12/2026, 11:39:52",
+  "executedAt": "2026-12-13T17:08:59.200Z",
+  "brasiliaTime": "13/12/2026, 14:08:59",
   "summary": {
     "sousaTotal": 118,
-    "sousaNovos": 0,
-    "sousaPrecosAlterados": 1,
+    "sousaNovos": 1,
+    "sousaPrecosAlterados": 0,
     "gsmTotal": 1131,
-    "gsmNovos": 3,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1249
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
-      "precosAlterados": [
-        {
-          "id": "sousa-1767729945813-yQqe8",
-          "nome": "KIT STARLINK MINI X INTERNET VIA SATELITE (ANTENA MINI + ROUTER)",
-          "precoAnterior": 419.99,
-          "precoNovo": 399.99,
-          "diferenca": -20
-        }
-      ]
-    },
-    "gsm": {
       "novos": [
         {
-          "id": "gsm-20958",
-          "nome": "FACA BMAX BM-DJ053",
-          "precoCusto": 29.52
-        },
-        {
-          "id": "gsm-14721",
-          "nome": "MARCADOR PERMANENTE MAXPRINT VERMELHO CX12UN 709099",
-          "precoCusto": 12.97
-        },
-        {
-          "id": "gsm-14720",
-          "nome": "MARCADOR QUADRO BRANCO MAXPRINT AZUL 709118",
-          "precoCusto": 14.89
+          "id": "sousa-1772809108405-yQqe8",
+          "nome": "AMAZFIT BALANCE 2",
+          "preco": 1200
         }
       ],
+      "precosAlterados": []
+    },
+    "gsm": {
+      "novos": [],
       "precosAlterados": []
     }
   }
