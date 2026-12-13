@@ -1,62 +1,44 @@
 {
-  "executedAt": "2026-12-12T18:02:47.652Z",
-  "brasiliaTime": "12/12/2026, 15:02:47",
+  "executedAt": "2026-12-13T14:39:52.087Z",
+  "brasiliaTime": "13/12/2026, 11:39:52",
   "summary": {
     "sousaTotal": 118,
-    "sousaNovos": 1,
-    "sousaPrecosAlterados": 0,
+    "sousaNovos": 0,
+    "sousaPrecosAlterados": 1,
     "gsmTotal": 1131,
-    "gsmNovos": 7,
+    "gsmNovos": 3,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1249
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
+      "novos": [],
+      "precosAlterados": [
         {
-          "id": "sousa-1786195687658-yQqe8",
-          "nome": "HAYLOU WATCH 3 1ATM PRETO",
-          "preco": 150
+          "id": "sousa-1767729945813-yQqe8",
+          "nome": "KIT STARLINK MINI X INTERNET VIA SATELITE (ANTENA MINI + ROUTER)",
+          "precoAnterior": 419.99,
+          "precoNovo": 399.99,
+          "diferenca": -20
         }
-      ],
-      "precosAlterados": []
+      ]
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21675",
-          "nome": "SUPORTE UNIVERSAL DE PAREDE PARA TVS OBERON OR-SP81",
-          "precoCusto": 54.12
+          "id": "gsm-20958",
+          "nome": "FACA BMAX BM-DJ053",
+          "precoCusto": 29.52
         },
         {
-          "id": "gsm-21674",
-          "nome": "BASE DE CARREGAMENTO PARA CONTROLES DE PS4 KNUP KP-LC01",
-          "precoCusto": 24.05
-        },
-        {
-          "id": "gsm-21673",
-          "nome": "COOLER KNUP PARA PROCESSADOR CPU G-VR240",
-          "precoCusto": 206.85
-        },
-        {
-          "id": "gsm-21672",
-          "nome": "COOLER KNUP PARA PROCESSADOR CPU G-VR360PRO",
-          "precoCusto": 307.88
-        },
-        {
-          "id": "gsm-14729",
-          "nome": "LAPISEIRA MAXPRINT EASY AMARELA 0,9MM 709213",
-          "precoCusto": 9.42
-        },
-        {
-          "id": "gsm-14723",
-          "nome": "MARCADOR PERMANENTE MAXPRINT AZUL CX12UN 709070",
+          "id": "gsm-14721",
+          "nome": "MARCADOR PERMANENTE MAXPRINT VERMELHO CX12UN 709099",
           "precoCusto": 12.97
         },
         {
-          "id": "gsm-14722",
-          "nome": "MARCADOR PERMANENTE MAXPRINT PRETO CX12UN 709084",
-          "precoCusto": 12.97
+          "id": "gsm-14720",
+          "nome": "MARCADOR QUADRO BRANCO MAXPRINT AZUL 709118",
+          "precoCusto": 14.89
         }
       ],
       "precosAlterados": []
