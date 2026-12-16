@@ -52,8 +52,8 @@ type QuickFilterId =
   | 'ssd';
 
 // Cache da última versão publicada pelo painel (abre a loja instantaneamente na próxima visita)
-const SETTINGS_CACHE_KEY = 'rr_store_settings_cache_v16';
-const CURRENT_PRICE_CATALOG_VERSION = 15;
+const SETTINGS_CACHE_KEY = 'rr_store_settings_cache_v17';
+const CURRENT_PRICE_CATALOG_VERSION = 16;
 
 const LOCAL_CURATED_MAP = new Map<string, Product>(PRODUCTS.map((p) => [p.id, p]));
 const SOUSA_IMAGE_URLS = new Set(
@@ -174,7 +174,18 @@ function mergeWithVerifiedCatalog(cloudProducts: Product[]): Product[] {
   const cloudById = new Map<string, Product>(sanitizedCloud.map((p) => [p.id, p]));
   const localIds = new Set<string>(PRODUCTS.map((p) => p.id));
   const canonicalMerged = PRODUCTS.map((p) => cloudById.get(p.id) || p);
-  const newCloudOnly = sanitizedCloud.filter((p) => !localIds.has(p.id));
+  const newCloudOnly = sanitizedCloud
+    .filter((p) => !localIds.has(p.id))
+    .map((p) => {
+      const hasCurrVer =
+        (p as Product & { priceCatalogVersion?: number }).priceCatalogVersion ===
+        CURRENT_PRICE_CATALOG_VERSION;
+      // iPhones avulsos publicados em versões antigas que não estão na lista atual ficam "Em falta"
+      if (!hasCurrVer && p.id.startsWith('rr-apple-') && /\biphone\b/i.test(p.nome)) {
+        return { ...p, estoque: 0 };
+      }
+      return p;
+    });
   return [...newCloudOnly, ...canonicalMerged];
 }
 
@@ -600,6 +611,7 @@ export default function RRStorePage() {
       localStorage.removeItem('rr_store_settings_cache_v4');
       localStorage.removeItem('rr_store_settings_cache_v5');
       localStorage.removeItem('rr_store_settings_cache_v15');
+      localStorage.removeItem('rr_store_settings_cache_v16');
 
       const cached = localStorage.getItem(SETTINGS_CACHE_KEY);
       if (cached) {
