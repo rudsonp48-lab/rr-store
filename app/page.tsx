@@ -52,8 +52,17 @@ type QuickFilterId =
   | 'ssd';
 
 // Cache da última versão publicada pelo painel (abre a loja instantaneamente na próxima visita)
-const SETTINGS_CACHE_KEY = 'rr_store_settings_cache_v17';
-const CURRENT_PRICE_CATALOG_VERSION = 16;
+const SETTINGS_CACHE_KEY = 'rr_store_settings_cache_v18';
+const CURRENT_PRICE_CATALOG_VERSION = 17;
+
+const APPLE_DEVICE_REGEX =
+  /\b(iphone|ipad|macbook|imac|mac mini|apple watch|airpods|airtag|magic keyboard|magic mouse|magic trackpad|apple pencil|magsafe)\b/i;
+
+function isAppleDeviceProduct(id: string, nome: string): boolean {
+  if (id.startsWith('rr-apple-')) return true;
+  if (/\b(cabo|capa|pel[ií]cula|carregador|suporte|adaptador|case)\b/i.test(nome)) return false;
+  return APPLE_DEVICE_REGEX.test(nome);
+}
 
 const LOCAL_CURATED_MAP = new Map<string, Product>(PRODUCTS.map((p) => [p.id, p]));
 const SOUSA_IMAGE_URLS = new Set(
@@ -175,13 +184,18 @@ function mergeWithVerifiedCatalog(cloudProducts: Product[]): Product[] {
   const localIds = new Set<string>(PRODUCTS.map((p) => p.id));
   const canonicalMerged = PRODUCTS.map((p) => cloudById.get(p.id) || p);
   const newCloudOnly = sanitizedCloud
-    .filter((p) => !localIds.has(p.id))
+    .filter((p) => {
+      if (localIds.has(p.id)) return false;
+      // Remove duplicados antigos de dispositivos Apple vindos do StockMaster (sm-*)
+      if (p.id.startsWith('sm-') && isAppleDeviceProduct(p.id, p.nome)) return false;
+      return true;
+    })
     .map((p) => {
       const hasCurrVer =
         (p as Product & { priceCatalogVersion?: number }).priceCatalogVersion ===
         CURRENT_PRICE_CATALOG_VERSION;
-      // iPhones avulsos publicados em versões antigas que não estão na lista atual ficam "Em falta"
-      if (!hasCurrVer && p.id.startsWith('rr-apple-') && /\biphone\b/i.test(p.nome)) {
+      // Qualquer dispositivo Apple de versão antiga fora da lista atual fica "Em falta"
+      if (!hasCurrVer && isAppleDeviceProduct(p.id, p.nome)) {
         return { ...p, estoque: 0 };
       }
       return p;
@@ -240,8 +254,9 @@ function applyStockmaster(base: Product[], items: StockmasterItem[]): Product[] 
       (it.sku ? bySmId.get(norm(it.sku)) : undefined) ||
       byVariantKey.get(variantKey);
 
-    // Ignora snapshots antigos do StockMaster sobre itens Apple curados até que o StockMaster sincronize na v15
-    if (match && match.id.startsWith('rr-apple-') && !hasCurrentSyncVersion) {
+    // A lista oficial Apple (WhatsApp / Painel Admin) é a única fonte de verdade para dispositivos Apple:
+    // o StockMaster não cria nem reativa iPhones/Apple fora da lista oficial.
+    if (isAppleDeviceProduct(match?.id || smId, cleanName)) {
       continue;
     }
 
@@ -612,6 +627,7 @@ export default function RRStorePage() {
       localStorage.removeItem('rr_store_settings_cache_v5');
       localStorage.removeItem('rr_store_settings_cache_v15');
       localStorage.removeItem('rr_store_settings_cache_v16');
+      localStorage.removeItem('rr_store_settings_cache_v17');
 
       const cached = localStorage.getItem(SETTINGS_CACHE_KEY);
       if (cached) {

@@ -40,16 +40,16 @@ interface HeroSlide {
 }
 
 const CURATED_FLAGSHIP_IDS = [
-  'rr-apple-ip17pm-512-silver',
-  'rr-apple-ip17pm-256-laranja',
   'rr-apple-ip18pm-256-bordo',
-  'rr-apple-watch-s12-42-dourado-bordo',
-  'rr-apple-watch-ultra3-49-black',
-  'rr-apple-macbook-air-m5-512-midnight',
-  'rr-apple-macbook-neo-256-citrus',
+  'rr-apple-ip18pro-256-bordo',
+  'rr-apple-ip18duo-256-preto',
+  'rr-apple-ip18pm-512-bordo',
+  'rr-apple-watch-s12-42-preto',
+  'rr-apple-macbook-air-m5-512-skyblue',
+  'rr-apple-macbook-neo-256-azul',
   'rr-apple-ipadpro-m5-13-256-preto',
-  'rr-apple-airpods-max2-azul',
   'rr-apple-airpods-pro-3',
+  'rr-apple-mac-mini-m6-16-256',
 ];
 
 /**
@@ -293,11 +293,12 @@ export default function HeroSection({
       const found = source.find((p) => p.id === id && p.estoque > 0);
       if (found) curated.push(found);
     }
-    if (curated.length < 10) {
-      for (const id of CURATED_FLAGSHIP_IDS) {
-        if (!curated.some((c) => c.id === id)) {
-          const fallback = PRODUCTS.find((p) => p.id === id);
-          if (fallback) curated.push(fallback);
+    // Completa apenas com outros produtos Apple EM ESTOQUE (nunca coloca produto "Em falta" à venda no banner)
+    if (curated.length < 8) {
+      for (const p of source) {
+        if (curated.length >= 8) break;
+        if (p.id.startsWith('rr-apple-') && p.estoque > 0 && !curated.some((c) => c.id === p.id)) {
+          curated.push(p);
         }
       }
     }
