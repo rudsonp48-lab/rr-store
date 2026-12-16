@@ -183,7 +183,9 @@ function ProductCard({
             onError={() => setImgFailed(true)}
             className={`w-full h-full ${
               isApple ? 'object-contain' : 'object-cover'
-            } object-center group-hover:scale-105 transition-transform duration-500 ease-out`}
+            } object-center group-hover:scale-105 transition-transform duration-500 ease-out ${
+              isOutOfStock ? 'opacity-50 grayscale-[45%]' : ''
+            }`}
           />
         ) : (
           <div className="w-full h-full flex flex-col items-center justify-center bg-gradient-to-br from-zinc-100 to-zinc-200/70 p-4 text-center">
@@ -194,6 +196,14 @@ function ProductCard({
             />
             <span className="text-[10px] font-bold uppercase tracking-wider text-zinc-500">
               RR Mobile DF
+            </span>
+          </div>
+        )}
+
+        {isOutOfStock && (
+          <div className="absolute inset-0 pointer-events-none flex items-center justify-center z-10">
+            <span className="px-3.5 py-1.5 rounded-full bg-red-600/95 text-white text-xs font-black uppercase tracking-widest shadow-lg border border-white/30">
+              Em falta
             </span>
           </div>
         )}
@@ -249,12 +259,12 @@ function ProductCard({
           <span
             className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-lg text-[10px] sm:text-[11px] font-black uppercase tracking-wider shadow-md shrink-0 ${
               isOutOfStock
-                ? 'bg-amber-400 text-[#0A0A0A]'
+                ? 'bg-red-600 text-white'
                 : 'bg-[#10B981] text-[#0A0A0A]'
             }`}
           >
             <Zap className="w-2.5 h-2.5 sm:w-3 sm:h-3 fill-current" />
-            {isOutOfStock ? 'Zerou Estoque' : activeProduct.tag}
+            {isOutOfStock ? 'Em falta' : activeProduct.tag}
           </span>
         </div>
 
@@ -307,9 +317,9 @@ function ProductCard({
               <span
                 className={`${
                   compactMobile ? 'hidden sm:inline-block' : 'inline-block'
-                } text-[10px] sm:text-[11px] font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full`}
+                } text-[10px] sm:text-[11px] font-black text-red-700 bg-red-100 border border-red-200 px-2 py-0.5 rounded-full`}
               >
-                Zerou
+                Em falta
               </span>
             ) : (
               <span
@@ -326,7 +336,11 @@ function ProductCard({
           <h3
             className={`${
               compactMobile ? 'text-xs sm:text-base' : 'text-sm sm:text-base'
-            } font-extrabold text-[#0A0A0A] group-hover:text-[#059669] transition-colors line-clamp-2 leading-snug mb-1`}
+            } font-extrabold transition-colors line-clamp-2 leading-snug mb-1 ${
+              isOutOfStock
+                ? 'line-through decoration-red-500/80 decoration-2 text-zinc-500'
+                : 'text-[#0A0A0A] group-hover:text-[#059669]'
+            }`}
           >
             {activeProduct.nome}
           </h3>
@@ -361,13 +375,19 @@ function ProductCard({
                     const isSelected =
                       activeProduct.id === tier.targetProductId ||
                       selectedStorage?.id === tier.id;
+                    const tierOut = tier.inStock === false;
                     return (
                       <button
                         key={tier.id}
                         type="button"
+                        title={tierOut ? `${tier.label} (Em falta)` : tier.label}
                         onClick={(e) => handleSelectStorage(tier, e)}
                         className={`px-2 py-0.5 rounded-md text-[10px] font-black transition-all cursor-pointer shrink-0 border ${
-                          isSelected
+                          tierOut
+                            ? isSelected
+                              ? 'bg-red-50 border-red-400 text-red-700 line-through decoration-red-500'
+                              : 'bg-zinc-100 border-red-200 text-zinc-400 line-through decoration-red-400 opacity-70 hover:opacity-100'
+                            : isSelected
                             ? 'bg-[#0A0A0A] border-[#0A0A0A] text-[#34D399] shadow-xs'
                             : 'bg-zinc-100 border-zinc-200 text-zinc-700 hover:bg-zinc-200'
                         }`}
@@ -387,18 +407,20 @@ function ProductCard({
                       const isSelected =
                         activeProduct.id === color.targetProductId ||
                         selectedColor?.id === color.id;
-                      const isOutOfStock = color.inStock === false;
+                      const colorOut = color.inStock === false;
                       return (
                         <button
                           key={color.id}
                           type="button"
-                          title={isOutOfStock ? `Cor: ${color.name} (Indisponível no momento)` : `Cor: ${color.name}`}
+                          title={colorOut ? `Cor: ${color.name} (Em falta)` : `Cor: ${color.name}`}
                           onClick={(e) => handleSelectColor(color, e)}
                           className={`w-4 h-4 rounded-full transition-all cursor-pointer relative overflow-hidden ${
                             isSelected
-                              ? 'ring-2 ring-[#10B981] ring-offset-2 scale-110 shadow-xs'
-                              : isOutOfStock
-                              ? 'opacity-40 hover:opacity-75'
+                              ? colorOut
+                                ? 'ring-2 ring-red-500 ring-offset-2 scale-110 shadow-xs'
+                                : 'ring-2 ring-[#10B981] ring-offset-2 scale-110 shadow-xs'
+                              : colorOut
+                              ? 'opacity-45 hover:opacity-75'
                               : 'hover:scale-105 opacity-80 hover:opacity-100'
                           }`}
                           style={{
@@ -408,7 +430,7 @@ function ProductCard({
                               : '1px solid rgba(0,0,0,0.18)',
                           }}
                         >
-                          {isOutOfStock && (
+                          {colorOut && (
                             <span
                               aria-hidden="true"
                               className="absolute inset-0 pointer-events-none flex items-center justify-center"
@@ -420,8 +442,13 @@ function ProductCard({
                       );
                     })}
                   </div>
-                  <span className="text-[10px] font-bold text-zinc-600 truncate max-w-[120px] text-right">
+                  <span
+                    className={`text-[10px] font-bold truncate max-w-[130px] text-right ${
+                      isOutOfStock ? 'text-red-600' : 'text-zinc-600'
+                    }`}
+                  >
                     {variantConfig.currentColor?.name || selectedColor?.name}
+                    {isOutOfStock ? ' (Em falta)' : ''}
                   </span>
                 </div>
               ) : variantConfig.currentColor ? (
@@ -472,17 +499,27 @@ function ProductCard({
               </span>
             </div>
 
-            <div className="flex items-baseline gap-1 flex-wrap">
+            <div className="flex items-baseline gap-1.5 flex-wrap">
               <span
                 className={`${
                   compactMobile ? 'text-base sm:text-2xl' : 'text-xl sm:text-2xl'
-                } font-black text-[#059669] tracking-tight`}
+                } font-black tracking-tight ${
+                  isOutOfStock
+                    ? 'line-through decoration-red-500/80 text-zinc-400'
+                    : 'text-[#059669]'
+                }`}
               >
                 {formatBRL(activeProduct.precoPix)}
               </span>
-              <span className={`${compactMobile ? 'text-[10px] sm:text-xs' : 'text-[10px] sm:text-xs'} font-bold text-[#059669]`}>
-                {compactMobile ? 'PIX' : 'à vista no PIX'}
-              </span>
+              {isOutOfStock ? (
+                <span className="text-[10px] sm:text-xs font-black uppercase tracking-wider text-red-600 bg-red-100 px-1.5 py-0.5 rounded">
+                  Em falta
+                </span>
+              ) : (
+                <span className={`${compactMobile ? 'text-[10px] sm:text-xs' : 'text-[10px] sm:text-xs'} font-bold text-[#059669]`}>
+                  {compactMobile ? 'PIX' : 'à vista no PIX'}
+                </span>
+              )}
             </div>
 
             <div className="mt-1 pt-1 border-t border-zinc-200/70 flex flex-col sm:flex-row sm:items-center justify-between text-[10px] sm:text-[11px] text-zinc-600">
@@ -511,7 +548,7 @@ function ProductCard({
               onClick={handleAdd}
               className={`touch-target ${compactMobile ? 'flex-1' : 'w-full'} py-2.5 px-3 rounded-xl font-extrabold text-xs sm:text-sm flex items-center justify-center gap-1.5 transition-all duration-200 active:scale-95 cursor-pointer ${
                 isOutOfStock
-                  ? 'bg-zinc-200 hover:bg-zinc-300 text-zinc-800'
+                  ? 'bg-red-50 hover:bg-red-100 text-red-700 border border-red-200'
                   : justAdded
                   ? 'bg-[#0A0A0A] text-[#34D399] shadow-md'
                   : 'bg-[#10B981] hover:bg-[#059669] text-[#0A0A0A] shadow-[0_4px_14px_rgba(16,185,129,0.35)]'
@@ -519,9 +556,9 @@ function ProductCard({
             >
               {isOutOfStock ? (
                 <>
-                  <AlertTriangle className="w-4 h-4 shrink-0 text-amber-700" />
+                  <AlertTriangle className="w-4 h-4 shrink-0 text-red-600" />
                   <span className="truncate">
-                    {compactMobile ? 'Ver Detalhes' : 'Zerou • Ver Detalhes'}
+                    {compactMobile ? 'Em falta' : 'Em falta • Consultar'}
                   </span>
                 </>
               ) : justAdded ? (

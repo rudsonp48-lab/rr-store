@@ -17,6 +17,7 @@ export interface StorageTier {
   label: string;
   price?: number;
   targetProductId?: string;
+  inStock?: boolean;
 }
 
 export interface ProductVariantConfig {
@@ -419,24 +420,33 @@ export function getProductVariantConfig(
         inStock: sibInStock,
       });
     } else {
-      // Prefere o irmão que tem a MESMA capacidade selecionada atualmente (ou que tenha estoque)
-      const matchesCurrentStorage = currentStorageLabel && sibStorage === currentStorageLabel;
+      const matchesCurrentStorage = Boolean(currentStorageLabel && sibStorage === currentStorageLabel);
       const existingProd = allColorSiblings.find((p) => p.id === existing.targetProductId);
-      const existingMatchesStorage =
-        currentStorageLabel && existingProd && extractStorageLabel(existingProd.nome) === currentStorageLabel;
+      const existingMatchesStorage = Boolean(
+        currentStorageLabel && existingProd && extractStorageLabel(existingProd.nome) === currentStorageLabel
+      );
 
-      if (
-        (!existing.inStock && sibInStock) ||
-        (matchesCurrentStorage && !existingMatchesStorage) ||
-        (matchesCurrentStorage && existingMatchesStorage && (sib.estoque ?? 0) > (existingProd?.estoque ?? 0))
-      ) {
+      if (matchesCurrentStorage && !existingMatchesStorage) {
+        // Prioriza a variante exata da capacidade selecionada (inclusive se estiver em falta!)
         colorMap.set(sibColor.id, {
           ...sibColor,
           targetProductId: sib.id,
-          inStock: existing.inStock || sibInStock,
+          inStock: sibInStock,
         });
-      } else if (sibInStock) {
-        existing.inStock = true;
+      } else if (matchesCurrentStorage && existingMatchesStorage) {
+        if ((sib.estoque ?? 0) > (existingProd?.estoque ?? 0)) {
+          colorMap.set(sibColor.id, {
+            ...sibColor,
+            targetProductId: sib.id,
+            inStock: sibInStock,
+          });
+        }
+      } else if (!existingMatchesStorage && !existing.inStock && sibInStock) {
+        colorMap.set(sibColor.id, {
+          ...sibColor,
+          targetProductId: sib.id,
+          inStock: true,
+        });
       }
     }
   }
@@ -448,7 +458,7 @@ export function getProductVariantConfig(
     colorMap.set(currentColor.id, {
       ...curr,
       targetProductId: product.id,
-      inStock: selfInStock || curr.inStock,
+      inStock: selfInStock,
     });
   }
 
@@ -461,6 +471,7 @@ export function getProductVariantConfig(
     const sibStorage = extractStorageLabel(sib.nome);
     if (!sibStorage) continue;
     const sibColor = detectProductColor(sib);
+    const sibInStock = (sib.estoque ?? 0) > 0;
     const existing = storageMap.get(sibStorage);
 
     if (!existing) {
@@ -469,30 +480,43 @@ export function getProductVariantConfig(
         label: sibStorage,
         price: sib.precoPix,
         targetProductId: sib.id,
+        inStock: sibInStock,
       });
     } else {
-      // Prefere o irmão que tem a MESMA cor selecionada atualmente
-      const matchesCurrentColor = currentColor && sibColor?.id === currentColor.id;
+      const matchesCurrentColor = Boolean(currentColor && sibColor?.id === currentColor.id);
       const existingProd = allColorSiblings.find((p) => p.id === existing.targetProductId);
-      const existingMatchesColor =
-        currentColor && existingProd && detectProductColor(existingProd)?.id === currentColor.id;
+      const existingInStock = (existingProd?.estoque ?? 0) > 0;
+      const existingMatchesColor = Boolean(
+        currentColor && existingProd && detectProductColor(existingProd)?.id === currentColor.id
+      );
 
-      if (matchesCurrentColor && !existingMatchesColor) {
+      const tierHasAnyStock = Boolean(existing.inStock || sibInStock);
+
+      // Prefere: (mesma cor + em estoque) > (qualquer cor em estoque) > (mesma cor)
+      const sibScore = (sibInStock ? 2 : 0) + (matchesCurrentColor ? 1 : 0);
+      const existingScore = (existingInStock ? 2 : 0) + (existingMatchesColor ? 1 : 0);
+
+      if (sibScore > existingScore) {
         storageMap.set(sibStorage, {
           id: sibStorage.toLowerCase(),
           label: sibStorage,
           price: sib.precoPix,
           targetProductId: sib.id,
+          inStock: tierHasAnyStock,
         });
+      } else {
+        existing.inStock = tierHasAnyStock;
       }
     }
   }
 
   if (currentStorageLabel && storageMap.has(currentStorageLabel)) {
+    const existingTier = storageMap.get(currentStorageLabel)!;
     storageMap.set(currentStorageLabel, {
-      ...storageMap.get(currentStorageLabel)!,
+      ...existingTier,
       price: product.precoPix,
       targetProductId: product.id,
+      inStock: existingTier.inStock || (product.estoque ?? 0) > 0,
     });
   }
 

@@ -830,7 +830,19 @@ export default function RRStorePage() {
       }
     }
 
-    return Array.from(groupedMap.values());
+    const grouped = Array.from(groupedMap.values());
+    if (sortBy === 'destaques') {
+      // Mantém Apple no topo, exibindo disponíveis primeiro e os "Em falta" (riscados) logo em seguida
+      grouped.sort((a, b) => {
+        const aApple = a.id.startsWith('rr-apple-') ? 1 : 0;
+        const bApple = b.id.startsWith('rr-apple-') ? 1 : 0;
+        if (aApple !== bApple) return bApple - aApple;
+        const aIn = a.estoque > 0 ? 1 : 0;
+        const bIn = b.estoque > 0 ? 1 : 0;
+        return bIn - aIn;
+      });
+    }
+    return grouped;
   }, [products, selectedCategory, quickFilter, subFilter, searchQuery, sortBy]);
 
   // Reseta paginação quando o usuário muda filtros ou busca

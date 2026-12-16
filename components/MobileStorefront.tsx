@@ -446,34 +446,59 @@ export default function MobileStorefront({
                   <div
                     key={product.id}
                     onClick={() => onSelectProduct(product)}
-                    className="rounded-[24px] bg-[#EFEAFB] p-3 flex flex-col justify-between relative active:scale-[0.97] transition-transform cursor-pointer border border-[#E5DDF8]/70"
+                    className={`rounded-[24px] p-3 flex flex-col justify-between relative active:scale-[0.97] transition-transform cursor-pointer border ${
+                      isOutOfStock
+                        ? 'bg-[#F5F1FC]/90 border-red-200/80'
+                        : 'bg-[#EFEAFB] border-[#E5DDF8]/70'
+                    }`}
                   >
-                    {/* Badge sutil caso esgotado */}
+                    {/* Badge vermelho caso em falta */}
                     {isOutOfStock && (
-                      <span className="self-start px-2 py-0.5 rounded-full bg-amber-400/90 text-[9px] font-black text-black mb-1">
-                        Sob consulta
+                      <span className="self-start px-2 py-0.5 rounded-full bg-red-600 text-[9px] font-black uppercase tracking-wider text-white mb-1 shadow-xs">
+                        Em falta
                       </span>
                     )}
 
                     {/* Foto Flutuante Centralizada Ampliada */}
-                    <div className="w-full h-36 flex items-center justify-center my-0.5">
+                    <div className="w-full h-36 flex items-center justify-center my-0.5 relative">
                       <CutoutImage
                         src={resolveProductCutout(product)}
                         alt={product.nome}
-                        className="w-full h-full object-contain scale-105 drop-shadow-[0_6px_12px_rgba(45,27,78,0.12)]"
+                        className={`w-full h-full object-contain scale-105 drop-shadow-[0_6px_12px_rgba(45,27,78,0.12)] ${
+                          isOutOfStock ? 'opacity-50 grayscale-[45%]' : ''
+                        }`}
                       />
                     </div>
 
-                    {/* Nome e Preço Limpos (idêntico ao mockup) */}
+                    {/* Nome e Preço Limpos (riscado caso Em falta) */}
                     <div className="mt-1.5">
-                      <h3 className="text-[13px] font-bold text-[#1B1130] leading-tight line-clamp-2">
+                      <h3
+                        className={`text-[13px] font-bold leading-tight line-clamp-2 ${
+                          isOutOfStock
+                            ? 'line-through decoration-red-500/80 decoration-2 text-[#7A6A9E]'
+                            : 'text-[#1B1130]'
+                        }`}
+                      >
                         {pureName || product.nome}
                       </h3>
 
                       <div className="flex items-center justify-between gap-1 mt-1">
-                        <span className="text-[12px] font-bold text-[#5E4B8B]">
-                          {formatBRL(product.precoPix)}
-                        </span>
+                        <div className="flex items-center gap-1 min-w-0">
+                          <span
+                            className={`text-[12px] font-bold truncate ${
+                              isOutOfStock
+                                ? 'line-through decoration-red-500/70 text-[#9A8BB8]'
+                                : 'text-[#5E4B8B]'
+                            }`}
+                          >
+                            {formatBRL(product.precoPix)}
+                          </span>
+                          {isOutOfStock && (
+                            <span className="text-[9px] font-black uppercase text-red-600 shrink-0">
+                              Em falta
+                            </span>
+                          )}
+                        </div>
 
                         {/* Bolinhas de cores discretas */}
                         {variantConfig.hasColorOptions && (

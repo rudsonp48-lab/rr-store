@@ -223,8 +223,14 @@ export default function ProductDetailModal({
                 <ChevronLeft className="w-5 h-5" />
               </button>
 
-              <span className="px-3.5 py-1.5 rounded-full bg-white/70 backdrop-blur-md border border-white/60 text-[11px] font-black text-[#2D1B4E] shadow-2xs">
-                {isOutOfStock ? 'Sob Consulta' : `Pronta Entrega (${activeProduct.estoque} un.)`}
+              <span
+                className={`px-3.5 py-1.5 rounded-full backdrop-blur-md border text-[11px] font-black shadow-2xs ${
+                  isOutOfStock
+                    ? 'bg-red-600 border-red-500 text-white uppercase tracking-wider'
+                    : 'bg-white/70 border-white/60 text-[#2D1B4E]'
+                }`}
+              >
+                {isOutOfStock ? 'Em falta' : `Pronta Entrega (${activeProduct.estoque} un.)`}
               </span>
 
               <button
@@ -301,7 +307,7 @@ export default function ProductDetailModal({
                       key={`mob-col-${color.id}`}
                       type="button"
                       onClick={() => handleSelectColor(color)}
-                      title={isColOut ? `${color.name} (Indisponível)` : color.name}
+                      title={isColOut ? `${color.name} (Em falta)` : color.name}
                       className={`w-11 h-11 rounded-2xl bg-white/90 backdrop-blur-xs p-1.5 flex items-center justify-center transition-all shadow-sm ${
                         isSelected
                           ? 'ring-2 ring-[#2D1B4E] scale-110 bg-white shadow-md'
@@ -331,8 +337,9 @@ export default function ProductDetailModal({
           <div className="bg-white rounded-t-[36px] -mt-5 px-5 pt-6 pb-8 shadow-[0_-10px_30px_rgba(45,27,78,0.08)] space-y-4">
             <div>
               <div className="flex items-center justify-between gap-2 mb-1">
-                <span className="text-[11px] font-black uppercase tracking-wider text-[#6D48B8]">
+                <span className={`text-[11px] font-black uppercase tracking-wider ${isOutOfStock ? 'text-red-600' : 'text-[#6D48B8]'}`}>
                   {variantConfig?.currentColor?.name || activeProduct.tag}
+                  {isOutOfStock ? ' • Em falta' : ''}
                 </span>
                 <div className="inline-flex items-center gap-1 text-xs font-black text-[#1B1130]">
                   <Star className="w-3.5 h-3.5 fill-amber-400 text-amber-400" />
@@ -340,7 +347,13 @@ export default function ProductDetailModal({
                 </div>
               </div>
 
-              <h2 className="text-2xl font-black text-[#1B1130] leading-tight">
+              <h2
+                className={`text-2xl font-black leading-tight ${
+                  isOutOfStock
+                    ? 'line-through decoration-red-500/80 decoration-2 text-[#7A6A9E]'
+                    : 'text-[#1B1130]'
+                }`}
+              >
                 {activeProduct.nome}
               </h2>
 
@@ -360,13 +373,18 @@ export default function ProductDetailModal({
                     const isSelected =
                       activeProduct.id === tier.targetProductId ||
                       selectedStorage?.id === tier.id;
+                    const tierOut = tier.inStock === false;
                     return (
                       <button
                         key={`mob-stor-${tier.id}`}
                         type="button"
                         onClick={() => handleSelectStorage(tier)}
                         className={`px-4 py-2 rounded-full text-xs font-black transition-all ${
-                          isSelected
+                          tierOut
+                            ? isSelected
+                              ? 'bg-red-50 text-red-700 border border-red-400 line-through decoration-red-500'
+                              : 'bg-[#F4F0FC] text-[#9A8BB8] border border-red-200 line-through decoration-red-400 opacity-75'
+                            : isSelected
                             ? 'bg-[#2D1B4E] text-white shadow-sm'
                             : 'bg-[#F4F0FC] text-[#4B3973]'
                         }`}
@@ -427,11 +445,26 @@ export default function ProductDetailModal({
         {/* Barra Inferior Fixa Estilo Tela 3 (Acima do Menu Flutuante Fixo) */}
         <div className="fixed bottom-0 inset-x-0 bg-white/95 backdrop-blur-md border-t border-[#EFEAFB] px-5 pt-3 pb-[78px] flex items-center justify-between gap-3">
           <div>
-            <p className="text-xl font-black text-[#1B1130] leading-none">
-              {formatBRL(activeProduct.precoPix * quantity)}
-            </p>
-            <p className="text-[11px] font-bold text-[#6D48B8] mt-1">
-              à vista no PIX • até {activeProduct.maxParcelasSemJuros}x
+            <div className="flex items-center gap-2">
+              <p
+                className={`text-xl font-black leading-none ${
+                  isOutOfStock
+                    ? 'line-through decoration-red-500/80 text-[#9A8BB8]'
+                    : 'text-[#1B1130]'
+                }`}
+              >
+                {formatBRL(activeProduct.precoPix * quantity)}
+              </p>
+              {isOutOfStock && (
+                <span className="px-2 py-0.5 rounded-full bg-red-600 text-white text-[10px] font-black uppercase">
+                  Em falta
+                </span>
+              )}
+            </div>
+            <p className={`text-[11px] font-bold mt-1 ${isOutOfStock ? 'text-red-600' : 'text-[#6D48B8]'}`}>
+              {isOutOfStock
+                ? 'Indisponível no momento • Consulte previsão'
+                : `à vista no PIX • até ${activeProduct.maxParcelasSemJuros}x`}
             </p>
           </div>
 
@@ -638,12 +671,23 @@ export default function ProductDetailModal({
                   </span>
                 </div>
 
-                <h2
-                  id="product-modal-title"
-                  className="text-xl sm:text-2xl font-black text-[#0A0A0A] leading-tight"
-                >
-                  {activeProduct.nome}
-                </h2>
+                <div className="flex flex-wrap items-center gap-2">
+                  <h2
+                    id="product-modal-title"
+                    className={`text-xl sm:text-2xl font-black leading-tight ${
+                      isOutOfStock
+                        ? 'line-through decoration-red-500/80 decoration-2 text-zinc-500'
+                        : 'text-[#0A0A0A]'
+                    }`}
+                  >
+                    {activeProduct.nome}
+                  </h2>
+                  {isOutOfStock && (
+                    <span className="px-2.5 py-1 rounded-full bg-red-600 text-white text-xs font-black uppercase tracking-wider">
+                      Em falta
+                    </span>
+                  )}
+                </div>
 
                 <p className="text-xs sm:text-sm font-bold text-[#059669] mt-1">
                   {seo.subtituloSeo}
@@ -668,13 +712,19 @@ export default function ProductDetailModal({
                             const isSelected =
                               activeProduct.id === tier.targetProductId ||
                               selectedStorage?.id === tier.id;
+                            const tierOut = tier.inStock === false;
                             return (
                               <button
                                 key={tier.id}
                                 type="button"
+                                title={tierOut ? `${tier.label} (Em falta)` : tier.label}
                                 onClick={() => handleSelectStorage(tier)}
                                 className={`px-3 py-1.5 rounded-xl text-xs font-black transition-all cursor-pointer border ${
-                                  isSelected
+                                  tierOut
+                                    ? isSelected
+                                      ? 'bg-red-50 border-red-400 text-red-700 line-through decoration-red-500'
+                                      : 'bg-white border-red-200 text-zinc-400 line-through decoration-red-400 opacity-75 hover:opacity-100'
+                                    : isSelected
                                     ? 'bg-[#0A0A0A] border-[#0A0A0A] text-[#34D399] shadow-sm'
                                     : 'bg-white border-zinc-200 text-zinc-700 hover:bg-zinc-100'
                                 }`}
@@ -694,8 +744,9 @@ export default function ProductDetailModal({
                           <span className="text-xs font-black uppercase tracking-wider text-zinc-500">
                             Cores Disponíveis para este Modelo:
                           </span>
-                          <span className="text-xs font-black text-zinc-900">
+                          <span className={`text-xs font-black ${isOutOfStock ? 'text-red-600' : 'text-zinc-900'}`}>
                             {variantConfig.currentColor?.name || selectedColor?.name}
+                            {isOutOfStock ? ' (Em falta)' : ''}
                           </span>
                         </div>
                         <div className="flex items-center gap-2.5">
@@ -703,22 +754,24 @@ export default function ProductDetailModal({
                             const isSelected =
                               activeProduct.id === color.targetProductId ||
                               selectedColor?.id === color.id;
-                            const isOutOfStock = color.inStock === false;
+                            const colorOut = color.inStock === false;
                             return (
                               <button
                                 key={color.id}
                                 type="button"
                                 title={
-                                  isOutOfStock
-                                    ? `Cor: ${color.name} (Indisponível no momento)`
+                                  colorOut
+                                    ? `Cor: ${color.name} (Em falta)`
                                     : `Selecionar cor: ${color.name}`
                                 }
                                 onClick={() => handleSelectColor(color)}
                                 className={`w-7 h-7 rounded-full transition-all cursor-pointer relative overflow-hidden ${
                                   isSelected
-                                    ? 'ring-2 ring-[#10B981] ring-offset-2 scale-110 shadow-sm'
-                                    : isOutOfStock
-                                    ? 'opacity-40 hover:opacity-75'
+                                    ? colorOut
+                                      ? 'ring-2 ring-red-500 ring-offset-2 scale-110 shadow-sm'
+                                      : 'ring-2 ring-[#10B981] ring-offset-2 scale-110 shadow-sm'
+                                    : colorOut
+                                    ? 'opacity-45 hover:opacity-75'
                                     : 'hover:scale-105 opacity-80 hover:opacity-100'
                                 }`}
                                 style={{
@@ -728,7 +781,7 @@ export default function ProductDetailModal({
                                     : '1px solid rgba(0,0,0,0.18)',
                                 }}
                               >
-                                {isOutOfStock && (
+                                {colorOut && (
                                   <span
                                     aria-hidden="true"
                                     className="absolute inset-0 pointer-events-none flex items-center justify-center"
@@ -780,21 +833,45 @@ export default function ProductDetailModal({
                 )}
 
               {/* Card de Preços (Valor Integral de Atacado) */}
-              <div className="bg-[#F8F9FA] border-2 border-[#10B981]/35 rounded-2xl p-4 space-y-2">
+              <div
+                className={`rounded-2xl p-4 space-y-2 border-2 ${
+                  isOutOfStock
+                    ? 'bg-red-50/50 border-red-200'
+                    : 'bg-[#F8F9FA] border-[#10B981]/35'
+                }`}
+              >
                 <div className="flex items-center justify-between text-xs text-zinc-500">
                   <span className="font-bold text-zinc-700">Valor Oficial de Atacado</span>
-                  <span className="font-extrabold text-[#059669] bg-[#10B981]/15 px-2 py-0.5 rounded-md">
-                    Pronta Entrega SIA Loja D439
+                  <span
+                    className={`font-extrabold px-2 py-0.5 rounded-md ${
+                      isOutOfStock
+                        ? 'text-white bg-red-600 uppercase tracking-wider'
+                        : 'text-[#059669] bg-[#10B981]/15'
+                    }`}
+                  >
+                    {isOutOfStock ? 'Em falta' : 'Pronta Entrega SIA Loja D439'}
                   </span>
                 </div>
 
                 <div className="flex items-baseline gap-2 flex-wrap">
-                  <span className="text-2xl sm:text-3xl font-black text-[#059669] tracking-tight">
+                  <span
+                    className={`text-2xl sm:text-3xl font-black tracking-tight ${
+                      isOutOfStock
+                        ? 'line-through decoration-red-500/80 text-zinc-400'
+                        : 'text-[#059669]'
+                    }`}
+                  >
                     {formatBRL(activeProduct.precoPix)}
                   </span>
-                  <span className="text-xs sm:text-sm font-extrabold text-[#0A0A0A] bg-[#34D399] px-2 py-0.5 rounded-md">
-                    à vista no PIX ou Dinheiro
-                  </span>
+                  {isOutOfStock ? (
+                    <span className="text-xs sm:text-sm font-black uppercase text-red-700 bg-red-100 border border-red-200 px-2.5 py-0.5 rounded-md">
+                      Produto em falta no momento
+                    </span>
+                  ) : (
+                    <span className="text-xs sm:text-sm font-extrabold text-[#0A0A0A] bg-[#34D399] px-2 py-0.5 rounded-md">
+                      à vista no PIX ou Dinheiro
+                    </span>
+                  )}
                 </div>
 
                 <div className="pt-2 border-t border-zinc-200 flex items-center justify-between gap-2 text-xs text-zinc-700">
@@ -1119,7 +1196,7 @@ export default function ProductDetailModal({
               className="flex-1 sm:flex-initial px-5 py-3 rounded-xl font-bold text-xs sm:text-sm bg-[#0A0A0A] hover:bg-zinc-800 text-white flex items-center justify-center gap-2 transition-all"
             >
               <MessageCircle className="w-4 h-4 text-[#34D399] shrink-0" />
-              <span>{isOutOfStock ? 'Consultar Chegada no WhatsApp' : 'Comprar via WhatsApp'}</span>
+              <span>{isOutOfStock ? 'Em falta • Consultar Chegada no WhatsApp' : 'Comprar via WhatsApp'}</span>
             </a>
           </div>
         </div>
