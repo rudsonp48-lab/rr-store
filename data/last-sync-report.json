@@ -1,97 +1,107 @@
 {
-  "executedAt": "2026-12-16T15:22:06.578Z",
-  "brasiliaTime": "16/12/2026, 12:22:06",
+  "executedAt": "2026-12-16T18:30:51.921Z",
+  "brasiliaTime": "16/12/2026, 15:30:51",
   "summary": {
-    "sousaTotal": 119,
-    "sousaNovos": 2,
-    "sousaPrecosAlterados": 0,
+    "sousaTotal": 125,
+    "sousaNovos": 15,
+    "sousaPrecosAlterados": 1,
     "gsmTotal": 1124,
-    "gsmNovos": 8,
-    "gsmPrecosAlterados": 3,
-    "totalGeralSincronizado": 1243
+    "gsmNovos": 0,
+    "gsmPrecosAlterados": 0,
+    "totalGeralSincronizado": 1249
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1781277290055-yQqe8",
-          "nome": "Unitv S1",
-          "preco": 370
+          "id": "sousa-1772544689166-yQqe8",
+          "nome": "CEL.NOTE 15 PRO PLUS AZUL 512GB 5G",
+          "preco": 2620
         },
         {
-          "id": "sousa-1757092720983-yQqe8",
-          "nome": "HAYLOU WATCH 4S COM GPS PRETO",
-          "preco": 220
-        }
-      ],
-      "precosAlterados": []
-    },
-    "gsm": {
-      "novos": [
-        {
-          "id": "gsm-21437",
-          "nome": "CADEIRA DOBRÁVEL COM BOLSA TÉRMICA BMAX BM-F4337",
-          "precoCusto": 68.88
+          "id": "sousa-1797008385559-yQqe8",
+          "nome": "CEL.NOTE 15 PRO PLUS MARRON 512GB 5G",
+          "preco": 2620
         },
         {
-          "id": "gsm-20965",
-          "nome": "CADEIRA BMAX DOBRAVEL DUPLA BM-F1518",
-          "precoCusto": 164.01
+          "id": "sousa-1797008335074-yQqe8",
+          "nome": "CEL.NOTE 15 PRO PLUS PRETO 512GB 5G",
+          "preco": 2620
         },
         {
-          "id": "gsm-20668",
-          "nome": "FONE DE OUVIDO BMAX BM-230",
-          "precoCusto": 17.77
+          "id": "sousa-1791309655443-yQqe8",
+          "nome": "CEL.NOTE 17 PRO 5G PRETO 256GB 8RAM",
+          "preco": 2150
         },
         {
-          "id": "gsm-20494",
-          "nome": "FACA BMAX BM-DJ277",
-          "precoCusto": 12.3
+          "id": "sousa-1768578859521-yQqe8",
+          "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
+          "preco": 1150
         },
         {
-          "id": "gsm-19995",
-          "nome": "SUPORTE NOTEBOOK BMAX BMG-90",
-          "precoCusto": 43.05
+          "id": "sousa-1768579573916-yQqe8",
+          "nome": "CEL.POCO C85 ROXO 256GB 8RAM",
+          "preco": 1150
         },
         {
-          "id": "gsm-19004",
-          "nome": "SUPORTE DE TV BMAX BMG-89",
-          "precoCusto": 34.44
+          "id": "sousa-1768579777674-yQqe8",
+          "nome": "CEL.POCO C85 VERDE 256GB 8RAM",
+          "preco": 1150
         },
         {
-          "id": "gsm-17273",
-          "nome": "LIXADEIRA POLITRIZ B-TEK BT-DZ62",
-          "precoCusto": 231.24
+          "id": "sousa-1797441241866-yQqe8",
+          "nome": "CEL.POCO C95 PRO AZUL 256GB 8RAM",
+          "preco": 1340
         },
         {
-          "id": "gsm-15540",
-          "nome": "PISCINA INFLAVEL BMAX BM-F1143",
-          "precoCusto": 202.95
+          "id": "sousa-1797441304142-yQqe8",
+          "nome": "CEL.POCO C95 PRO PRETO 256GB 8RAM",
+          "preco": 1340
+        },
+        {
+          "id": "sousa-1797440847486-yQqe8",
+          "nome": "CEL.POCO C95 PRO VERDE 256GB 8RAM",
+          "preco": 1340
+        },
+        {
+          "id": "sousa-1789485760076-yQqe8",
+          "nome": "CEL.POCO X8 PRETO 256GB 8RAM 5G",
+          "preco": 2000
+        },
+        {
+          "id": "sousa-1780409973124-yQqe8",
+          "nome": "CEL.POCO X8 PRO MAX BRANCO 512GB 12RAM 5G",
+          "preco": 3600
+        },
+        {
+          "id": "sousa-1797441641619-yQqe8",
+          "nome": "CEL.POCO X8 PRO MAX LARANJA 512GB 12RAM 5G",
+          "preco": 3600
+        },
+        {
+          "id": "sousa-1780409889303-yQqe8",
+          "nome": "CEL.POCO X8 PRO MAX PRETO 512GB 12RAM 5G",
+          "preco": 3600
+        },
+        {
+          "id": "sousa-1797359357660-yQqe8",
+          "nome": "JBL WAVE BUDS 2 PRETO",
+          "preco": 240
         }
       ],
       "precosAlterados": [
         {
-          "id": "gsm-21352",
-          "nome": "LUMINARIA CRIATIVA USB BMAX BM-F1427",
-          "precoAnterior": 31.98,
-          "precoNovo": 33.21,
-          "diferenca": 1.23
-        },
-        {
-          "id": "gsm-20600",
-          "nome": "ALICATE DE BICO FINO BMAX BT-689",
-          "precoAnterior": 23.12,
-          "precoNovo": 24.35,
-          "diferenca": 1.23
-        },
-        {
-          "id": "gsm-20499",
-          "nome": "FACA BMAX BM-DJ216",
-          "precoAnterior": 38.13,
-          "precoNovo": 41.82,
-          "diferenca": 3.69
+          "id": "sousa-1796138992312-yQqe8",
+          "nome": "TV STICK ANDROID",
+          "precoAnterior": 120,
+          "precoNovo": 125,
+          "diferenca": 5
         }
       ]
+    },
+    "gsm": {
+      "novos": [],
+      "precosAlterados": []
     }
   }
 }

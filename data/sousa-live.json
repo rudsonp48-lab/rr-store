@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-16T15:21:59.449Z",
+  "syncedAt": "2026-12-16T18:30:51.821Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 119,
+  "count": 125,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
@@ -76,6 +76,105 @@
       "categoriaSousa": "celulares"
     },
     {
+      "link": "/pt-BR/p/cel-note-15-pro-plus-azul-512gb-5g/1772544689166-yQqe8",
+      "nome": "CEL.NOTE 15 PRO PLUS AZUL 512GB 5G",
+      "preco": 2620,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8145DEFD-3EEF-4698-8116-9EAB2BD3ECB7.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1772544689166-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-15-pro-plus-marron-512gb-5g/1797008385559-yQqe8",
+      "nome": "CEL.NOTE 15 PRO PLUS MARRON 512GB 5G",
+      "preco": 2620,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8145DEFD-3EEF-4698-8116-9EAB2BD3ECB7.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797008385559-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-15-pro-plus-preto-512gb-5g/1797008335074-yQqe8",
+      "nome": "CEL.NOTE 15 PRO PLUS PRETO 512GB 5G",
+      "preco": 2620,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8145DEFD-3EEF-4698-8116-9EAB2BD3ECB7.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797008335074-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-17-pro-5g-preto-256gb-8ram/1791309655443-yQqe8",
+      "nome": "CEL.NOTE 17 PRO 5G PRETO 256GB 8RAM",
+      "preco": 2150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE125EC18-B3B8-4AD3-AA07-929E35BDDA65.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1791309655443-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c85-preto-256gb-8ram/1768578859521-yQqe8",
+      "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
+      "preco": 1150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F0F1C5B9F-D317-453B-9C33-C3338D10612D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1768578859521-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c85-roxo-256gb-8ram/1768579573916-yQqe8",
+      "nome": "CEL.POCO C85 ROXO 256GB 8RAM",
+      "preco": 1150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F9FF50ED6-8D8C-4F78-BDA0-20F282CA971E.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1768579573916-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c85-verde-256gb-8ram/1768579777674-yQqe8",
+      "nome": "CEL.POCO C85 VERDE 256GB 8RAM",
+      "preco": 1150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F237CE1FF-4891-4A6A-811F-A581D5F4C524.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1768579777674-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c95-pro-azul-256gb-8ram/1797441241866-yQqe8",
+      "nome": "CEL.POCO C95 PRO AZUL 256GB 8RAM",
+      "preco": 1340,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F26B86172-59DF-464C-9653-032E0176622F.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797441241866-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c95-pro-preto-256gb-8ram/1797441304142-yQqe8",
+      "nome": "CEL.POCO C95 PRO PRETO 256GB 8RAM",
+      "preco": 1340,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F086C74F6-FB9A-4145-893D-8ACC7CDA6F7D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797441304142-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c95-pro-verde-256gb-8ram/1797440847486-yQqe8",
+      "nome": "CEL.POCO C95 PRO VERDE 256GB 8RAM",
+      "preco": 1340,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE1003042-05CE-4DEC-A732-884BE47A3939.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797440847486-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-x8-preto-256gb-8ram-5g/1789485760076-yQqe8",
+      "nome": "CEL.POCO X8 PRETO 256GB 8RAM 5G",
+      "preco": 2000,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD15C40D7-EDD9-4766-AE31-C1AE9FDBB615.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1789485760076-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
       "link": "/pt-BR/p/cel-poco-x8-pro-amarelo-256gb-8ram-5g/1797008950384-yQqe8",
       "nome": "CEL.POCO X8 PRO AMARELO 256GB 8RAM 5G",
       "preco": 2600,
@@ -94,48 +193,30 @@
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-x8-pro-preto-256gb-8ram-5g/1790268891614-yQqe8",
-      "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
-      "preco": 2600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-x8-pro-max-branco-512gb-12ram-5g/1780409973124-yQqe8",
+      "nome": "CEL.POCO X8 PRO MAX BRANCO 512GB 12RAM 5G",
+      "preco": 3600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F9C44EA0C-7C88-4E7B-9C3A-95B0B044F009.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1790268891614-yQqe8",
+      "id": "sousa-1780409973124-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-x8-pro-verde-256gb-8ram-5g/1797008884970-yQqe8",
-      "nome": "CEL.POCO X8 PRO VERDE 256GB 8RAM 5G",
-      "preco": 2600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-x8-pro-max-laranja-512gb-12ram-5g/1797441641619-yQqe8",
+      "nome": "CEL.POCO X8 PRO MAX LARANJA 512GB 12RAM 5G",
+      "preco": 3600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F9C44EA0C-7C88-4E7B-9C3A-95B0B044F009.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1797008884970-yQqe8",
+      "id": "sousa-1797441641619-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-samsung-galaxy-a07-4gb-128gb-preto/1768506102878-yQqe8",
-      "nome": "CEL.SAMSUNG GALAXY A07 4GB 128GB PRETO",
-      "preco": 780,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FIB3VnvxYB9QQH5avuWDKGA%3D%3D.jpg?alt=media",
+      "link": "/pt-BR/p/cel-poco-x8-pro-max-preto-512gb-12ram-5g/1780409889303-yQqe8",
+      "nome": "CEL.POCO X8 PRO MAX PRETO 512GB 12RAM 5G",
+      "preco": 3600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F7BBEDF85-2877-4E6D-BA76-967B10ED9062.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1768506102878-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-x7-pro-512gb-verde-12ram-5g/1774976321957-yQqe8",
-      "nome": "CEL.X7 PRO 512GB VERDE 12RAM 5G",
-      "preco": 2500,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5FBB6817-8F94-4474-8747-C0029E3D7228.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1774976321957-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-x7-pro-preto-512gb-12ram-5g/1770384233054-yQqe8",
-      "nome": "CEL.X7 PRO PRETO 512GB 12RAM 5G",
-      "preco": 2500,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F1DE7C347-CB32-46E1-82DD-E2D0A1C69277.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1770384233054-yQqe8",
+      "id": "sousa-1780409889303-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -348,7 +429,7 @@
     {
       "link": "/pt-BR/p/tv-stick-android/1796138992312-yQqe8",
       "nome": "TV STICK ANDROID",
-      "preco": 120,
+      "preco": 125,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F2XPXo0F%2BJlkr6a2CgeFbaQ%3D%3D.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1796138992312-yQqe8",
@@ -886,6 +967,15 @@
       "categoriaSousa": "jbl"
     },
     {
+      "link": "/pt-BR/p/jbl-wave-buds-2-preto/1797359357660-yQqe8",
+      "nome": "JBL WAVE BUDS 2 PRETO",
+      "preco": 240,
+      "imagem": "",
+      "esgotado": false,
+      "id": "sousa-1797359357660-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
       "link": "/pt-BR/p/memoria-128gb-micro-sandisk-ultra/1775831064751-yQqe8",
       "nome": "MEMÓRIA 128GB MICRO SANDISK ULTRA",
       "preco": 120,
@@ -1037,42 +1127,6 @@
       "esgotado": false,
       "id": "sousa-1785867213072-yQqe8",
       "categoriaSousa": "aparador-de-pelos"
-    },
-    {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
-    },
-    {
-      "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
-      "nome": "CALCULADORA CASIO FX82ms",
-      "preco": 45,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F31509183-4E69-453A-899A-B318D4B9DC77.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1723502163593-yQqe8",
-      "categoriaSousa": "calculadoras"
-    },
-    {
-      "link": "/pt-BR/p/calculadora-de-sesa-12dig-casio-mx12b-rosa/1790797223420-yQqe8",
-      "nome": "CALCULADORA DE SESA 12DIG CASIO MX12B ROSA",
-      "preco": 26,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FA09D2AF2-6C7E-4968-93AF-533184232951.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1790797223420-yQqe8",
-      "categoriaSousa": "calculadoras"
-    },
-    {
-      "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
-      "nome": "BALANÇA XIAOMI S400",
-      "preco": 219,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F88EAA0CF-CBF8-4E67-B95A-6A41EF762759.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789326166-yQqe8",
-      "categoriaSousa": "m"
     }
   ]
 }
