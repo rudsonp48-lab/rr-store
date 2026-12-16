@@ -1,29 +1,157 @@
 {
-  "executedAt": "2026-12-13T17:08:59.200Z",
-  "brasiliaTime": "13/12/2026, 14:08:59",
+  "executedAt": "2026-12-16T13:31:57.059Z",
+  "brasiliaTime": "16/12/2026, 10:31:57",
   "summary": {
-    "sousaTotal": 118,
-    "sousaNovos": 1,
+    "sousaTotal": 119,
+    "sousaNovos": 4,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1131,
-    "gsmNovos": 0,
-    "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1249
+    "gsmTotal": 1124,
+    "gsmNovos": 18,
+    "gsmPrecosAlterados": 3,
+    "totalGeralSincronizado": 1243
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1772809108405-yQqe8",
-          "nome": "AMAZFIT BALANCE 2",
-          "preco": 1200
+          "id": "sousa-1797342680230-yQqe8",
+          "nome": "CEL MOTOROLA G06 4RAM 64GB AZUL",
+          "preco": 600
+        },
+        {
+          "id": "sousa-1797342723257-yQqe8",
+          "nome": "CEL MOTOROLA G06 4RAM 64GB BEGE",
+          "preco": 600
+        },
+        {
+          "id": "sousa-1797342702327-yQqe8",
+          "nome": "CEL MOTOROLA G06 4RAM 64GB VERDE",
+          "preco": 600
+        },
+        {
+          "id": "sousa-1723502000706-yQqe8",
+          "nome": "FONTE 20W APPLE ORIGINAL ANATEL",
+          "preco": 125
         }
       ],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [],
-      "precosAlterados": []
+      "novos": [
+        {
+          "id": "gsm-21671",
+          "nome": "CADEIRA ACAMPAMENTO E JARDIM KNUP EB-YZ002-BY",
+          "precoCusto": 90.2
+        },
+        {
+          "id": "gsm-21589",
+          "nome": "FACA BMAX BM-DJ910",
+          "precoCusto": 30.75
+        },
+        {
+          "id": "gsm-21575",
+          "nome": "CAIXA PEINING DE SOM 200W PEI-S134",
+          "precoCusto": 448.95
+        },
+        {
+          "id": "gsm-21568",
+          "nome": "BARALHO ALTOMEX PRATEADO AL-246",
+          "precoCusto": 8.88
+        },
+        {
+          "id": "gsm-21433",
+          "nome": "CAIXA DE SOM SEM FIO 350W PEINING PEI-S138",
+          "precoCusto": 959.4
+        },
+        {
+          "id": "gsm-21432",
+          "nome": "FONE DE OUVIDO TWS OPEN-EAR PEINING PEI-P1013",
+          "precoCusto": 34.44
+        },
+        {
+          "id": "gsm-21431",
+          "nome": "FONE DE OUVIDO TWS PEINING PEI-P3306",
+          "precoCusto": 43.05
+        },
+        {
+          "id": "gsm-21238",
+          "nome": "AUXILIAR DE PARTIDA+COMP DE AR 8000MAH PEINING PEI-CD9002",
+          "precoCusto": 289.05
+        },
+        {
+          "id": "gsm-20813",
+          "nome": "FONE DE OUVIDO PEINING PEI-P1026",
+          "precoCusto": 49.2
+        },
+        {
+          "id": "gsm-20329",
+          "nome": "CABO DE DADOS TPC/IP 1M PEINING PEI-J116-4",
+          "precoCusto": 9.84
+        },
+        {
+          "id": "gsm-20008",
+          "nome": "CARREGADOR IMENSO 30W USB-TYPE-C IMS-236BC",
+          "precoCusto": 27.71
+        },
+        {
+          "id": "gsm-19684",
+          "nome": "CAIXA DE SOM 300W KAPBOM KA-8833",
+          "precoCusto": 160.52
+        },
+        {
+          "id": "gsm-18872",
+          "nome": "FONE PEINING PEI-P1091",
+          "precoCusto": 59.04
+        },
+        {
+          "id": "gsm-18161",
+          "nome": "CAIXA PEINING PEI-S111",
+          "precoCusto": 56.58
+        },
+        {
+          "id": "gsm-18160",
+          "nome": "LOCALIZADOR ITAG PEINING PEI-S10",
+          "precoCusto": 23.37
+        },
+        {
+          "id": "gsm-17601",
+          "nome": "FONE PEINING PEI-HS11",
+          "precoCusto": 51.66
+        },
+        {
+          "id": "gsm-16711",
+          "nome": "RADIO KAPBOM KA-8816",
+          "precoCusto": 54.8
+        },
+        {
+          "id": "gsm-15607",
+          "nome": "FONE KAPBOM KA-6110",
+          "precoCusto": 3.43
+        }
+      ],
+      "precosAlterados": [
+        {
+          "id": "gsm-21082",
+          "nome": "GARRAFA 400ML SUMEXR YT-1071",
+          "precoAnterior": 21.86,
+          "precoNovo": 23.91,
+          "diferenca": 2.05
+        },
+        {
+          "id": "gsm-21079",
+          "nome": "GARRAFA SUMEXR 400ML YT-1063",
+          "precoAnterior": 21.86,
+          "precoNovo": 23.92,
+          "diferenca": 2.06
+        },
+        {
+          "id": "gsm-21078",
+          "nome": "GARRAFA SUMEXR 600ML YT-1064",
+          "precoAnterior": 23.22,
+          "precoNovo": 25.29,
+          "diferenca": 2.07
+        }
+      ]
     }
   }
 }

@@ -1,8 +1,35 @@
 {
-  "syncedAt": "2026-12-13T17:08:53.496Z",
+  "syncedAt": "2026-12-16T13:31:49.227Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 118,
+  "count": 119,
   "products": [
+    {
+      "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
+      "nome": "CEL MOTOROLA G06 4RAM 64GB AZUL",
+      "preco": 600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F492AA0D8-BA7A-44E2-A450-064A6E920CD5.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797342680230-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
+      "nome": "CEL MOTOROLA G06 4RAM 64GB BEGE",
+      "preco": 600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDF59AC85-5E02-421E-902B-B21879778E20.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797342723257-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-verde/1797342702327-yQqe8",
+      "nome": "CEL MOTOROLA G06 4RAM 64GB VERDE",
+      "preco": 600,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFF67F43-CBA2-43DA-AAA2-5BD89F11D943.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797342702327-yQqe8",
+      "categoriaSousa": "celulares"
+    },
     {
       "link": "/pt-BR/p/cel-honor-play20c-64gb-4ram-gold/1793116095145-yQqe8",
       "nome": "CEL.HONOR PLAY20C 64GB 4RAM GOLD",
@@ -328,15 +355,6 @@
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
-      "link": "/pt-BR/p/unitv-s1/1781277290055-yQqe8",
-      "nome": "Unitv S1",
-      "preco": 370,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FAD890252-F13F-4B68-8C0E-34746DC1FB56.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1781277290055-yQqe8",
-      "categoriaSousa": "aparelhos-para-tv"
-    },
-    {
       "link": "/pt-BR/p/unitv-v10/1781277236695-yQqe8",
       "nome": "Unitv v10",
       "preco": 230,
@@ -362,6 +380,15 @@
       "esgotado": false,
       "id": "sousa-1725373202955-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
+    },
+    {
+      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
+      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
+      "preco": 850,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1793979913791-yQqe8",
+      "categoriaSousa": "tabletes"
     },
     {
       "link": "/pt-BR/p/cabo-fortrek-usbc-to-usbc-2m-3a-u222-black-edition/1764877669056-yQqe8",
@@ -578,24 +605,6 @@
       "esgotado": false,
       "id": "sousa-1776535413938-yQqe8",
       "categoriaSousa": "fortrek"
-    },
-    {
-      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
-      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
-      "preco": 850,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793979913791-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/tab-honor-pad-x8a-gray-128gb-4ram-com-capa-tela-11/1795013177342-yQqe8",
-      "nome": "TAB.HONOR PAD X8a GRAY 128GB 4RAM COM CAPA TELA 11",
-      "preco": 1080,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFEE0778-900B-49AD-9F9D-8C5010C7EA20.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795013177342-yQqe8",
-      "categoriaSousa": "tabletes"
     },
     {
       "link": "/pt-BR/p/amazfit-active-2-premium-quadrado-square/1772809438913-yQqe8",
@@ -823,15 +832,6 @@
       "categoriaSousa": "ssd"
     },
     {
-      "link": "/pt-BR/p/jbl-go5-vermelha/1783086698902-yQqe8",
-      "nome": "JBL GO5 VERMELHA",
-      "preco": 240,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F16CD955A-287C-4E05-A516-A87CE64239B9.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1783086698902-yQqe8",
-      "categoriaSousa": "jbl"
-    },
-    {
       "link": "/pt-BR/p/jbl-quantum-100-m2/1728497442778-yQqe8",
       "nome": "JBL QUANTUM 100 M2",
       "preco": 140,
@@ -956,6 +956,15 @@
       "esgotado": false,
       "id": "sousa-1797015424107-yQqe8",
       "categoriaSousa": "memorias"
+    },
+    {
+      "link": "/pt-BR/p/fonte-20w-apple-original-anatel/1723502000706-yQqe8",
+      "nome": "FONTE 20W APPLE ORIGINAL ANATEL",
+      "preco": 125,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F982712D5-C73F-40BB-A80D-6E3E7E812679.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1723502000706-yQqe8",
+      "categoriaSousa": "fonte"
     },
     {
       "link": "/pt-BR/p/caixa-aiwa-10w-ate-16h-led-color-lights/1784143628604-yQqe8",
