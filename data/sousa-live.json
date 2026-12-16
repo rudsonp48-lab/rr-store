@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T13:31:49.227Z",
+  "syncedAt": "2026-12-16T15:21:59.449Z",
   "source": "https://sousagamestecnologia.kyte.site",
   "count": 119,
   "products": [
@@ -352,6 +352,15 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F2XPXo0F%2BJlkr6a2CgeFbaQ%3D%3D.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1796138992312-yQqe8",
+      "categoriaSousa": "aparelhos-para-tv"
+    },
+    {
+      "link": "/pt-BR/p/unitv-s1/1781277290055-yQqe8",
+      "nome": "Unitv S1",
+      "preco": 370,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FAD890252-F13F-4B68-8C0E-34746DC1FB56.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1781277290055-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
@@ -760,6 +769,15 @@
       "categoriaSousa": "relogio"
     },
     {
+      "link": "/pt-BR/p/haylou-watch-4s-com-gps-preto/1757092720983-yQqe8",
+      "nome": "HAYLOU WATCH 4S COM GPS PRETO",
+      "preco": 220,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF49DCED9-6A1C-41CA-BC4D-A0638BD9D90A.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1757092720983-yQqe8",
+      "categoriaSousa": "relogio"
+    },
+    {
       "link": "/pt-BR/p/mibro-lite-3-pro-khaki-rose-gold/1795791070579-yQqe8",
       "nome": "MIBRO LITE 3 PRO KHAKI ROSE GOLD",
       "preco": 250,
@@ -814,15 +832,6 @@
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/xiaomi-smart-band-9-active-preta/1770129718932-yQqe8",
-      "nome": "XIAOMI SMART BAND 9 ACTIVE PRETA",
-      "preco": 140,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F3438291C-F2C5-412A-8361-EE999E01A6C4.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1770129718932-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
       "link": "/pt-BR/p/case-gaveta-ssd-nvme/1785864842873-yQqe8",
       "nome": "Case gaveta ssd nvme",
       "preco": 48,
@@ -874,15 +883,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F4700A389-2CE8-4598-95E9-D22C85D30F05.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1772557471090-yQqe8",
-      "categoriaSousa": "jbl"
-    },
-    {
-      "link": "/pt-BR/p/microfone-jbl-wireless/1785424390627-yQqe8",
-      "nome": "MICROFONE JBL WIRELESS",
-      "preco": 460,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5656B190-E81B-47EF-A695-3A6F24A2D152.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1785424390627-yQqe8",
       "categoriaSousa": "jbl"
     },
     {

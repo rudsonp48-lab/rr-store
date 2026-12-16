@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T13:31:57.055Z",
+  "syncedAt": "2026-12-16T15:22:06.575Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1124,
   "products": [
@@ -416,7 +416,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "58 em estoque"
+      "estoqueTexto": "118 em estoque"
     },
     {
       "id": "gsm-21589",
@@ -524,7 +524,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "123 em estoque"
+      "estoqueTexto": "120 em estoque"
     },
     {
       "id": "gsm-21571",
@@ -648,7 +648,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "63 em estoque"
+      "estoqueTexto": "57 em estoque"
     },
     {
       "id": "gsm-21544",
@@ -687,7 +687,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "25 em estoque"
+      "estoqueTexto": "24 em estoque"
     },
     {
       "id": "gsm-21541",
@@ -739,7 +739,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "90 em estoque"
+      "estoqueTexto": "88 em estoque"
     },
     {
       "id": "gsm-21531",
@@ -1032,6 +1032,19 @@
       "estoqueTexto": "10 em estoque"
     },
     {
+      "id": "gsm-21437",
+      "originalId": 21437,
+      "nome": "CADEIRA DOBRÁVEL COM BOLSA TÉRMICA BMAX BM-F4337",
+      "sku": "BM-F4337",
+      "precoCusto": 68.88,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/11/image-2026-11-18T110452.419.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "12 em estoque"
+    },
+    {
       "id": "gsm-21433",
       "originalId": 21433,
       "nome": "CAIXA DE SOM SEM FIO 350W PEINING PEI-S138",
@@ -1055,7 +1068,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "98 em estoque"
+      "estoqueTexto": "77 em estoque"
     },
     {
       "id": "gsm-21431",
@@ -1068,7 +1081,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "50 em estoque"
+      "estoqueTexto": "43 em estoque"
     },
     {
       "id": "gsm-21423",
@@ -1144,7 +1157,7 @@
       "categorias": [
         "ULTRAMAX"
       ],
-      "estoqueTexto": "1641 em estoque"
+      "estoqueTexto": "1611 em estoque"
     },
     {
       "id": "gsm-21410",
@@ -1216,13 +1229,13 @@
       "originalId": 21352,
       "nome": "LUMINARIA CRIATIVA USB BMAX BM-F1427",
       "sku": "BM-F1427",
-      "precoCusto": 31.98,
+      "precoCusto": 33.21,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/11/image-2026-11-04T160422.419.png",
       "categorias": [
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "103 em estoque"
     },
     {
       "id": "gsm-21351",
@@ -1944,7 +1957,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "130 em estoque"
+      "estoqueTexto": "128 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -2594,7 +2607,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "39 em estoque"
+      "estoqueTexto": "34 em estoque"
     },
     {
       "id": "gsm-20977",
@@ -2620,7 +2633,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "64 em estoque"
+      "estoqueTexto": "61 em estoque"
     },
     {
       "id": "gsm-20975",
@@ -2702,6 +2715,19 @@
       "estoqueTexto": "38 em estoque"
     },
     {
+      "id": "gsm-20965",
+      "originalId": 20965,
+      "nome": "CADEIRA BMAX DOBRAVEL DUPLA BM-F1518",
+      "sku": "BM-F1518",
+      "precoCusto": 164.01,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/09/image-2026-10-07T123726.748.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "4 em estoque"
+    },
+    {
       "id": "gsm-20963",
       "originalId": 20963,
       "nome": "SUPORTE DE BRAÇO BMAX BMG-104",
@@ -2712,7 +2738,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "15 em estoque"
+      "estoqueTexto": "75 em estoque"
     },
     {
       "id": "gsm-20962",
@@ -3401,7 +3427,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "62 em estoque"
+      "estoqueTexto": "61 em estoque"
     },
     {
       "id": "gsm-20804",
@@ -3636,6 +3662,19 @@
         "CABO E CARREGADOR BMAX"
       ],
       "estoqueTexto": "262 em estoque"
+    },
+    {
+      "id": "gsm-20668",
+      "originalId": 20668,
+      "nome": "FONE DE OUVIDO BMAX BM-230",
+      "sku": "BM-230",
+      "precoCusto": 17.77,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-26T133712.659.png",
+      "categorias": [
+        "BMAX",
+        "FONE BMAX"
+      ],
+      "estoqueTexto": "200 em estoque"
     },
     {
       "id": "gsm-20666",
@@ -4046,13 +4085,13 @@
       "originalId": 20600,
       "nome": "ALICATE DE BICO FINO BMAX BT-689",
       "sku": "BT-689",
-      "precoCusto": 23.12,
+      "precoCusto": 24.35,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-10-13T123310.972.png",
       "categorias": [
         "B-TEK",
         "FERRAMENTA BMAX"
       ],
-      "estoqueTexto": "6 em estoque"
+      "estoqueTexto": "66 em estoque"
     },
     {
       "id": "gsm-20599",
@@ -4150,7 +4189,7 @@
       "precoCusto": 20.5,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T124717.455.png",
       "categorias": [],
-      "estoqueTexto": "141 em estoque"
+      "estoqueTexto": "137 em estoque"
     },
     {
       "id": "gsm-20517",
@@ -4378,13 +4417,13 @@
       "originalId": 20499,
       "nome": "FACA BMAX BM-DJ216",
       "sku": "BM-DJ216",
-      "precoCusto": 38.13,
+      "precoCusto": 41.82,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-16T120940.588.png",
       "categorias": [
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "73 em estoque"
     },
     {
       "id": "gsm-20498",
@@ -4437,6 +4476,19 @@
         "FACA BMAX"
       ],
       "estoqueTexto": "33 em estoque"
+    },
+    {
+      "id": "gsm-20494",
+      "originalId": 20494,
+      "nome": "FACA BMAX BM-DJ277",
+      "sku": "BM-DJ277",
+      "precoCusto": 12.3,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-16T140222.092.png",
+      "categorias": [
+        "BMAX",
+        "FACA BMAX"
+      ],
+      "estoqueTexto": "120 em estoque"
     },
     {
       "id": "gsm-20489",
@@ -4554,7 +4606,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "6 em estoque"
     },
     {
       "id": "gsm-20470",
@@ -5867,7 +5919,7 @@
         "BMAX",
         "CABO E CARREGADOR BMAX"
       ],
-      "estoqueTexto": "43 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-20029",
@@ -5985,6 +6037,19 @@
         "IMENSO"
       ],
       "estoqueTexto": "99 em estoque"
+    },
+    {
+      "id": "gsm-19995",
+      "originalId": 19995,
+      "nome": "SUPORTE NOTEBOOK BMAX BMG-90",
+      "sku": "BMG-90",
+      "precoCusto": 43.05,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/07/image-2026-10-08T111640.720.png",
+      "categorias": [
+        "BMAX",
+        "SUPORTE BMAX"
+      ],
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-19994",
@@ -6140,7 +6205,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "23 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-19915",
@@ -6240,7 +6305,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-19784",
@@ -6311,7 +6376,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "75 em estoque"
+      "estoqueTexto": "74 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6590,13 +6655,13 @@
       "originalId": 19315,
       "nome": "VENTILADOR PORTATIL BMAX BM-F1748",
       "sku": "BM-F1748",
-      "precoCusto": 50.57,
+      "precoCusto": 50.58,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/06/6971004081e49-1-1.png",
       "categorias": [
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "1 em estoque"
+      "estoqueTexto": "19 em estoque"
     },
     {
       "id": "gsm-19312",
@@ -6752,7 +6817,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "159 em estoque"
+      "estoqueTexto": "156 em estoque"
     },
     {
       "id": "gsm-19175",
@@ -7171,6 +7236,19 @@
       "estoqueTexto": "23 em estoque"
     },
     {
+      "id": "gsm-19004",
+      "originalId": 19004,
+      "nome": "SUPORTE DE TV BMAX BMG-89",
+      "sku": "BMG-89",
+      "precoCusto": 34.44,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/IMG_8474.png",
+      "categorias": [
+        "BMAX",
+        "SUPORTE BMAX"
+      ],
+      "estoqueTexto": "10 em estoque"
+    },
+    {
       "id": "gsm-19003",
       "originalId": 19003,
       "nome": "CORTADOR DE LEGUMES BMAX BP-6017",
@@ -7207,7 +7285,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "50 em estoque"
+      "estoqueTexto": "44 em estoque"
     },
     {
       "id": "gsm-18871",
@@ -7650,7 +7728,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-18756",
@@ -8402,7 +8480,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-18175",
@@ -8532,7 +8610,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "104 em estoque"
+      "estoqueTexto": "94 em estoque"
     },
     {
       "id": "gsm-18161",
@@ -8653,13 +8731,13 @@
       "originalId": 18105,
       "nome": "SUPORTE MAGNETICO PARA CELULAR BMAX BMG-11",
       "sku": "BMG-11",
-      "precoCusto": 13.67,
+      "precoCusto": 13.68,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_998683-MLA106063075496_022026-O.png",
       "categorias": [
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "211 em estoque"
     },
     {
       "id": "gsm-18104",
@@ -10128,7 +10206,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "103 em estoque"
+      "estoqueTexto": "102 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -10374,7 +10452,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "37 em estoque"
+      "estoqueTexto": "36 em estoque"
     },
     {
       "id": "gsm-17600",
@@ -10832,6 +10910,19 @@
         "FERRAMENTA BMAX"
       ],
       "estoqueTexto": "7 em estoque"
+    },
+    {
+      "id": "gsm-17273",
+      "originalId": 17273,
+      "nome": "LIXADEIRA POLITRIZ B-TEK BT-DZ62",
+      "sku": "BT-DZ62",
+      "precoCusto": 231.24,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/03/D_NQ_NP_2X_613021-MLA108703111081_032026-F.png",
+      "categorias": [
+        "B-TEK",
+        "FERRAMENTA BMAX"
+      ],
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-17272",
@@ -11416,7 +11507,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "53 em estoque"
+      "estoqueTexto": "43 em estoque"
     },
     {
       "id": "gsm-16780",
@@ -13653,6 +13744,19 @@
       "estoqueTexto": "41 em estoque"
     },
     {
+      "id": "gsm-15540",
+      "originalId": 15540,
+      "nome": "PISCINA INFLAVEL BMAX BM-F1143",
+      "sku": "BM-1143",
+      "precoCusto": 202.95,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/01/0cdff51d-a9c4-4453-a720-d548a680c6b8-1685.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "4 em estoque"
+    },
+    {
       "id": "gsm-15219",
       "originalId": 15219,
       "nome": "CAIXA IMENSO 60W IMS-X38-A",
@@ -13857,7 +13961,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "212 em estoque"
+      "estoqueTexto": "208 em estoque"
     },
     {
       "id": "gsm-14937",
@@ -14412,108 +14516,6 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "82 em estoque"
-    },
-    {
-      "id": "gsm-14744",
-      "originalId": 14744,
-      "nome": "MARCATEXTO MAXPRINT VERMELHA CX12UN 70000137",
-      "sku": "70000137",
-      "precoCusto": 7.17,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/960768-1200-auto.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "122 em estoque"
-    },
-    {
-      "id": "gsm-14743",
-      "originalId": 14743,
-      "nome": "COLA BASTAO MAXPRINT CX12UN 742329",
-      "sku": "C19SC742329",
-      "precoCusto": 29.92,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/742329.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "56 em estoque"
-    },
-    {
-      "id": "gsm-14742",
-      "originalId": 14742,
-      "nome": "COLA BASTAO MAXPRINT CX10UN 742333",
-      "sku": "742333",
-      "precoCusto": 32.65,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/742333-P-1.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "32 em estoque"
-    },
-    {
-      "id": "gsm-14741",
-      "originalId": 14741,
-      "nome": "MARCADOR DE PAGINA MAXPRINT 744833",
-      "sku": "C19SC744833",
-      "precoCusto": 5.38,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/744833-1.jpg.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "14 em estoque"
-    },
-    {
-      "id": "gsm-14740",
-      "originalId": 14740,
-      "nome": "MARCADOR DE PAGINA MAXPRINT 744848",
-      "sku": "C19SC744848",
-      "precoCusto": 5.32,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/744848-1.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "43 em estoque"
-    },
-    {
-      "id": "gsm-14739",
-      "originalId": 14739,
-      "nome": "FITA CORRETIVA MAXPRINT CX12UN 705662",
-      "sku": "C19SC705662",
-      "precoCusto": 31.29,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/4-8r2fezmoac-1.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "38 em estoque"
-    },
-    {
-      "id": "gsm-14738",
-      "originalId": 14738,
-      "nome": "PILHA ALCALINA MAXPRINT AA 1,5V 10UN 75000034",
-      "sku": "C19SC775000034",
-      "precoCusto": 12.18,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/75000034.png",
-      "categorias": [
-        "MAXPRINT"
-      ],
-      "estoqueTexto": "46 em estoque"
-    },
-    {
-      "id": "gsm-14737",
-      "originalId": 14737,
-      "nome": "PILHA ALCALINA MAXPRINT AAA 1,5V 10UN 75000035",
-      "sku": "C19SC75000035",
-      "precoCusto": 8.52,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/75000035.png",
-      "categorias": [
-        "MAXPRINT"
-      ],
-      "estoqueTexto": "5 em estoque"
     }
   ]
 }
