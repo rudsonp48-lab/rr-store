@@ -1,106 +1,149 @@
 {
-  "executedAt": "2026-12-16T18:30:51.921Z",
-  "brasiliaTime": "16/12/2026, 15:30:51",
+  "executedAt": "2026-12-18T13:06:10.745Z",
+  "brasiliaTime": "18/12/2026, 10:06:10",
   "summary": {
-    "sousaTotal": 125,
-    "sousaNovos": 15,
-    "sousaPrecosAlterados": 1,
-    "gsmTotal": 1124,
-    "gsmNovos": 0,
+    "sousaTotal": 120,
+    "sousaNovos": 10,
+    "sousaPrecosAlterados": 0,
+    "gsmTotal": 1119,
+    "gsmNovos": 15,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1249
+    "totalGeralSincronizado": 1239
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1772544689166-yQqe8",
-          "nome": "CEL.NOTE 15 PRO PLUS AZUL 512GB 5G",
-          "preco": 2620
-        },
-        {
-          "id": "sousa-1797008385559-yQqe8",
-          "nome": "CEL.NOTE 15 PRO PLUS MARRON 512GB 5G",
-          "preco": 2620
-        },
-        {
-          "id": "sousa-1797008335074-yQqe8",
-          "nome": "CEL.NOTE 15 PRO PLUS PRETO 512GB 5G",
-          "preco": 2620
-        },
-        {
-          "id": "sousa-1791309655443-yQqe8",
-          "nome": "CEL.NOTE 17 PRO 5G PRETO 256GB 8RAM",
+          "id": "sousa-1790091323601-yQqe8",
+          "nome": "CEL.NOTE 17 PRO 5G ROXO 256GB 8RAM",
           "preco": 2150
         },
         {
-          "id": "sousa-1768578859521-yQqe8",
-          "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
-          "preco": 1150
+          "id": "sousa-1790268891614-yQqe8",
+          "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
+          "preco": 2600
         },
         {
-          "id": "sousa-1768579573916-yQqe8",
-          "nome": "CEL.POCO C85 ROXO 256GB 8RAM",
-          "preco": 1150
+          "id": "sousa-1797008884970-yQqe8",
+          "nome": "CEL.POCO X8 PRO VERDE 256GB 8RAM 5G",
+          "preco": 2600
         },
         {
-          "id": "sousa-1768579777674-yQqe8",
-          "nome": "CEL.POCO C85 VERDE 256GB 8RAM",
-          "preco": 1150
+          "id": "sousa-1768506102878-yQqe8",
+          "nome": "CEL.SAMSUNG GALAXY A07 4GB 128GB PRETO",
+          "preco": 780
         },
         {
-          "id": "sousa-1797441241866-yQqe8",
-          "nome": "CEL.POCO C95 PRO AZUL 256GB 8RAM",
-          "preco": 1340
+          "id": "sousa-1774976321957-yQqe8",
+          "nome": "CEL.X7 PRO 512GB VERDE 12RAM 5G",
+          "preco": 2500
         },
         {
-          "id": "sousa-1797441304142-yQqe8",
-          "nome": "CEL.POCO C95 PRO PRETO 256GB 8RAM",
-          "preco": 1340
+          "id": "sousa-1770129718932-yQqe8",
+          "nome": "XIAOMI SMART BAND 9 ACTIVE PRETA",
+          "preco": 140
         },
         {
-          "id": "sousa-1797440847486-yQqe8",
-          "nome": "CEL.POCO C95 PRO VERDE 256GB 8RAM",
-          "preco": 1340
+          "id": "sousa-1723502163593-yQqe8",
+          "nome": "CALCULADORA CASIO FX82ms",
+          "preco": 45
         },
         {
-          "id": "sousa-1789485760076-yQqe8",
-          "nome": "CEL.POCO X8 PRETO 256GB 8RAM 5G",
-          "preco": 2000
+          "id": "sousa-1790797223420-yQqe8",
+          "nome": "CALCULADORA DE SESA 12DIG CASIO MX12B ROSA",
+          "preco": 26
         },
         {
-          "id": "sousa-1780409973124-yQqe8",
-          "nome": "CEL.POCO X8 PRO MAX BRANCO 512GB 12RAM 5G",
-          "preco": 3600
+          "id": "sousa-1795789164687-yQqe8",
+          "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+          "preco": 170
         },
         {
-          "id": "sousa-1797441641619-yQqe8",
-          "nome": "CEL.POCO X8 PRO MAX LARANJA 512GB 12RAM 5G",
-          "preco": 3600
-        },
-        {
-          "id": "sousa-1780409889303-yQqe8",
-          "nome": "CEL.POCO X8 PRO MAX PRETO 512GB 12RAM 5G",
-          "preco": 3600
-        },
-        {
-          "id": "sousa-1797359357660-yQqe8",
-          "nome": "JBL WAVE BUDS 2 PRETO",
-          "preco": 240
+          "id": "sousa-1795789326166-yQqe8",
+          "nome": "BALANÇA XIAOMI S400",
+          "preco": 219
         }
       ],
-      "precosAlterados": [
-        {
-          "id": "sousa-1796138992312-yQqe8",
-          "nome": "TV STICK ANDROID",
-          "precoAnterior": 120,
-          "precoNovo": 125,
-          "diferenca": 5
-        }
-      ]
+      "precosAlterados": []
     },
     "gsm": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "gsm-20011",
+          "nome": "CARREGADOR IMENSO TIPO C IMS-226BL",
+          "precoCusto": 17.05
+        },
+        {
+          "id": "gsm-19968",
+          "nome": "FONE PEINING PEI-P9008",
+          "precoCusto": 34.44
+        },
+        {
+          "id": "gsm-17885",
+          "nome": "SOPRADOR TURBO PORTÁTIL 200W BOM-9728",
+          "precoCusto": 102.63
+        },
+        {
+          "id": "gsm-17826",
+          "nome": "FONE DE OUVIDO TWS PEINING PEI-P3302",
+          "precoCusto": 23.32
+        },
+        {
+          "id": "gsm-14744",
+          "nome": "MARCATEXTO MAXPRINT VERMELHA CX12UN 70000137",
+          "precoCusto": 7.17
+        },
+        {
+          "id": "gsm-14743",
+          "nome": "COLA BASTAO MAXPRINT CX12UN 742329",
+          "precoCusto": 29.92
+        },
+        {
+          "id": "gsm-14742",
+          "nome": "COLA BASTAO MAXPRINT CX10UN 742333",
+          "precoCusto": 32.65
+        },
+        {
+          "id": "gsm-14741",
+          "nome": "MARCADOR DE PAGINA MAXPRINT 744833",
+          "precoCusto": 5.38
+        },
+        {
+          "id": "gsm-14740",
+          "nome": "MARCADOR DE PAGINA MAXPRINT 744848",
+          "precoCusto": 5.32
+        },
+        {
+          "id": "gsm-14739",
+          "nome": "FITA CORRETIVA MAXPRINT CX12UN 705662",
+          "precoCusto": 31.29
+        },
+        {
+          "id": "gsm-14738",
+          "nome": "PILHA ALCALINA MAXPRINT AA 1,5V 10UN 75000034",
+          "precoCusto": 12.18
+        },
+        {
+          "id": "gsm-14737",
+          "nome": "PILHA ALCALINA MAXPRINT AAA 1,5V 10UN 75000035",
+          "precoCusto": 8.52
+        },
+        {
+          "id": "gsm-14735",
+          "nome": "CAIXA KNUP MULTIMIDIA KP-RO837",
+          "precoCusto": 39.9
+        },
+        {
+          "id": "gsm-14734",
+          "nome": "KIT TECLADO/MOUSE MAXPRINT SEM FIO 60000070",
+          "precoCusto": 51.79
+        },
+        {
+          "id": "gsm-14733",
+          "nome": "LAPISEIRA MAXPRINT BLISS 0,7MM 70000116",
+          "precoCusto": 35.38
+        }
+      ],
       "precosAlterados": []
     }
   }
