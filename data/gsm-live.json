@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-18T17:23:03.882Z",
+  "syncedAt": "2026-12-18T19:27:04.260Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1104,
+  "count": 1102,
   "products": [
     {
       "id": "gsm-21679",
@@ -561,7 +561,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "80 em estoque"
+      "estoqueTexto": "76 em estoque"
     },
     {
       "id": "gsm-21568",
@@ -585,7 +585,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "91 em estoque"
+      "estoqueTexto": "88 em estoque"
     },
     {
       "id": "gsm-21566",
@@ -635,7 +635,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "41 em estoque"
+      "estoqueTexto": "38 em estoque"
     },
     {
       "id": "gsm-21544",
@@ -856,7 +856,7 @@
         "LEHMOX",
         "SUPORTE LEHMOX"
       ],
-      "estoqueTexto": "46 em estoque"
+      "estoqueTexto": "43 em estoque"
     },
     {
       "id": "gsm-21490",
@@ -911,7 +911,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "337 em estoque"
+      "estoqueTexto": "333 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -925,7 +925,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "868 em estoque"
+      "estoqueTexto": "864 em estoque"
     },
     {
       "id": "gsm-21484",
@@ -1236,7 +1236,7 @@
         "CABO E CARREGADOR BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "175 em estoque"
+      "estoqueTexto": "173 em estoque"
     },
     {
       "id": "gsm-21347",
@@ -1685,7 +1685,7 @@
         "INFORMÁTICA KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "17 em estoque"
+      "estoqueTexto": "16 em estoque"
     },
     {
       "id": "gsm-21244",
@@ -2217,7 +2217,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "23 em estoque"
+      "estoqueTexto": "21 em estoque"
     },
     {
       "id": "gsm-21068",
@@ -2386,7 +2386,7 @@
         "B-TEK",
         "FERRAMENTA BMAX"
       ],
-      "estoqueTexto": "129 em estoque"
+      "estoqueTexto": "125 em estoque"
     },
     {
       "id": "gsm-21014",
@@ -2490,7 +2490,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "9 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-20983",
@@ -2973,7 +2973,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "134 em estoque"
+      "estoqueTexto": "109 em estoque"
     },
     {
       "id": "gsm-20898",
@@ -3076,7 +3076,7 @@
       "categorias": [
         "DESTAQUES"
       ],
-      "estoqueTexto": "122 em estoque"
+      "estoqueTexto": "121 em estoque"
     },
     {
       "id": "gsm-20855",
@@ -3245,7 +3245,7 @@
         "BMAX",
         "CABO E CARREGADOR BMAX"
       ],
-      "estoqueTexto": "29 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-20822",
@@ -3336,7 +3336,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "619 em estoque"
+      "estoqueTexto": "519 em estoque"
     },
     {
       "id": "gsm-20814",
@@ -3440,7 +3440,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "27 em estoque"
+      "estoqueTexto": "22 em estoque"
     },
     {
       "id": "gsm-20690",
@@ -3583,7 +3583,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "18 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20669",
@@ -4307,7 +4307,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "28 em estoque"
+      "estoqueTexto": "27 em estoque"
     },
     {
       "id": "gsm-20501",
@@ -4569,6 +4569,19 @@
         "SUPORTE LEHMOX"
       ],
       "estoqueTexto": "31 em estoque"
+    },
+    {
+      "id": "gsm-20463",
+      "originalId": 20463,
+      "nome": "SUPORTE IMA LEHMOX LEY-2322",
+      "sku": "LEY-2322",
+      "precoCusto": 17.07,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T114635.721.png",
+      "categorias": [
+        "LEHMOX",
+        "SUPORTE LEHMOX"
+      ],
+      "estoqueTexto": "100 em estoque"
     },
     {
       "id": "gsm-20461",
@@ -5335,7 +5348,7 @@
         "CAIXA DE SOM LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "32 em estoque"
     },
     {
       "id": "gsm-20106",
@@ -5581,7 +5594,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "145 em estoque"
+      "estoqueTexto": "136 em estoque"
     },
     {
       "id": "gsm-20072",
@@ -5689,7 +5702,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "152 em estoque"
+      "estoqueTexto": "142 em estoque"
     },
     {
       "id": "gsm-20061",
@@ -6283,7 +6296,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "35 em estoque"
+      "estoqueTexto": "34 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6711,7 +6724,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "83 em estoque"
+      "estoqueTexto": "43 em estoque"
     },
     {
       "id": "gsm-19175",
@@ -7830,7 +7843,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "150 em estoque"
+      "estoqueTexto": "90 em estoque"
     },
     {
       "id": "gsm-18294",
@@ -7843,7 +7856,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "506 em estoque"
+      "estoqueTexto": "446 em estoque"
     },
     {
       "id": "gsm-18284",
@@ -8736,19 +8749,6 @@
         "FERRAMENTA BOMVINK"
       ],
       "estoqueTexto": "14 em estoque"
-    },
-    {
-      "id": "gsm-18084",
-      "originalId": 18084,
-      "nome": "TORNEIRA GOURMET FLEXIVEL BOMVINK BOM-2023",
-      "sku": "BOM-2023",
-      "precoCusto": 55.1,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/2023.png",
-      "categorias": [
-        "BOMVINK",
-        "ELETRO, CASA E COZINHA BOMVINK"
-      ],
-      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-18083",
@@ -10946,7 +10946,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "30 em estoque"
+      "estoqueTexto": "29 em estoque"
     },
     {
       "id": "gsm-17181",
@@ -11323,7 +11323,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "43 em estoque"
+      "estoqueTexto": "41 em estoque"
     },
     {
       "id": "gsm-16780",
@@ -11778,6 +11778,19 @@
       "estoqueTexto": "191 em estoque"
     },
     {
+      "id": "gsm-16338",
+      "originalId": 16338,
+      "nome": "BATERIA KIMASTER 10MAH KR-937",
+      "sku": "KR-937",
+      "precoCusto": 93.48,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/02/imagem_2026-02-11_135529211-2.png",
+      "categorias": [
+        "CABO E CARREGADOR KIMASTER",
+        "KIMASTER"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
       "id": "gsm-16285",
       "originalId": 16285,
       "nome": "BORRACHA RETRATIL CAPA MAGNETICA SWIPE- 70000130",
@@ -11828,19 +11841,6 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "4 em estoque"
-    },
-    {
-      "id": "gsm-16276",
-      "originalId": 16276,
-      "nome": "GRAFITE MAXPRINT 0,7MM CAIXA C/12-701982",
-      "sku": "701982",
-      "precoCusto": 7.7,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/02/grafite-0-7mm-hb-tubo-caixinha-c-12-minas-maxprint-4642.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-16275",
@@ -12057,7 +12057,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "18 em estoque"
+      "estoqueTexto": "17 em estoque"
     },
     {
       "id": "gsm-16007",
@@ -12070,7 +12070,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "18 em estoque"
     },
     {
       "id": "gsm-16006",
@@ -12096,7 +12096,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "45 em estoque"
+      "estoqueTexto": "44 em estoque"
     },
     {
       "id": "gsm-16004",
@@ -12174,7 +12174,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "21 em estoque"
     },
     {
       "id": "gsm-15998",
@@ -12317,7 +12317,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "36 em estoque"
+      "estoqueTexto": "35 em estoque"
     },
     {
       "id": "gsm-15987",
@@ -12473,7 +12473,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "52 em estoque"
+      "estoqueTexto": "46 em estoque"
     },
     {
       "id": "gsm-15975",
@@ -12744,7 +12744,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "11 em estoque"
     },
     {
       "id": "gsm-15954",
@@ -13264,7 +13264,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-15674",
@@ -13427,7 +13427,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "14 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-15554",
@@ -13982,7 +13982,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "24 em estoque"
+      "estoqueTexto": "21 em estoque"
     },
     {
       "id": "gsm-14910",
@@ -14215,7 +14215,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "53 em estoque"
+      "estoqueTexto": "52 em estoque"
     },
     {
       "id": "gsm-14750",
@@ -14228,32 +14228,6 @@
         "MAXPRINT"
       ],
       "estoqueTexto": "81 em estoque"
-    },
-    {
-      "id": "gsm-14749",
-      "originalId": 14749,
-      "nome": "MARCATEXTO MAXPRINT LARANJA CX12UN 70000132",
-      "sku": "C19SC70000132",
-      "precoCusto": 7.17,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/1735661469198.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "123 em estoque"
-    },
-    {
-      "id": "gsm-14748",
-      "originalId": 14748,
-      "nome": "MARCATEXTO MAXPRINT VERDE CX12UN 70000133",
-      "sku": "C19SC70000133",
-      "precoCusto": 7.17,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/960793-800-auto-1.png",
-      "categorias": [
-        "MAXPRINT",
-        "PAPELARIA"
-      ],
-      "estoqueTexto": "110 em estoque"
     }
   ]
 }

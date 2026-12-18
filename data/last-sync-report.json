@@ -1,28 +1,39 @@
 {
-  "executedAt": "2026-12-18T17:23:03.901Z",
-  "brasiliaTime": "18/12/2026, 14:23:03",
+  "executedAt": "2026-12-18T19:27:04.278Z",
+  "brasiliaTime": "18/12/2026, 16:27:04",
   "summary": {
-    "sousaTotal": 126,
+    "sousaTotal": 124,
     "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1104,
-    "gsmNovos": 0,
+    "gsmTotal": 1102,
+    "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1230
+    "totalGeralSincronizado": 1226
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1784143628604-yQqe8",
-          "nome": "CAIXA AIWA 10W ATÉ 16H LED COLOR LIGHTS",
-          "preco": 110
+          "id": "sousa-1770384233054-yQqe8",
+          "nome": "CEL.X7 PRO PRETO 512GB 12RAM 5G",
+          "preco": 2500
         }
       ],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "gsm-20463",
+          "nome": "SUPORTE IMA LEHMOX LEY-2322",
+          "precoCusto": 17.07
+        },
+        {
+          "id": "gsm-16338",
+          "nome": "BATERIA KIMASTER 10MAH KR-937",
+          "precoCusto": 93.48
+        }
+      ],
       "precosAlterados": []
     }
   }
