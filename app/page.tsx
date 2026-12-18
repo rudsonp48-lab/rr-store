@@ -52,7 +52,7 @@ type QuickFilterId =
   | 'ssd';
 
 // Cache da última versão publicada pelo painel (abre a loja instantaneamente na próxima visita)
-const SETTINGS_CACHE_KEY = 'rr_store_settings_cache_v18';
+const SETTINGS_CACHE_KEY = 'rr_store_settings_cache_v19';
 const CURRENT_PRICE_CATALOG_VERSION = 17;
 
 const APPLE_DEVICE_REGEX =
@@ -81,7 +81,10 @@ function fixMismatchedAppleImage(nome: string, img: string): string {
   if (/\b(magic\s*keyboard|teclado)\b/i.test(n) && (isIphoneImg || isIpadImg)) {
     return 'https://fastshopbr.vteximg.com.br/arquivos/ids/5115786/0_951e9d0f-363d-4261-97df-6b0dc1108ca5.jpeg.jpg?v=639180221821330000';
   }
-  if (/\bipad\b/i.test(n) && !/\b(keyboard|teclado)\b/i.test(n) && isIphoneImg) {
+  if (/\bipad\b/i.test(n) && !/\b(keyboard|teclado)\b/i.test(n) && (isIphoneImg || /5170323/.test(img || ''))) {
+    if (/11[ªa]?\s*gera|ipad\s*11\b|a16/i.test(n) && n.includes('azul')) {
+      return 'https://fastshopbr.vtexassets.com/arquivos/ids/5409289/0_0_67dcb5c42954dd4c582455f3.jpg';
+    }
     if (n.includes('mini')) {
       return 'https://fastshopbr.vtexassets.com/arquivos/ids/5395853/0_0_675b42cf447c42f8bd09ec97.jpg?v=639217374222870000';
     }
@@ -628,6 +631,7 @@ export default function RRStorePage() {
       localStorage.removeItem('rr_store_settings_cache_v15');
       localStorage.removeItem('rr_store_settings_cache_v16');
       localStorage.removeItem('rr_store_settings_cache_v17');
+      localStorage.removeItem('rr_store_settings_cache_v18');
 
       const cached = localStorage.getItem(SETTINGS_CACHE_KEY);
       if (cached) {
