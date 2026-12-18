@@ -1,149 +1,53 @@
 {
-  "executedAt": "2026-12-18T13:06:10.745Z",
-  "brasiliaTime": "18/12/2026, 10:06:10",
+  "executedAt": "2026-12-18T15:16:45.467Z",
+  "brasiliaTime": "18/12/2026, 12:16:45",
   "summary": {
-    "sousaTotal": 120,
-    "sousaNovos": 10,
+    "sousaTotal": 125,
+    "sousaNovos": 6,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1119,
-    "gsmNovos": 15,
+    "gsmTotal": 1105,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1239
+    "totalGeralSincronizado": 1230
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1790091323601-yQqe8",
-          "nome": "CEL.NOTE 17 PRO 5G ROXO 256GB 8RAM",
-          "preco": 2150
+          "id": "sousa-1767716581479-yQqe8",
+          "nome": "CONTROLE PLAY 5 BRANCO",
+          "preco": 380
         },
         {
-          "id": "sousa-1790268891614-yQqe8",
-          "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
-          "preco": 2600
+          "id": "sousa-1767716516871-yQqe8",
+          "nome": "CONTROLE PLAY 5 PRETO",
+          "preco": 380
         },
         {
-          "id": "sousa-1797008884970-yQqe8",
-          "nome": "CEL.POCO X8 PRO VERDE 256GB 8RAM 5G",
-          "preco": 2600
+          "id": "sousa-1784818361176-yQqe8",
+          "nome": "Controle play 5 vermelho",
+          "preco": 380
         },
         {
-          "id": "sousa-1768506102878-yQqe8",
-          "nome": "CEL.SAMSUNG GALAXY A07 4GB 128GB PRETO",
-          "preco": 780
+          "id": "sousa-1771517629980-yQqe8",
+          "nome": "CONTROLE XBOX C/CABO USB-C PRETO",
+          "preco": 320
         },
         {
-          "id": "sousa-1774976321957-yQqe8",
-          "nome": "CEL.X7 PRO 512GB VERDE 12RAM 5G",
-          "preco": 2500
+          "id": "sousa-1779458631374-yQqe8",
+          "nome": "CONTROLE XBOX PINK",
+          "preco": 320
         },
         {
-          "id": "sousa-1770129718932-yQqe8",
-          "nome": "XIAOMI SMART BAND 9 ACTIVE PRETA",
-          "preco": 140
-        },
-        {
-          "id": "sousa-1723502163593-yQqe8",
-          "nome": "CALCULADORA CASIO FX82ms",
-          "preco": 45
-        },
-        {
-          "id": "sousa-1790797223420-yQqe8",
-          "nome": "CALCULADORA DE SESA 12DIG CASIO MX12B ROSA",
-          "preco": 26
-        },
-        {
-          "id": "sousa-1795789164687-yQqe8",
-          "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-          "preco": 170
-        },
-        {
-          "id": "sousa-1795789326166-yQqe8",
-          "nome": "BALANÇA XIAOMI S400",
-          "preco": 219
+          "id": "sousa-1728486715038-yQqe8",
+          "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
+          "preco": 320
         }
       ],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-20011",
-          "nome": "CARREGADOR IMENSO TIPO C IMS-226BL",
-          "precoCusto": 17.05
-        },
-        {
-          "id": "gsm-19968",
-          "nome": "FONE PEINING PEI-P9008",
-          "precoCusto": 34.44
-        },
-        {
-          "id": "gsm-17885",
-          "nome": "SOPRADOR TURBO PORTÁTIL 200W BOM-9728",
-          "precoCusto": 102.63
-        },
-        {
-          "id": "gsm-17826",
-          "nome": "FONE DE OUVIDO TWS PEINING PEI-P3302",
-          "precoCusto": 23.32
-        },
-        {
-          "id": "gsm-14744",
-          "nome": "MARCATEXTO MAXPRINT VERMELHA CX12UN 70000137",
-          "precoCusto": 7.17
-        },
-        {
-          "id": "gsm-14743",
-          "nome": "COLA BASTAO MAXPRINT CX12UN 742329",
-          "precoCusto": 29.92
-        },
-        {
-          "id": "gsm-14742",
-          "nome": "COLA BASTAO MAXPRINT CX10UN 742333",
-          "precoCusto": 32.65
-        },
-        {
-          "id": "gsm-14741",
-          "nome": "MARCADOR DE PAGINA MAXPRINT 744833",
-          "precoCusto": 5.38
-        },
-        {
-          "id": "gsm-14740",
-          "nome": "MARCADOR DE PAGINA MAXPRINT 744848",
-          "precoCusto": 5.32
-        },
-        {
-          "id": "gsm-14739",
-          "nome": "FITA CORRETIVA MAXPRINT CX12UN 705662",
-          "precoCusto": 31.29
-        },
-        {
-          "id": "gsm-14738",
-          "nome": "PILHA ALCALINA MAXPRINT AA 1,5V 10UN 75000034",
-          "precoCusto": 12.18
-        },
-        {
-          "id": "gsm-14737",
-          "nome": "PILHA ALCALINA MAXPRINT AAA 1,5V 10UN 75000035",
-          "precoCusto": 8.52
-        },
-        {
-          "id": "gsm-14735",
-          "nome": "CAIXA KNUP MULTIMIDIA KP-RO837",
-          "precoCusto": 39.9
-        },
-        {
-          "id": "gsm-14734",
-          "nome": "KIT TECLADO/MOUSE MAXPRINT SEM FIO 60000070",
-          "precoCusto": 51.79
-        },
-        {
-          "id": "gsm-14733",
-          "nome": "LAPISEIRA MAXPRINT BLISS 0,7MM 70000116",
-          "precoCusto": 35.38
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     }
   }

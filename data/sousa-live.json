@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-18T13:06:02.157Z",
+  "syncedAt": "2026-12-18T15:16:39.305Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 120,
+  "count": 125,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
@@ -218,6 +218,60 @@
       "esgotado": false,
       "id": "sousa-1774976321957-yQqe8",
       "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/controle-play-5-branco/1767716581479-yQqe8",
+      "nome": "CONTROLE PLAY 5 BRANCO",
+      "preco": 380,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F93E47CAD-54E0-41E6-A37E-9A1A1DCB1459.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1767716581479-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-play-5-preto/1767716516871-yQqe8",
+      "nome": "CONTROLE PLAY 5 PRETO",
+      "preco": 380,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBF0E423A-9CD1-4ABB-AFBE-3BDCCB54B7BF.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1767716516871-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-play-5-vermelho/1784818361176-yQqe8",
+      "nome": "Controle play 5 vermelho",
+      "preco": 380,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FFC29C891-0617-4D41-96D5-DD99DAB47E51.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1784818361176-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-xbox-c-cabo-usb-c-preto/1771517629980-yQqe8",
+      "nome": "CONTROLE XBOX C/CABO USB-C PRETO",
+      "preco": 320,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F7814DEF9-471A-4AC2-AFB1-49382E1FA9A1.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1771517629980-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-xbox-pink/1779458631374-yQqe8",
+      "nome": "CONTROLE XBOX PINK",
+      "preco": 320,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F459179CD-04A2-4DAB-B53E-D6A55E17E3BC.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1779458631374-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-xbox-preto-carbon-black/1728486715038-yQqe8",
+      "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
+      "preco": 320,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCCF19040-6225-4CA0-BFDA-12992CDA4508.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1728486715038-yQqe8",
+      "categoriaSousa": "gamer"
     },
     {
       "link": "/pt-BR/p/fone-bluetooth-philips-tah2209bt/1780587432237-yQqe8",
@@ -974,15 +1028,6 @@
       "esgotado": false,
       "id": "sousa-1723502000706-yQqe8",
       "categoriaSousa": "fonte"
-    },
-    {
-      "link": "/pt-BR/p/caixa-aiwa-10w-ate-16h-led-color-lights/1784143628604-yQqe8",
-      "nome": "CAIXA AIWA 10W ATÉ 16H LED COLOR LIGHTS",
-      "preco": 110,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F45F7138E-E5ED-4498-B04A-0283AE48F6EF.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1784143628604-yQqe8",
-      "categoriaSousa": "caixa-de-som"
     },
     {
       "link": "/pt-BR/p/aparador-one-blade-philips/1774362362914-yQqe8",
