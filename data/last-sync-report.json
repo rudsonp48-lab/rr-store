@@ -1,11 +1,11 @@
 {
-  "executedAt": "2026-12-18T15:16:45.467Z",
-  "brasiliaTime": "18/12/2026, 12:16:45",
+  "executedAt": "2026-12-18T17:23:03.901Z",
+  "brasiliaTime": "18/12/2026, 14:23:03",
   "summary": {
-    "sousaTotal": 125,
-    "sousaNovos": 6,
+    "sousaTotal": 126,
+    "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1105,
+    "gsmTotal": 1104,
     "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1230
@@ -14,34 +14,9 @@
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1767716581479-yQqe8",
-          "nome": "CONTROLE PLAY 5 BRANCO",
-          "preco": 380
-        },
-        {
-          "id": "sousa-1767716516871-yQqe8",
-          "nome": "CONTROLE PLAY 5 PRETO",
-          "preco": 380
-        },
-        {
-          "id": "sousa-1784818361176-yQqe8",
-          "nome": "Controle play 5 vermelho",
-          "preco": 380
-        },
-        {
-          "id": "sousa-1771517629980-yQqe8",
-          "nome": "CONTROLE XBOX C/CABO USB-C PRETO",
-          "preco": 320
-        },
-        {
-          "id": "sousa-1779458631374-yQqe8",
-          "nome": "CONTROLE XBOX PINK",
-          "preco": 320
-        },
-        {
-          "id": "sousa-1728486715038-yQqe8",
-          "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
-          "preco": 320
+          "id": "sousa-1784143628604-yQqe8",
+          "nome": "CAIXA AIWA 10W ATÉ 16H LED COLOR LIGHTS",
+          "preco": 110
         }
       ],
       "precosAlterados": []
