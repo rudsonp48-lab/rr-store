@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T15:03:50.015Z",
+  "syncedAt": "2026-12-19T17:09:22.789Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1098,
   "products": [
@@ -597,7 +597,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "42 em estoque"
+      "estoqueTexto": "40 em estoque"
     },
     {
       "id": "gsm-21565",
@@ -726,7 +726,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "44 em estoque"
+      "estoqueTexto": "41 em estoque"
     },
     {
       "id": "gsm-21531",
@@ -869,7 +869,7 @@
         "ELETRO, CASA E COZINHA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "54 em estoque"
+      "estoqueTexto": "46 em estoque"
     },
     {
       "id": "gsm-21489",
@@ -1055,7 +1055,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "70 em estoque"
+      "estoqueTexto": "68 em estoque"
     },
     {
       "id": "gsm-21431",
@@ -1157,7 +1157,7 @@
         "DESTAQUES",
         "ULTRAMAX"
       ],
-      "estoqueTexto": "1443 em estoque"
+      "estoqueTexto": "1359 em estoque"
     },
     {
       "id": "gsm-21406",
@@ -1931,7 +1931,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "119 em estoque"
+      "estoqueTexto": "117 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -2204,7 +2204,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-21069",
@@ -2555,7 +2555,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "9 em estoque"
+      "estoqueTexto": "6 em estoque"
     },
     {
       "id": "gsm-20977",
@@ -2973,7 +2973,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "89 em estoque"
+      "estoqueTexto": "88 em estoque"
     },
     {
       "id": "gsm-20898",
@@ -3271,7 +3271,7 @@
         "APARADOR BMAX",
         "BMAX"
       ],
-      "estoqueTexto": "27 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-20820",
@@ -3560,19 +3560,6 @@
       "estoqueTexto": "9 em estoque"
     },
     {
-      "id": "gsm-20672",
-      "originalId": 20672,
-      "nome": "KIT ORGANIZADOR BMAX BM-F1341",
-      "sku": "BM-F1341",
-      "precoCusto": 72.57,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-26T122203.774.png",
-      "categorias": [
-        "BMAX",
-        "ELETRO, CASA E COZINHA BMAX"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-20670",
       "originalId": 20670,
       "nome": "PINÇA PARA CHURRASCO BMAX BP-22172",
@@ -3818,7 +3805,7 @@
         "BOMVINK",
         "ELETRO, CASA E COZINHA BOMVINK"
       ],
-      "estoqueTexto": "61 em estoque"
+      "estoqueTexto": "59 em estoque"
     },
     {
       "id": "gsm-20627",
@@ -4607,7 +4594,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "59 em estoque"
+      "estoqueTexto": "57 em estoque"
     },
     {
       "id": "gsm-20441",
@@ -5555,7 +5542,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-20074",
@@ -6283,7 +6270,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "26 em estoque"
+      "estoqueTexto": "23 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6477,7 +6464,7 @@
         "CAIXA DE SOM KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "13 em estoque"
+      "estoqueTexto": "12 em estoque"
     },
     {
       "id": "gsm-19619",
@@ -7622,7 +7609,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-18756",
@@ -8494,19 +8481,6 @@
       "estoqueTexto": "5 em estoque"
     },
     {
-      "id": "gsm-18164",
-      "originalId": 18164,
-      "nome": "FONE PEINING PEI-P3301",
-      "sku": "PEI-P3301",
-      "precoCusto": 23.37,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/51k2gPGAF6L._AC_SX679_.png",
-      "categorias": [
-        "FONE E MICROFONE PEINING",
-        "PEINING"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-18161",
       "originalId": 18161,
       "nome": "CAIXA PEINING PEI-S111",
@@ -8517,7 +8491,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "28 em estoque"
+      "estoqueTexto": "23 em estoque"
     },
     {
       "id": "gsm-18160",
@@ -8543,7 +8517,7 @@
         "FAM",
         "FONE FAM"
       ],
-      "estoqueTexto": "171 em estoque"
+      "estoqueTexto": "168 em estoque"
     },
     {
       "id": "gsm-18126",
@@ -11440,7 +11414,7 @@
         "CAIXA DE SOM KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "24 em estoque"
+      "estoqueTexto": "18 em estoque"
     },
     {
       "id": "gsm-16707",
@@ -12382,7 +12356,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "84 em estoque"
+      "estoqueTexto": "83 em estoque"
     },
     {
       "id": "gsm-15980",
@@ -12666,7 +12640,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-15958",
@@ -13621,7 +13595,7 @@
       "categorias": [
         "PAPELARIA"
       ],
-      "estoqueTexto": "494 em estoque"
+      "estoqueTexto": "493 em estoque"
     },
     {
       "id": "gsm-15109",
@@ -14099,7 +14073,7 @@
         "MAXPRINT",
         "PAPELARIA"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-14834",
@@ -14178,6 +14152,30 @@
         "PEINING"
       ],
       "estoqueTexto": "2 em estoque"
+    },
+    {
+      "id": "gsm-14751",
+      "originalId": 14751,
+      "nome": "BLOCO ADESIVO MAXPRINT NEON GRANDE AZUL 743435",
+      "sku": "C19SC743435",
+      "precoCusto": 3.7,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/61Fdv2Ur4PL.png",
+      "categorias": [
+        "MAXPRINT"
+      ],
+      "estoqueTexto": "52 em estoque"
+    },
+    {
+      "id": "gsm-14750",
+      "originalId": 14750,
+      "nome": "BLOCO ADESIVO/MARCA PAGINA MAXPRINT 743473",
+      "sku": "C19SC743473",
+      "precoCusto": 3.4,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/743473-2.png",
+      "categorias": [
+        "MAXPRINT"
+      ],
+      "estoqueTexto": "81 em estoque"
     }
   ]
 }

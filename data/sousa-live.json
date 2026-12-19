@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-19T15:03:43.261Z",
+  "syncedAt": "2026-12-19T17:09:17.053Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 123,
+  "count": 120,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
@@ -109,15 +109,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F237CE1FF-4891-4A6A-811F-A581D5F4C524.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1768579777674-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-poco-c95-pro-verde-256gb-8ram/1797440847486-yQqe8",
-      "nome": "CEL.POCO C95 PRO VERDE 256GB 8RAM",
-      "preco": 1340,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE1003042-05CE-4DEC-A732-884BE47A3939.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1797440847486-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -258,7 +249,7 @@
     {
       "link": "/pt-BR/p/fone-bluetooth-philips-tah2209bt/1780587432237-yQqe8",
       "nome": "Fone Bluetooth Philips TAH2209BT",
-      "preco": 105,
+      "preco": 110,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F00AE67EA-5AD3-41D5-B59C-8F2812DF7EAB.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1780587432237-yQqe8",
@@ -415,15 +406,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FAD890252-F13F-4B68-8C0E-34746DC1FB56.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1781277290055-yQqe8",
-      "categoriaSousa": "aparelhos-para-tv"
-    },
-    {
-      "link": "/pt-BR/p/unitv-v10/1781277236695-yQqe8",
-      "nome": "Unitv v10",
-      "preco": 230,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD08DD803-2818-41E4-AEFE-9DE9A758D305.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1781277236695-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
@@ -769,15 +751,6 @@
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/haylou-solar-5-preto-c-2-pulseiras/1769006964524-yQqe8",
-      "nome": "HAYLOU SOLAR 5 PRETO C/2 PULSEIRAS",
-      "preco": 240,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE26E7F2F-48B8-4120-99EF-AD35DDE67612.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1769006964524-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
       "link": "/pt-BR/p/haylou-solar-lite-2-preto/1742936334049-yQqe8",
       "nome": "HAYLOU SOLAR LITE 2 PRETO",
       "preco": 145,
@@ -1075,6 +1048,15 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
+    },
+    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -1091,15 +1073,6 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
-    },
-    {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
