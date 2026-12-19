@@ -1,41 +1,22 @@
 {
-  "executedAt": "2026-12-19T17:09:22.797Z",
-  "brasiliaTime": "19/12/2026, 14:09:22",
+  "executedAt": "2026-12-19T19:13:18.859Z",
+  "brasiliaTime": "19/12/2026, 16:13:18",
   "summary": {
     "sousaTotal": 120,
     "sousaNovos": 0,
-    "sousaPrecosAlterados": 1,
+    "sousaPrecosAlterados": 0,
     "gsmTotal": 1098,
-    "gsmNovos": 2,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1218
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [],
-      "precosAlterados": [
-        {
-          "id": "sousa-1780587432237-yQqe8",
-          "nome": "Fone Bluetooth Philips TAH2209BT",
-          "precoAnterior": 105,
-          "precoNovo": 110,
-          "diferenca": 5
-        }
-      ]
+      "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-14751",
-          "nome": "BLOCO ADESIVO MAXPRINT NEON GRANDE AZUL 743435",
-          "precoCusto": 3.7
-        },
-        {
-          "id": "gsm-14750",
-          "nome": "BLOCO ADESIVO/MARCA PAGINA MAXPRINT 743473",
-          "precoCusto": 3.4
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     }
   }
