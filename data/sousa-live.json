@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T19:26:57.391Z",
+  "syncedAt": "2026-12-19T12:58:54.277Z",
   "source": "https://sousagamestecnologia.kyte.site",
   "count": 124,
   "products": [
@@ -454,15 +454,6 @@
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
-      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
-      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
-      "preco": 850,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793979913791-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
       "link": "/pt-BR/p/cabo-fortrek-usbc-to-usbc-2m-3a-u222-black-edition/1764877669056-yQqe8",
       "nome": "CABO FORTREK USB-C to USB-C 2M 3A U222 BLACK EDITION",
       "preco": 13,
@@ -677,6 +668,15 @@
       "esgotado": false,
       "id": "sousa-1776535413938-yQqe8",
       "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
+      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
+      "preco": 850,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1793979913791-yQqe8",
+      "categoriaSousa": "tabletes"
     },
     {
       "link": "/pt-BR/p/amazfit-active-2-premium-quadrado-square/1772809438913-yQqe8",
@@ -1084,6 +1084,15 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
+    },
+    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -1100,15 +1109,6 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
-    },
-    {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",

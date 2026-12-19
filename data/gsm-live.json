@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-18T19:27:04.260Z",
+  "syncedAt": "2026-12-19T12:59:00.602Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1102,
   "products": [
@@ -269,7 +269,7 @@
         "LEHMOX",
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
-      "estoqueTexto": "55 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-21601",
@@ -364,7 +364,7 @@
       "categorias": [
         "KNUP"
       ],
-      "estoqueTexto": "92 em estoque"
+      "estoqueTexto": "91 em estoque"
     },
     {
       "id": "gsm-21594",
@@ -443,7 +443,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "26 em estoque"
     },
     {
       "id": "gsm-21577",
@@ -471,7 +471,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-21575",
@@ -484,7 +484,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-21574",
@@ -597,7 +597,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "43 em estoque"
+      "estoqueTexto": "42 em estoque"
     },
     {
       "id": "gsm-21565",
@@ -911,7 +911,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "333 em estoque"
+      "estoqueTexto": "323 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -1093,7 +1093,7 @@
       "categorias": [
         "STARMEGA"
       ],
-      "estoqueTexto": "6 em estoque"
+      "estoqueTexto": "5 em estoque"
     },
     {
       "id": "gsm-21421",
@@ -1106,7 +1106,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "19 em estoque"
     },
     {
       "id": "gsm-21420",
@@ -1222,7 +1222,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "29 em estoque"
+      "estoqueTexto": "26 em estoque"
     },
     {
       "id": "gsm-21351",
@@ -1236,7 +1236,7 @@
         "CABO E CARREGADOR BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "173 em estoque"
+      "estoqueTexto": "168 em estoque"
     },
     {
       "id": "gsm-21347",
@@ -1905,7 +1905,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-21214",
@@ -3310,7 +3310,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "18 em estoque"
+      "estoqueTexto": "16 em estoque"
     },
     {
       "id": "gsm-20816",
@@ -4584,19 +4584,6 @@
       "estoqueTexto": "100 em estoque"
     },
     {
-      "id": "gsm-20461",
-      "originalId": 20461,
-      "nome": "BICICLETA ELÉTRICA STARMEGA STN-V8",
-      "sku": "STN-V8",
-      "precoCusto": 5238.88,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-19T125313.585.png",
-      "categorias": [
-        "BICICLETA ELÉTRICA",
-        "STARMEGA"
-      ],
-      "estoqueTexto": "3 em estoque"
-    },
-    {
       "id": "gsm-20444",
       "originalId": 20444,
       "nome": "LANTERNA PEINING PEI-CA06",
@@ -5130,7 +5117,7 @@
         "CAIXA DE SOM IMENSO",
         "IMENSO"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20254",
@@ -5568,7 +5555,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "25 em estoque"
+      "estoqueTexto": "22 em estoque"
     },
     {
       "id": "gsm-20074",
@@ -5581,7 +5568,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "38 em estoque"
+      "estoqueTexto": "37 em estoque"
     },
     {
       "id": "gsm-20073",
@@ -6161,7 +6148,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-19909",
@@ -6296,7 +6283,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "29 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6490,7 +6477,7 @@
         "CAIXA DE SOM KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "14 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-19619",
@@ -7635,7 +7622,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-18756",
@@ -10281,7 +10268,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "35 em estoque"
+      "estoqueTexto": "30 em estoque"
     },
     {
       "id": "gsm-17595",
@@ -11011,7 +10998,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-17140",
@@ -11157,19 +11144,6 @@
       "estoqueTexto": "1 em estoque"
     },
     {
-      "id": "gsm-17042",
-      "originalId": 17042,
-      "nome": "TRICICLO ELÉTRICO STARMEGA ST-994C",
-      "sku": "ST-994C",
-      "precoCusto": 689.9,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/03/80e46416-35ed-441b-9056-82e217dde55f-2.png",
-      "categorias": [
-        "BICICLETA ELÉTRICA",
-        "STARMEGA"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-17028",
       "originalId": 17028,
       "nome": "CAIXA SOMBOX D-X011",
@@ -11258,7 +11232,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "48 em estoque"
+      "estoqueTexto": "38 em estoque"
     },
     {
       "id": "gsm-16873",
@@ -14228,6 +14202,32 @@
         "MAXPRINT"
       ],
       "estoqueTexto": "81 em estoque"
+    },
+    {
+      "id": "gsm-14749",
+      "originalId": 14749,
+      "nome": "MARCATEXTO MAXPRINT LARANJA CX12UN 70000132",
+      "sku": "C19SC70000132",
+      "precoCusto": 7.17,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/1735661469198.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "123 em estoque"
+    },
+    {
+      "id": "gsm-14748",
+      "originalId": 14748,
+      "nome": "MARCATEXTO MAXPRINT VERDE CX12UN 70000133",
+      "sku": "C19SC70000133",
+      "precoCusto": 7.17,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/960793-800-auto-1.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "109 em estoque"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "executedAt": "2026-12-18T19:27:04.278Z",
-  "brasiliaTime": "18/12/2026, 16:27:04",
+  "executedAt": "2026-12-19T12:59:00.605Z",
+  "brasiliaTime": "19/12/2026, 09:59:00",
   "summary": {
     "sousaTotal": 124,
-    "sousaNovos": 1,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1102,
     "gsmNovos": 2,
@@ -12,26 +12,20 @@
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1770384233054-yQqe8",
-          "nome": "CEL.X7 PRO PRETO 512GB 12RAM 5G",
-          "preco": 2500
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-20463",
-          "nome": "SUPORTE IMA LEHMOX LEY-2322",
-          "precoCusto": 17.07
+          "id": "gsm-14749",
+          "nome": "MARCATEXTO MAXPRINT LARANJA CX12UN 70000132",
+          "precoCusto": 7.17
         },
         {
-          "id": "gsm-16338",
-          "nome": "BATERIA KIMASTER 10MAH KR-937",
-          "precoCusto": 93.48
+          "id": "gsm-14748",
+          "nome": "MARCATEXTO MAXPRINT VERDE CX12UN 70000133",
+          "precoCusto": 7.17
         }
       ],
       "precosAlterados": []
