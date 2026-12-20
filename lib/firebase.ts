@@ -77,10 +77,18 @@ export async function loadStoreSettings(): Promise<StoreSettings> {
   if (!db) return result;
   try {
     const snap = await getDocs(collection(db, 'rr_store_settings'));
+    let catalogMeta: Record<string, any> | null = null;
+    const catalogParts = new Map<number, Product[]>();
+
     snap.forEach((d) => {
       const data = d.data();
-      if (d.id === 'catalog' && Array.isArray(data.products) && data.products.length > 0) {
-        result.products = data.products as Product[];
+      if (d.id === 'catalog') {
+        catalogMeta = data;
+      } else if (d.id.startsWith('catalog_part_')) {
+        const idx = Number(d.id.replace('catalog_part_', ''));
+        if (!Number.isNaN(idx) && Array.isArray(data.products)) {
+          catalogParts.set(idx, data.products as Product[]);
+        }
       }
       if (d.id === 'shipping' && Array.isArray(data.regions) && data.regions.length > 0) {
         result.regions = data.regions as DFRegion[];
@@ -92,6 +100,20 @@ export async function loadStoreSettings(): Promise<StoreSettings> {
         result.stockmaster = data.items as StockmasterItem[];
       }
     });
+
+    if (catalogMeta) {
+      const meta = catalogMeta as Record<string, any>;
+      if (meta.chunked && typeof meta.chunkCount === 'number' && meta.chunkCount > 0) {
+        const merged: Product[] = [];
+        for (let i = 0; i < meta.chunkCount; i++) {
+          const part = catalogParts.get(i);
+          if (part) merged.push(...part);
+        }
+        if (merged.length > 0) result.products = merged;
+      } else if (Array.isArray(meta.products) && meta.products.length > 0) {
+        result.products = meta.products as Product[];
+      }
+    }
   } catch (err) {
     console.warn('Firestore indisponível, usando catálogo padrão embutido:', err);
   }
