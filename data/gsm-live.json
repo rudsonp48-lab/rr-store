@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-19T19:13:18.856Z",
+  "syncedAt": "2026-12-20T13:09:49.415Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
   "count": 1098,
   "products": [
@@ -14,7 +14,7 @@
         "KNUP",
         "SUPORTE KNUP"
       ],
-      "estoqueTexto": "88 em estoque"
+      "estoqueTexto": "80 em estoque"
     },
     {
       "id": "gsm-21678",
@@ -41,7 +41,7 @@
         "KNUP",
         "SUPORTE KNUP"
       ],
-      "estoqueTexto": "23 em estoque"
+      "estoqueTexto": "17 em estoque"
     },
     {
       "id": "gsm-21676",
@@ -82,7 +82,7 @@
         "KNUP",
         "SUPORTE KNUP"
       ],
-      "estoqueTexto": "25 em estoque"
+      "estoqueTexto": "23 em estoque"
     },
     {
       "id": "gsm-21673",
@@ -524,7 +524,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "112 em estoque"
+      "estoqueTexto": "111 em estoque"
     },
     {
       "id": "gsm-21571",
@@ -726,7 +726,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "31 em estoque"
+      "estoqueTexto": "29 em estoque"
     },
     {
       "id": "gsm-21531",
@@ -779,19 +779,6 @@
         "LEHMOX"
       ],
       "estoqueTexto": "25 em estoque"
-    },
-    {
-      "id": "gsm-21496",
-      "originalId": 21496,
-      "nome": "TECLADO LEHMOX MECANICO RGB LEY-2401",
-      "sku": "LEY-2401",
-      "precoCusto": 76.53,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/11/image-2026-11-26T093927.541.png",
-      "categorias": [
-        "INFORMÁTICA LEHMOX",
-        "LEHMOX"
-      ],
-      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-21495",
@@ -869,7 +856,7 @@
         "ELETRO, CASA E COZINHA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "46 em estoque"
+      "estoqueTexto": "16 em estoque"
     },
     {
       "id": "gsm-21489",
@@ -1157,7 +1144,7 @@
         "DESTAQUES",
         "ULTRAMAX"
       ],
-      "estoqueTexto": "1359 em estoque"
+      "estoqueTexto": "1309 em estoque"
     },
     {
       "id": "gsm-21406",
@@ -1380,7 +1367,7 @@
         "APARADOR BMAX",
         "BMAX"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-21301",
@@ -1763,7 +1750,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-21229",
@@ -1918,7 +1905,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "14 em estoque"
+      "estoqueTexto": "12 em estoque"
     },
     {
       "id": "gsm-21192",
@@ -1931,7 +1918,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "117 em estoque"
+      "estoqueTexto": "113 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -1957,7 +1944,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-21185",
@@ -2217,7 +2204,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "21 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-21068",
@@ -2882,7 +2869,7 @@
         "ELETRO, CASA E COZINHA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "23 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-20907",
@@ -3635,7 +3622,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-20653",
@@ -3935,7 +3922,7 @@
         "CAIXA DE SOM IMENSO",
         "IMENSO"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-20610",
@@ -4151,7 +4138,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "14 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-20512",
@@ -5568,7 +5555,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "136 em estoque"
+      "estoqueTexto": "86 em estoque"
     },
     {
       "id": "gsm-20072",
@@ -5725,7 +5712,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "9 em estoque"
+      "estoqueTexto": "8 em estoque"
     },
     {
       "id": "gsm-20036",
@@ -6270,7 +6257,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "23 em estoque"
+      "estoqueTexto": "21 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6464,20 +6451,46 @@
         "CAIXA DE SOM KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "6 em estoque"
     },
     {
       "id": "gsm-19619",
       "originalId": 19619,
       "nome": "CABO 1HORA TYPE C 3M TYPE CTRANÇADO CAB272",
       "sku": "CAB272",
-      "precoCusto": 13.3,
+      "precoCusto": 3.15,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/06/D_NQ_NP_2X_958331-MLB104996049821_012026-F.png",
       "categorias": [
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "104 em estoque"
+      "estoqueTexto": "1604 em estoque"
+    },
+    {
+      "id": "gsm-19618",
+      "originalId": 19618,
+      "nome": "PILHA-AA 1HORA 4UN GAR136",
+      "sku": "GAR136",
+      "precoCusto": 3.71,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/06/D_NQ_NP_2X_967924-MLA80116708880_112024-F.png",
+      "categorias": [
+        "1HORA",
+        "CABO E CARREGADOR 1HORA"
+      ],
+      "estoqueTexto": "496 em estoque"
+    },
+    {
+      "id": "gsm-19617",
+      "originalId": 19617,
+      "nome": "PILHA-AAA 1HORA 4UN GAR135",
+      "sku": "GAR135",
+      "precoCusto": 2.34,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/06/D_NQ_NP_2X_666888-MLU77898047297_072024-F.png",
+      "categorias": [
+        "1HORA",
+        "CABO E CARREGADOR 1HORA"
+      ],
+      "estoqueTexto": "500 em estoque"
     },
     {
       "id": "gsm-19612",
@@ -6581,7 +6594,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "10 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-19309",
@@ -6744,13 +6757,13 @@
       "originalId": 19172,
       "nome": "FONE 1HORA AUT119-22-1 PRETO",
       "sku": "AUT119-22-1",
-      "precoCusto": 40.49,
+      "precoCusto": 26.13,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/D_NQ_NP_2X_727163-MLA99504439756_112025-F.png",
       "categorias": [
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "25 em estoque"
+      "estoqueTexto": "315 em estoque"
     },
     {
       "id": "gsm-19171",
@@ -6783,39 +6796,39 @@
       "originalId": 19169,
       "nome": "FONE 1HORA AUT123-22-2 BRANCO",
       "sku": "AUT123-22-2",
-      "precoCusto": 8.2,
+      "precoCusto": 4.02,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/image-10.png",
       "categorias": [
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "219 em estoque"
     },
     {
       "id": "gsm-19168",
       "originalId": 19168,
       "nome": "FONE 1HORA P2 AUT117-22-1 PRETO",
       "sku": "AUT117-22-1",
-      "precoCusto": 8.2,
+      "precoCusto": 4.11,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/D_NQ_NP_2X_727277-MLB101674695457_122025-F.png",
       "categorias": [
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "503 em estoque"
     },
     {
       "id": "gsm-19167",
       "originalId": 19167,
       "nome": "FONE 1HORA AUT209-22-2 BRANCO",
       "sku": "AUT209-22-2",
-      "precoCusto": 40.49,
+      "precoCusto": 26.13,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/D_NQ_NP_2X_984538-MLB109969922477_042026-F-2.png",
       "categorias": [
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "68 em estoque"
+      "estoqueTexto": "268 em estoque"
     },
     {
       "id": "gsm-19140",
@@ -6835,7 +6848,7 @@
       "originalId": 19139,
       "nome": "FONE 1HORA AUT207",
       "sku": "AUT207",
-      "precoCusto": 40.49,
+      "precoCusto": 29.29,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/br-11134207-81z1k-mdyn09qlx4w10a.png",
       "categorias": [
         "1HORA",
@@ -6848,13 +6861,13 @@
       "originalId": 19138,
       "nome": "FONE 1HORA AUT206",
       "sku": "AUT206",
-      "precoCusto": 40.49,
+      "precoCusto": 26.45,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/D_NQ_NP_2X_687149-MLB105698058185_012026-F.png",
       "categorias": [
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "132 em estoque"
+      "estoqueTexto": "332 em estoque"
     },
     {
       "id": "gsm-19137",
@@ -6887,26 +6900,26 @@
       "originalId": 19135,
       "nome": "FONE 1HORA AUT209",
       "sku": "AUT209",
-      "precoCusto": 40.49,
+      "precoCusto": 26.13,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/D_NQ_NP_2X_632742-MLA79539904922_102024-F.png",
       "categorias": [
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "77 em estoque"
+      "estoqueTexto": "277 em estoque"
     },
     {
       "id": "gsm-19134",
       "originalId": 19134,
       "nome": "FONE 1HORA AUT208",
       "sku": "AUT208",
-      "precoCusto": 40.49,
+      "precoCusto": 26.11,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/D_NQ_NP_2X_653491-MLA105001639642_012026-F.png",
       "categorias": [
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "48 em estoque"
+      "estoqueTexto": "248 em estoque"
     },
     {
       "id": "gsm-19133",
@@ -6926,13 +6939,13 @@
       "originalId": 19132,
       "nome": "FONE 1HORA AUT123",
       "sku": "AUT123",
-      "precoCusto": 8.2,
+      "precoCusto": 4.02,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/Fone-Ouvido-Com-Fio-1hora-Conector-3-5mm-Cabo-1-1m-Preto_1756839605.png",
       "categorias": [
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "1 em estoque"
+      "estoqueTexto": "201 em estoque"
     },
     {
       "id": "gsm-19130",
@@ -6965,26 +6978,26 @@
       "originalId": 19128,
       "nome": "SUPORTE 1HORA MAGNETICO PJ098",
       "sku": "PJ098",
-      "precoCusto": 11.53,
+      "precoCusto": 4.83,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/D_NQ_NP_2X_904871-MLA99815692441_112025-F.png",
       "categorias": [
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "40 em estoque"
+      "estoqueTexto": "240 em estoque"
     },
     {
       "id": "gsm-19127",
       "originalId": 19127,
       "nome": "SUPORTE 1HORA MAGNETICO PJ033",
       "sku": "PJ033",
-      "precoCusto": 11.53,
+      "precoCusto": 4.98,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/05/1_5.png",
       "categorias": [
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "205 em estoque"
     },
     {
       "id": "gsm-19126",
@@ -9164,7 +9177,7 @@
         "BOMVINK",
         "ELETRO, CASA E COZINHA BOMVINK"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-18004",
@@ -9602,7 +9615,7 @@
       "precoCusto": 266.49,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/61SzxNyos5L._AC_UF8941000_QL80_.png",
       "categorias": [],
-      "estoqueTexto": "63 em estoque"
+      "estoqueTexto": "62 em estoque"
     },
     {
       "id": "gsm-17900",
@@ -10255,7 +10268,7 @@
         "BATERIA PORTÁTIL FAM",
         "KIMASTER"
       ],
-      "estoqueTexto": "147 em estoque"
+      "estoqueTexto": "143 em estoque"
     },
     {
       "id": "gsm-17594",
@@ -11284,7 +11297,7 @@
         "ELETRO, CASA E COZINHA KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "10 em estoque"
     },
     {
       "id": "gsm-16779",
@@ -11532,7 +11545,7 @@
         "INFORMÁTICA LEHMOX",
         "KNUP"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-16593",
@@ -12356,7 +12369,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "83 em estoque"
+      "estoqueTexto": "82 em estoque"
     },
     {
       "id": "gsm-15980",
@@ -12460,7 +12473,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "61 em estoque"
+      "estoqueTexto": "60 em estoque"
     },
     {
       "id": "gsm-15972",
@@ -14164,18 +14177,6 @@
         "MAXPRINT"
       ],
       "estoqueTexto": "52 em estoque"
-    },
-    {
-      "id": "gsm-14750",
-      "originalId": 14750,
-      "nome": "BLOCO ADESIVO/MARCA PAGINA MAXPRINT 743473",
-      "sku": "C19SC743473",
-      "precoCusto": 3.4,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/743473-2.png",
-      "categorias": [
-        "MAXPRINT"
-      ],
-      "estoqueTexto": "81 em estoque"
     }
   ]
 }

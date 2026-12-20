@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-19T19:13:18.859Z",
-  "brasiliaTime": "19/12/2026, 16:13:18",
+  "executedAt": "2026-12-20T13:09:49.429Z",
+  "brasiliaTime": "20/12/2026, 10:09:49",
   "summary": {
-    "sousaTotal": 120,
+    "sousaTotal": 117,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1098,
-    "gsmNovos": 0,
-    "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1218
+    "gsmNovos": 2,
+    "gsmPrecosAlterados": 12,
+    "totalGeralSincronizado": 1215
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -16,8 +16,104 @@
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [],
-      "precosAlterados": []
+      "novos": [
+        {
+          "id": "gsm-19618",
+          "nome": "PILHA-AA 1HORA 4UN GAR136",
+          "precoCusto": 3.71
+        },
+        {
+          "id": "gsm-19617",
+          "nome": "PILHA-AAA 1HORA 4UN GAR135",
+          "precoCusto": 2.34
+        }
+      ],
+      "precosAlterados": [
+        {
+          "id": "gsm-19619",
+          "nome": "CABO 1HORA TYPE C 3M TYPE CTRANÇADO CAB272",
+          "precoAnterior": 13.3,
+          "precoNovo": 3.15,
+          "diferenca": -10.15
+        },
+        {
+          "id": "gsm-19172",
+          "nome": "FONE 1HORA AUT119-22-1 PRETO",
+          "precoAnterior": 40.49,
+          "precoNovo": 26.13,
+          "diferenca": -14.36
+        },
+        {
+          "id": "gsm-19169",
+          "nome": "FONE 1HORA AUT123-22-2 BRANCO",
+          "precoAnterior": 8.2,
+          "precoNovo": 4.02,
+          "diferenca": -4.18
+        },
+        {
+          "id": "gsm-19168",
+          "nome": "FONE 1HORA P2 AUT117-22-1 PRETO",
+          "precoAnterior": 8.2,
+          "precoNovo": 4.11,
+          "diferenca": -4.09
+        },
+        {
+          "id": "gsm-19167",
+          "nome": "FONE 1HORA AUT209-22-2 BRANCO",
+          "precoAnterior": 40.49,
+          "precoNovo": 26.13,
+          "diferenca": -14.36
+        },
+        {
+          "id": "gsm-19139",
+          "nome": "FONE 1HORA AUT207",
+          "precoAnterior": 40.49,
+          "precoNovo": 29.29,
+          "diferenca": -11.2
+        },
+        {
+          "id": "gsm-19138",
+          "nome": "FONE 1HORA AUT206",
+          "precoAnterior": 40.49,
+          "precoNovo": 26.45,
+          "diferenca": -14.04
+        },
+        {
+          "id": "gsm-19135",
+          "nome": "FONE 1HORA AUT209",
+          "precoAnterior": 40.49,
+          "precoNovo": 26.13,
+          "diferenca": -14.36
+        },
+        {
+          "id": "gsm-19134",
+          "nome": "FONE 1HORA AUT208",
+          "precoAnterior": 40.49,
+          "precoNovo": 26.11,
+          "diferenca": -14.38
+        },
+        {
+          "id": "gsm-19132",
+          "nome": "FONE 1HORA AUT123",
+          "precoAnterior": 8.2,
+          "precoNovo": 4.02,
+          "diferenca": -4.18
+        },
+        {
+          "id": "gsm-19128",
+          "nome": "SUPORTE 1HORA MAGNETICO PJ098",
+          "precoAnterior": 11.53,
+          "precoNovo": 4.83,
+          "diferenca": -6.7
+        },
+        {
+          "id": "gsm-19127",
+          "nome": "SUPORTE 1HORA MAGNETICO PJ033",
+          "precoAnterior": 11.53,
+          "precoNovo": 4.98,
+          "diferenca": -6.55
+        }
+      ]
     }
   }
 }
