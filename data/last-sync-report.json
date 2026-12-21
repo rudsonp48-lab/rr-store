@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-20T16:36:58.310Z",
-  "brasiliaTime": "20/12/2026, 13:36:58",
+  "executedAt": "2026-12-21T19:24:34.669Z",
+  "brasiliaTime": "21/12/2026, 16:24:34",
   "summary": {
-    "sousaTotal": 117,
+    "sousaTotal": 115,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1098,
-    "gsmNovos": 5,
+    "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1215
+    "totalGeralSincronizado": 1213
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,29 +18,14 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-18164",
-          "nome": "FONE PEINING PEI-P3301",
-          "precoCusto": 23.37
+          "id": "gsm-20626",
+          "nome": "CARREGADOR CONECTOR TYPE-C 20W IMENSO IMS-221B A",
+          "precoCusto": 12.79
         },
         {
-          "id": "gsm-14750",
-          "nome": "BLOCO ADESIVO/MARCA PAGINA MAXPRINT 743473",
-          "precoCusto": 3.4
-        },
-        {
-          "id": "gsm-14749",
-          "nome": "MARCATEXTO MAXPRINT LARANJA CX12UN 70000132",
-          "precoCusto": 7.17
-        },
-        {
-          "id": "gsm-14748",
-          "nome": "MARCATEXTO MAXPRINT VERDE CX12UN 70000133",
-          "precoCusto": 7.17
-        },
-        {
-          "id": "gsm-14747",
-          "nome": "MARCATEXTO MAXPRINT ROSA CX12UN 70000134",
-          "precoCusto": 7.17
+          "id": "gsm-19131",
+          "nome": "CABO 1HORA TIPOC P/ LIGHTNING TRANÇADO CAB273",
+          "precoCusto": 3.14
         }
       ],
       "precosAlterados": []
