@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-22T15:52:08.683Z",
+  "syncedAt": "2026-12-22T17:55:15.395Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 124,
+  "count": 125,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
@@ -262,6 +262,15 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F459179CD-04A2-4DAB-B53E-D6A55E17E3BC.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1779458631374-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-xbox-preto-carbon-black/1728486715038-yQqe8",
+      "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
+      "preco": 320,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCCF19040-6225-4CA0-BFDA-12992CDA4508.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1728486715038-yQqe8",
       "categoriaSousa": "gamer"
     },
     {
@@ -1084,6 +1093,15 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
+    },
+    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -1100,15 +1118,6 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
-    },
-    {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
