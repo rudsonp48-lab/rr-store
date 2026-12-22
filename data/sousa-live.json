@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-22T13:17:19.430Z",
+  "syncedAt": "2026-12-22T15:52:08.683Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 112,
+  "count": 124,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
@@ -28,6 +28,15 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFF67F43-CBA2-43DA-AAA2-5BD89F11D943.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1797342702327-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-a7-pro-preto-128gb-4ram/1774980088967-yQqe8",
+      "nome": "CEL.A7 PRO PRETO 128GB 4RAM",
+      "preco": 850,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8AC1F9B9-1707-45E1-9B94-CC3DAF0D943D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1774980088967-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -58,6 +67,24 @@
       "categoriaSousa": "celulares"
     },
     {
+      "link": "/pt-BR/p/cel-note-14s-preto-256gb-8ram/1770773426066-yQqe8",
+      "nome": "CEL.NOTE 14S PRETO 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F383D9284-90C7-4B7B-A6DA-FBD80B29FC18.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1770773426066-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-15-pro-5g-preto-256gb-8ram/1772545321513-yQqe8",
+      "nome": "CEL.NOTE 15 PRO 5G PRETO 256GB 8RAM",
+      "preco": 2000,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F860C4D7D-819D-456F-BBB0-995AB125A458.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1772545321513-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
       "link": "/pt-BR/p/cel-note-15-pro-plus-azul-512gb-5g/1772544689166-yQqe8",
       "nome": "CEL.NOTE 15 PRO PLUS AZUL 512GB 5G",
       "preco": 2620,
@@ -82,6 +109,51 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8145DEFD-3EEF-4698-8116-9EAB2BD3ECB7.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1797008335074-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-note-17-preto-256gb-8ram/1789736359239-yQqe8",
+      "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBB94FC09-8D33-4A69-9639-9BD1ED6C45D5.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1789736359239-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c85-preto-256gb-8ram/1768578859521-yQqe8",
+      "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
+      "preco": 1160,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F0F1C5B9F-D317-453B-9C33-C3338D10612D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1768578859521-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c85-verde-256gb-8ram/1768579777674-yQqe8",
+      "nome": "CEL.POCO C85 VERDE 256GB 8RAM",
+      "preco": 1150,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F237CE1FF-4891-4A6A-811F-A581D5F4C524.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1768579777674-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c95-pro-azul-256gb-8ram/1797441241866-yQqe8",
+      "nome": "CEL.POCO C95 PRO AZUL 256GB 8RAM",
+      "preco": 1340,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F26B86172-59DF-464C-9653-032E0176622F.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797441241866-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-poco-c95-pro-verde-256gb-8ram/1797440847486-yQqe8",
+      "nome": "CEL.POCO C95 PRO VERDE 256GB 8RAM",
+      "preco": 1340,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE1003042-05CE-4DEC-A732-884BE47A3939.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1797440847486-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -145,15 +217,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5FBB6817-8F94-4474-8747-C0029E3D7228.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1774976321957-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-x7-pro-preto-512gb-12ram-5g/1770384233054-yQqe8",
-      "nome": "CEL.X7 PRO PRETO 512GB 12RAM 5G",
-      "preco": 2500,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F1DE7C347-CB32-46E1-82DD-E2D0A1C69277.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1770384233054-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -364,6 +427,15 @@
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
+      "link": "/pt-BR/p/unitv-v10/1781277236695-yQqe8",
+      "nome": "Unitv v10",
+      "preco": 245,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD08DD803-2818-41E4-AEFE-9DE9A758D305.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1781277236695-yQqe8",
+      "categoriaSousa": "aparelhos-para-tv"
+    },
+    {
       "link": "/pt-BR/p/unitv-v12/1781277158613-yQqe8",
       "nome": "UNITV V12",
       "preco": 280,
@@ -380,6 +452,69 @@
       "esgotado": false,
       "id": "sousa-1725373202955-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
+    },
+    {
+      "link": "/pt-BR/p/redmi-pad-2-gray-128gb-4ram/1757616018501-yQqe8",
+      "nome": "REDMI PAD 2 GRAY 128GB 4RAM",
+      "preco": 1250,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F17B4DFB5-561F-4D92-BBE1-7948857FD60C.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1757616018501-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/redmi-pad-2-gray-256gb-8ram/1765634756541-yQqe8",
+      "nome": "REDMI PAD 2 GRAY 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F68D046DD-4B5B-4BBF-AE83-1F94CE5FC619.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1765634756541-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/redmi-pad-2-gray-c-capa-256gb-8ram/1795545721127-yQqe8",
+      "nome": "REDMI PAD 2 GRAY C/CAPA 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB26950DF-3AE4-4A90-9903-98C1786F01D8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795545721127-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/redmi-pad-2-roxo-c-capa-256gb-8ram/1796751918135-yQqe8",
+      "nome": "REDMI PAD 2 ROXO C/CAPA 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB26950DF-3AE4-4A90-9903-98C1786F01D8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1796751918135-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/redmi-pad-2-verde-128gb-4ram/1748613211827-yQqe8",
+      "nome": "REDMI PAD 2 VERDE 128GB 4RAM",
+      "preco": 1250,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FC89ACF26-546D-4170-BE1B-B13C7B8E9438.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1748613211827-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/redmi-pad-2-verde-c-capa-256gb-8ram/1796138949846-yQqe8",
+      "nome": "REDMI PAD 2 VERDE C/CAPA 256GB 8RAM",
+      "preco": 1550,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB26950DF-3AE4-4A90-9903-98C1786F01D8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1796138949846-yQqe8",
+      "categoriaSousa": "tabletes"
+    },
+    {
+      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
+      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
+      "preco": 850,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1793979913791-yQqe8",
+      "categoriaSousa": "tabletes"
     },
     {
       "link": "/pt-BR/p/cabo-fortrek-usbc-to-usbc-2m-3a-u222-black-edition/1764877669056-yQqe8",
@@ -598,15 +733,6 @@
       "categoriaSousa": "fortrek"
     },
     {
-      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
-      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
-      "preco": 850,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793979913791-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
       "link": "/pt-BR/p/amazfit-active-2-premium-quadrado-square/1772809438913-yQqe8",
       "nome": "AMAZFIT ACTIVE 2 PREMIUM QUADRADO (SQUARE)",
       "preco": 600,
@@ -706,15 +832,6 @@
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/haylou-solar-neo-preto/1729022526335-yQqe8",
-      "nome": "HAYLOU SOLAR NEO PRETO",
-      "preco": 125,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F7EFF4F66-9C1B-41B7-892F-C5BF0F160EF0.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1729022526335-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
       "link": "/pt-BR/p/haylou-solar-ultra-preto/1770386302523-yQqe8",
       "nome": "HAYLOU SOLAR ULTRA PRETO",
       "preco": 300,
@@ -730,15 +847,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF61CD87E-BAB8-4617-AEA9-61B7E16193EE.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1777050913498-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
-      "link": "/pt-BR/p/haylou-watch-3-1atm-preto/1786195687658-yQqe8",
-      "nome": "HAYLOU WATCH 3 1ATM PRETO",
-      "preco": 150,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE09E7736-AD2E-4DFC-A12B-1EA0DC40E572.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1786195687658-yQqe8",
       "categoriaSousa": "relogio"
     },
     {

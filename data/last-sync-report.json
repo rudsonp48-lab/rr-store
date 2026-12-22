@@ -1,63 +1,131 @@
 {
-  "executedAt": "2026-12-22T13:17:26.130Z",
-  "brasiliaTime": "22/12/2026, 10:17:26",
+  "executedAt": "2026-12-22T15:52:15.434Z",
+  "brasiliaTime": "22/12/2026, 12:52:15",
   "summary": {
-    "sousaTotal": 112,
-    "sousaNovos": 0,
-    "sousaPrecosAlterados": 1,
-    "gsmTotal": 1102,
+    "sousaTotal": 124,
+    "sousaNovos": 15,
+    "sousaPrecosAlterados": 0,
+    "gsmTotal": 1105,
     "gsmNovos": 7,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1214
+    "totalGeralSincronizado": 1229
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
-      "precosAlterados": [
+      "novos": [
         {
-          "id": "sousa-1767729945813-yQqe8",
-          "nome": "KIT STARLINK MINI X INTERNET VIA SATELITE (ANTENA MINI + ROUTER)",
-          "precoAnterior": 399.99,
-          "precoNovo": 419.99,
-          "diferenca": 20
+          "id": "sousa-1774980088967-yQqe8",
+          "nome": "CEL.A7 PRO PRETO 128GB 4RAM",
+          "preco": 850
+        },
+        {
+          "id": "sousa-1770773426066-yQqe8",
+          "nome": "CEL.NOTE 14S PRETO 256GB 8RAM",
+          "preco": 1500
+        },
+        {
+          "id": "sousa-1772545321513-yQqe8",
+          "nome": "CEL.NOTE 15 PRO 5G PRETO 256GB 8RAM",
+          "preco": 2000
+        },
+        {
+          "id": "sousa-1789736359239-yQqe8",
+          "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
+          "preco": 1550
+        },
+        {
+          "id": "sousa-1768578859521-yQqe8",
+          "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
+          "preco": 1160
+        },
+        {
+          "id": "sousa-1768579777674-yQqe8",
+          "nome": "CEL.POCO C85 VERDE 256GB 8RAM",
+          "preco": 1150
+        },
+        {
+          "id": "sousa-1797441241866-yQqe8",
+          "nome": "CEL.POCO C95 PRO AZUL 256GB 8RAM",
+          "preco": 1340
+        },
+        {
+          "id": "sousa-1797440847486-yQqe8",
+          "nome": "CEL.POCO C95 PRO VERDE 256GB 8RAM",
+          "preco": 1340
+        },
+        {
+          "id": "sousa-1781277236695-yQqe8",
+          "nome": "Unitv v10",
+          "preco": 245
+        },
+        {
+          "id": "sousa-1757616018501-yQqe8",
+          "nome": "REDMI PAD 2 GRAY 128GB 4RAM",
+          "preco": 1250
+        },
+        {
+          "id": "sousa-1765634756541-yQqe8",
+          "nome": "REDMI PAD 2 GRAY 256GB 8RAM",
+          "preco": 1500
+        },
+        {
+          "id": "sousa-1795545721127-yQqe8",
+          "nome": "REDMI PAD 2 GRAY C/CAPA 256GB 8RAM",
+          "preco": 1550
+        },
+        {
+          "id": "sousa-1796751918135-yQqe8",
+          "nome": "REDMI PAD 2 ROXO C/CAPA 256GB 8RAM",
+          "preco": 1550
+        },
+        {
+          "id": "sousa-1748613211827-yQqe8",
+          "nome": "REDMI PAD 2 VERDE 128GB 4RAM",
+          "preco": 1250
+        },
+        {
+          "id": "sousa-1796138949846-yQqe8",
+          "nome": "REDMI PAD 2 VERDE C/CAPA 256GB 8RAM",
+          "preco": 1550
         }
-      ]
+      ],
+      "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21736",
-          "nome": "SMARTWATCH K9 PRO MAX MULTIFUNÇÕES",
-          "precoCusto": 38.27
+          "id": "gsm-21732",
+          "nome": "ANTENA LEHMOX DIGITAL 3M NY-92",
+          "precoCusto": 13.68
         },
         {
-          "id": "gsm-21735",
-          "nome": "SMARTWATCH K9 ULTRA PRO MAX MULTIFUNÇÕES",
-          "precoCusto": 38.27
+          "id": "gsm-21731",
+          "nome": "FONTE LEHMOX USB 3.1A LE-520-1",
+          "precoCusto": 6.15
         },
         {
-          "id": "gsm-21734",
-          "nome": "KIT 2 MICROFONES LAPELA IP/TPC Q8",
-          "precoCusto": 38.27
+          "id": "gsm-21730",
+          "nome": "ECOBAG KUBB",
+          "precoCusto": 3.9
         },
         {
-          "id": "gsm-21733",
-          "nome": "GARRAFA KUBB KB-600",
-          "precoCusto": 29.9
+          "id": "gsm-17182",
+          "nome": "LANTERNA PORTATIL BMAX BM-8558",
+          "precoCusto": 23.37
         },
         {
-          "id": "gsm-21250",
-          "nome": "CONTROLE DE JOGOS KNUP KP-GM045",
-          "precoCusto": 138.3
+          "id": "gsm-14956",
+          "nome": "CAMERA 3 ANTENAS KAPBOM KAP-S069",
+          "precoCusto": 60.88
         },
         {
-          "id": "gsm-20075",
-          "nome": "CARREGADOR USB+TPC 20w IP PEI-PD167-4",
-          "precoCusto": 19.64
+          "id": "gsm-14746",
+          "nome": "MARCA TEXTO MAXPRINT AZUL CX12UN 70000135",
+          "precoCusto": 7.17
         },
         {
-          "id": "gsm-14747",
-          "nome": "MARCATEXTO MAXPRINT ROSA CX12UN 70000134",
+          "id": "gsm-14745",
+          "nome": "MARCATEXTO MAXPRINT AMARELA CX12UN 70000136",
           "precoCusto": 7.17
         }
       ],
