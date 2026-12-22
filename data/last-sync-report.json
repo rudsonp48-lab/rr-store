@@ -1,22 +1,22 @@
 {
-  "executedAt": "2026-12-22T17:55:21.602Z",
-  "brasiliaTime": "22/12/2026, 14:55:21",
+  "executedAt": "2026-12-22T19:58:21.321Z",
+  "brasiliaTime": "22/12/2026, 16:58:21",
   "summary": {
     "sousaTotal": 125,
     "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1105,
     "gsmNovos": 2,
-    "gsmPrecosAlterados": 0,
+    "gsmPrecosAlterados": 7,
     "totalGeralSincronizado": 1230
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1728486715038-yQqe8",
-          "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
-          "preco": 320
+          "id": "sousa-1770384233054-yQqe8",
+          "nome": "CEL.X7 PRO PRETO 512GB 12RAM 5G",
+          "preco": 2500
         }
       ],
       "precosAlterados": []
@@ -24,17 +24,67 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14744",
-          "nome": "MARCATEXTO MAXPRINT VERMELHA CX12UN 70000137",
-          "precoCusto": 7.17
+          "id": "gsm-14742",
+          "nome": "COLA BASTAO MAXPRINT CX10UN 742333",
+          "precoCusto": 32.65
         },
         {
-          "id": "gsm-14743",
-          "nome": "COLA BASTAO MAXPRINT CX12UN 742329",
-          "precoCusto": 29.92
+          "id": "gsm-14741",
+          "nome": "MARCADOR DE PAGINA MAXPRINT 744833",
+          "precoCusto": 5.38
         }
       ],
-      "precosAlterados": []
+      "precosAlterados": [
+        {
+          "id": "gsm-19174",
+          "nome": "FONE 1HORA AUT207-22-1 PRETO",
+          "precoAnterior": 40.49,
+          "precoNovo": 32.9,
+          "diferenca": -7.59
+        },
+        {
+          "id": "gsm-19173",
+          "nome": "FONE 1HORA AUT119-22-15 ROXO",
+          "precoAnterior": 40.49,
+          "precoNovo": 32.9,
+          "diferenca": -7.59
+        },
+        {
+          "id": "gsm-19172",
+          "nome": "FONE 1HORA AUT119-22-1 PRETO",
+          "precoAnterior": 26.13,
+          "precoNovo": 27.26,
+          "diferenca": 1.13
+        },
+        {
+          "id": "gsm-19167",
+          "nome": "FONE 1HORA AUT209-22-2 BRANCO",
+          "precoAnterior": 26.13,
+          "precoNovo": 28.78,
+          "diferenca": 2.65
+        },
+        {
+          "id": "gsm-19138",
+          "nome": "FONE 1HORA AUT206",
+          "precoAnterior": 26.45,
+          "precoNovo": 29.38,
+          "diferenca": 2.93
+        },
+        {
+          "id": "gsm-19136",
+          "nome": "FONE 1HORA AUT119",
+          "precoAnterior": 40.49,
+          "precoNovo": 32.9,
+          "diferenca": -7.59
+        },
+        {
+          "id": "gsm-19135",
+          "nome": "FONE 1HORA AUT209",
+          "precoAnterior": 26.13,
+          "precoNovo": 28.04,
+          "diferenca": 1.91
+        }
+      ]
     }
   }
 }
