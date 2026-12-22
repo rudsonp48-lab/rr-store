@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-21T19:24:28.520Z",
+  "syncedAt": "2026-12-22T13:17:19.430Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 115,
+  "count": 112,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
@@ -58,15 +58,6 @@
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-note-14s-preto-256gb-8ram/1770773426066-yQqe8",
-      "nome": "CEL.NOTE 14S PRETO 256GB 8RAM",
-      "preco": 1500,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F383D9284-90C7-4B7B-A6DA-FBD80B29FC18.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1770773426066-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
       "link": "/pt-BR/p/cel-note-15-pro-plus-azul-512gb-5g/1772544689166-yQqe8",
       "nome": "CEL.NOTE 15 PRO PLUS AZUL 512GB 5G",
       "preco": 2620,
@@ -94,15 +85,6 @@
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-c85-verde-256gb-8ram/1768579777674-yQqe8",
-      "nome": "CEL.POCO C85 VERDE 256GB 8RAM",
-      "preco": 1150,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F237CE1FF-4891-4A6A-811F-A581D5F4C524.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1768579777674-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
       "link": "/pt-BR/p/cel-poco-x8-preto-256gb-8ram-5g/1789485760076-yQqe8",
       "nome": "CEL.POCO X8 PRETO 256GB 8RAM 5G",
       "preco": 2000,
@@ -127,15 +109,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1791562282624-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-poco-x8-pro-max-preto-512gb-12ram-5g/1780409889303-yQqe8",
-      "nome": "CEL.POCO X8 PRO MAX PRETO 512GB 12RAM 5G",
-      "preco": 3600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F7BBEDF85-2877-4E6D-BA76-967B10ED9062.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1780409889303-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -366,7 +339,7 @@
     {
       "link": "/pt-BR/p/kit-starlink-mini-x-internet-via-satelite-antena-mini-router/1767729945813-yQqe8",
       "nome": "KIT STARLINK MINI X INTERNET VIA SATELITE (ANTENA MINI + ROUTER)",
-      "preco": 399.99,
+      "preco": 419.99,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F872333DA-0211-4122-87E4-F1860404F760.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1767729945813-yQqe8",
@@ -407,15 +380,6 @@
       "esgotado": false,
       "id": "sousa-1725373202955-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
-    },
-    {
-      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
-      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
-      "preco": 850,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793979913791-yQqe8",
-      "categoriaSousa": "tabletes"
     },
     {
       "link": "/pt-BR/p/cabo-fortrek-usbc-to-usbc-2m-3a-u222-black-edition/1764877669056-yQqe8",
@@ -632,6 +596,15 @@
       "esgotado": false,
       "id": "sousa-1776535413938-yQqe8",
       "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/tab-galaxy-tab-a11-64gb-4ram-cinza/1793979913791-yQqe8",
+      "nome": "TAB.Galaxy Tab A11 64GB 4RAM CINZA",
+      "preco": 850,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F10693210-A9E4-4E6E-A6A5-B6FA1E95FC1B.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1793979913791-yQqe8",
+      "categoriaSousa": "tabletes"
     },
     {
       "link": "/pt-BR/p/amazfit-active-2-premium-quadrado-square/1772809438913-yQqe8",
