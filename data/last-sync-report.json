@@ -1,36 +1,82 @@
 {
-  "executedAt": "2026-12-23T13:03:28.283Z",
-  "brasiliaTime": "23/12/2026, 10:03:28",
+  "executedAt": "2026-12-23T15:07:30.687Z",
+  "brasiliaTime": "23/12/2026, 12:07:30",
   "summary": {
-    "sousaTotal": 119,
-    "sousaNovos": 0,
+    "sousaTotal": 121,
+    "sousaNovos": 4,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1105,
-    "gsmNovos": 3,
+    "gsmTotal": 1110,
+    "gsmNovos": 8,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1224
+    "totalGeralSincronizado": 1231
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1723501324177-yQqe8",
+          "nome": "Pilha AAA ALKALINA C/2 toshiba",
+          "preco": 5
+        },
+        {
+          "id": "sousa-1762298990470-yQqe8",
+          "nome": "Pilha AAA c/2 RECARREGÁVEIS",
+          "preco": 25
+        },
+        {
+          "id": "sousa-1798036882395-yQqe8",
+          "nome": "JBL TUNE 530BT AZUL",
+          "preco": 170
+        },
+        {
+          "id": "sousa-1798033706655-yQqe8",
+          "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
+          "preco": 229.99
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14740",
-          "nome": "MARCADOR DE PAGINA MAXPRINT 744848",
-          "precoCusto": 5.32
+          "id": "gsm-21729",
+          "nome": "COLA SILICONE LIQ BAZZE 60ML DP 6UN &#8211; 907783",
+          "precoCusto": 16.09
         },
         {
-          "id": "gsm-14739",
-          "nome": "FITA CORRETIVA MAXPRINT CX12UN 705662",
-          "precoCusto": 31.29
+          "id": "gsm-21728",
+          "nome": "COLA SILICONE LIQ BAZZE 100ML 6UN &#8211; 907790",
+          "precoCusto": 24.14
         },
         {
-          "id": "gsm-14738",
-          "nome": "PILHA ALCALINA MAXPRINT AA 1,5V 10UN 75000034",
-          "precoCusto": 12.18
+          "id": "gsm-21727",
+          "nome": "PISTOLA COLA QUENTE BAZZE 40W &#8211; 910004",
+          "precoCusto": 17.66
+        },
+        {
+          "id": "gsm-21726",
+          "nome": "PISTOLA COLA QUENTE BAZZE 10W &#8211; 909992",
+          "precoCusto": 13.25
+        },
+        {
+          "id": "gsm-21725",
+          "nome": "BORRACHA BAZZE BICOLOR DP 40UN &#8211; 906281",
+          "precoCusto": 29.69
+        },
+        {
+          "id": "gsm-21073",
+          "nome": "CARREGADOR DE BATERIA 21V BMAX BT-677",
+          "precoCusto": 46.74
+        },
+        {
+          "id": "gsm-17897",
+          "nome": "MINI MÁQUINA DE COSTURA BOMVINCK BOM-1505",
+          "precoCusto": 52.53
+        },
+        {
+          "id": "gsm-16007",
+          "nome": "CANETA ESF CIS SCRIT 0.7 PRETA-530500",
+          "precoCusto": 37.54
         }
       ],
       "precosAlterados": []

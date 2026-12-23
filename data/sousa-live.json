@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-23T13:03:20.723Z",
+  "syncedAt": "2026-12-23T15:07:24.557Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 119,
+  "count": 121,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
@@ -28,15 +28,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFF67F43-CBA2-43DA-AAA2-5BD89F11D943.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1797342702327-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-a7-pro-preto-128gb-4ram/1774980088967-yQqe8",
-      "nome": "CEL.A7 PRO PRETO 128GB 4RAM",
-      "preco": 850,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8AC1F9B9-1707-45E1-9B94-CC3DAF0D943D.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1774980088967-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -292,15 +283,6 @@
       "categoriaSousa": "fones"
     },
     {
-      "link": "/pt-BR/p/realme-buds-t200-lite-roxo/1786564739557-yQqe8",
-      "nome": "Realme Buds T200 Lite Roxo",
-      "preco": 95,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F2A5C2E69-7DDF-479F-AAAD-73235885758E.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1786564739557-yQqe8",
-      "categoriaSousa": "fones"
-    },
-    {
       "link": "/pt-BR/p/redmi-buds-8-active-azul/1782832286763-yQqe8",
       "nome": "REDMI BUDS 8 ACTIVE AZUL",
       "preco": 105,
@@ -343,6 +325,24 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB4B9D2AC-E911-4F06-AE07-706C31A8DA4E.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1739291498249-yQqe8",
+      "categoriaSousa": "pilha"
+    },
+    {
+      "link": "/pt-BR/p/pilha-aaa-alkalina-c-2-toshiba/1723501324177-yQqe8",
+      "nome": "Pilha AAA ALKALINA C/2 toshiba",
+      "preco": 5,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCBD49137-60CF-46DF-9605-A9A0E7016A62.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1723501324177-yQqe8",
+      "categoriaSousa": "pilha"
+    },
+    {
+      "link": "/pt-BR/p/pilha-aaa-c-2-recarregaveis/1762298990470-yQqe8",
+      "nome": "Pilha AAA c/2 RECARREGÁVEIS",
+      "preco": 25,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F2QV36nsXhW%2BrOHFbNPtgMg%3D%3D.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1762298990470-yQqe8",
       "categoriaSousa": "pilha"
     },
     {
@@ -886,6 +886,15 @@
       "categoriaSousa": "jbl"
     },
     {
+      "link": "/pt-BR/p/jbl-tune-530bt-azul/1798036882395-yQqe8",
+      "nome": "JBL TUNE 530BT AZUL",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F616680DA-2A73-4D54-A405-0225DEAFA6B5.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1798036882395-yQqe8",
+      "categoriaSousa": "jbl"
+    },
+    {
       "link": "/pt-BR/p/jbl-tune-530bt-branco/1726427410013-yQqe8",
       "nome": "JBL TUNE 530BT BRANCO",
       "preco": 170,
@@ -1039,13 +1048,13 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
+      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
+      "preco": 229.99,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
+      "id": "sousa-1798033706655-yQqe8",
+      "categoriaSousa": "ar-condicionado"
     },
     {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
@@ -1064,6 +1073,15 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
+    },
+    {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
