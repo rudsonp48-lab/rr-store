@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-23T15:07:24.557Z",
+  "syncedAt": "2026-12-23T15:43:52.826Z",
   "source": "https://sousagamestecnologia.kyte.site",
   "count": 121,
   "products": [
@@ -1048,15 +1048,6 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
-      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
-      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
-      "preco": 229.99,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1798033706655-yQqe8",
-      "categoriaSousa": "ar-condicionado"
-    },
-    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -1073,6 +1064,15 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
+    },
+    {
+      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
+      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
+      "preco": 229.99,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1798033706655-yQqe8",
+      "categoriaSousa": "ar-condicionado"
     },
     {
       "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
