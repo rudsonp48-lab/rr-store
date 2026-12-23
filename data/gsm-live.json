@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-23T15:43:59.620Z",
+  "syncedAt": "2026-12-23T18:20:43.294Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1110,
+  "count": 1104,
   "products": [
     {
       "id": "gsm-21736",
@@ -14,7 +14,7 @@
         "ALTOMEX",
         "SMARTWATCH KAPBOM"
       ],
-      "estoqueTexto": "605 em estoque"
+      "estoqueTexto": "593 em estoque"
     },
     {
       "id": "gsm-21735",
@@ -27,7 +27,7 @@
         "ALTOMEX",
         "SMARTWATCH KAPBOM"
       ],
-      "estoqueTexto": "560 em estoque"
+      "estoqueTexto": "548 em estoque"
     },
     {
       "id": "gsm-21734",
@@ -91,7 +91,7 @@
       "categorias": [
         "KIMASTER"
       ],
-      "estoqueTexto": "241 em estoque"
+      "estoqueTexto": "191 em estoque"
     },
     {
       "id": "gsm-21729",
@@ -531,7 +531,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "58 em estoque"
+      "estoqueTexto": "57 em estoque"
     },
     {
       "id": "gsm-21589",
@@ -639,7 +639,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "102 em estoque"
+      "estoqueTexto": "92 em estoque"
     },
     {
       "id": "gsm-21571",
@@ -1091,7 +1091,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-21433",
@@ -1206,7 +1206,7 @@
       "categorias": [
         "ULTRAMAX"
       ],
-      "estoqueTexto": "1448 em estoque"
+      "estoqueTexto": "1447 em estoque"
     },
     {
       "id": "gsm-21410",
@@ -1298,7 +1298,7 @@
         "CABO E CARREGADOR BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "148 em estoque"
+      "estoqueTexto": "146 em estoque"
     },
     {
       "id": "gsm-21347",
@@ -1522,7 +1522,7 @@
         "INFORMÁTICA KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "14 em estoque"
+      "estoqueTexto": "12 em estoque"
     },
     {
       "id": "gsm-21280",
@@ -1694,7 +1694,7 @@
         "KAPBOM",
         "SMARTWATCH KAPBOM"
       ],
-      "estoqueTexto": "73 em estoque"
+      "estoqueTexto": "72 em estoque"
     },
     {
       "id": "gsm-21248",
@@ -1902,7 +1902,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "32 em estoque"
+      "estoqueTexto": "19 em estoque"
     },
     {
       "id": "gsm-21220",
@@ -1980,7 +1980,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "181 em estoque"
+      "estoqueTexto": "175 em estoque"
     },
     {
       "id": "gsm-21189",
@@ -2448,7 +2448,7 @@
         "B-TEK",
         "FERRAMENTA BMAX"
       ],
-      "estoqueTexto": "119 em estoque"
+      "estoqueTexto": "118 em estoque"
     },
     {
       "id": "gsm-21014",
@@ -2670,7 +2670,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20968",
@@ -2683,7 +2683,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "22 em estoque"
+      "estoqueTexto": "20 em estoque"
     },
     {
       "id": "gsm-20967",
@@ -3450,7 +3450,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1402 em estoque"
     },
     {
       "id": "gsm-20690",
@@ -3818,19 +3818,6 @@
       "estoqueTexto": "59 em estoque"
     },
     {
-      "id": "gsm-20626",
-      "originalId": 20626,
-      "nome": "CARREGADOR CONECTOR TYPE-C 20W IMENSO IMS-221B A",
-      "sku": "IMS-221B A",
-      "precoCusto": 12.79,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-27T162529.955.png",
-      "categorias": [
-        "CABO E CARREGADOR IMENSO",
-        "IMENSO"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-20622",
       "originalId": 20622,
       "nome": "CAIXA DE SOM C/2 MIC IMENSO IMS-6300PRO",
@@ -3867,7 +3854,7 @@
         "IMENSO",
         "SMARTWATCH IMENSO"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20617",
@@ -4083,7 +4070,7 @@
       "precoCusto": 20.5,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T124717.455.png",
       "categorias": [],
-      "estoqueTexto": "81 em estoque"
+      "estoqueTexto": "78 em estoque"
     },
     {
       "id": "gsm-20517",
@@ -4973,7 +4960,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "27 em estoque"
+      "estoqueTexto": "25 em estoque"
     },
     {
       "id": "gsm-20326",
@@ -5165,19 +5152,6 @@
         "PEINING"
       ],
       "estoqueTexto": "338 em estoque"
-    },
-    {
-      "id": "gsm-20131",
-      "originalId": 20131,
-      "nome": "RADIO KAPBOM KA-3191",
-      "sku": "KA-3191",
-      "precoCusto": 127.3,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/07/image-17.png",
-      "categorias": [
-        "CAIXA DE SOM KAPBOM",
-        "KAPBOM"
-      ],
-      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-20130",
@@ -5539,7 +5513,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "163 em estoque"
+      "estoqueTexto": "162 em estoque"
     },
     {
       "id": "gsm-20072",
@@ -5816,16 +5790,6 @@
       "estoqueTexto": "4 em estoque"
     },
     {
-      "id": "gsm-20011",
-      "originalId": 20011,
-      "nome": "CARREGADOR IMENSO TIPO C IMS-226BL",
-      "sku": "IMS-226BL",
-      "precoCusto": 17.05,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/07/image-98.png",
-      "categorias": [],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-20010",
       "originalId": 20010,
       "nome": "CARREGADOR IMENSO TURBO 20W USB TYPE-C IMS-226BC",
@@ -5888,7 +5852,7 @@
         "CABO E CARREGADOR IMENSO",
         "IMENSO"
       ],
-      "estoqueTexto": "100 em estoque"
+      "estoqueTexto": "99 em estoque"
     },
     {
       "id": "gsm-19995",
@@ -5927,7 +5891,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "5 em estoque"
     },
     {
       "id": "gsm-19991",
@@ -6045,19 +6009,6 @@
         "PEINING"
       ],
       "estoqueTexto": "75 em estoque"
-    },
-    {
-      "id": "gsm-19968",
-      "originalId": 19968,
-      "nome": "FONE PEINING PEI-P9008",
-      "sku": "PEI-P9008",
-      "precoCusto": 34.44,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/06/image-77.png",
-      "categorias": [
-        "FONE E MICROFONE PEINING",
-        "PEINING"
-      ],
-      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-19962",
@@ -6241,7 +6192,7 @@
         "CAIXA DE SOM FAM",
         "FAM"
       ],
-      "estoqueTexto": "79 em estoque"
+      "estoqueTexto": "81 em estoque"
     },
     {
       "id": "gsm-19777",
@@ -6513,7 +6464,7 @@
         "FONE LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-19501",
@@ -6669,7 +6620,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "99 em estoque"
+      "estoqueTexto": "95 em estoque"
     },
     {
       "id": "gsm-19177",
@@ -6721,7 +6672,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "35 em estoque"
+      "estoqueTexto": "34 em estoque"
     },
     {
       "id": "gsm-19173",
@@ -6838,7 +6789,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "253 em estoque"
+      "estoqueTexto": "252 em estoque"
     },
     {
       "id": "gsm-19138",
@@ -6903,7 +6854,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "240 em estoque"
+      "estoqueTexto": "238 em estoque"
     },
     {
       "id": "gsm-19133",
@@ -6942,7 +6893,7 @@
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "446 em estoque"
+      "estoqueTexto": "442 em estoque"
     },
     {
       "id": "gsm-19130",
@@ -6981,7 +6932,7 @@
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "16 em estoque"
+      "estoqueTexto": "315 em estoque"
     },
     {
       "id": "gsm-19127",
@@ -7163,7 +7114,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "98 em estoque"
+      "estoqueTexto": "96 em estoque"
     },
     {
       "id": "gsm-18872",
@@ -7580,7 +7531,7 @@
         "BMAX",
         "FACA BMAX"
       ],
-      "estoqueTexto": "107 em estoque"
+      "estoqueTexto": "106 em estoque"
     },
     {
       "id": "gsm-18810",
@@ -7684,7 +7635,7 @@
         "FONE KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "7 em estoque"
+      "estoqueTexto": "5 em estoque"
     },
     {
       "id": "gsm-18518",
@@ -7840,7 +7791,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "401 em estoque"
+      "estoqueTexto": "399 em estoque"
     },
     {
       "id": "gsm-18284",
@@ -7917,7 +7868,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "57 em estoque"
+      "estoqueTexto": "56 em estoque"
     },
     {
       "id": "gsm-18228",
@@ -8332,7 +8283,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-18178",
@@ -8488,7 +8439,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "15 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-18161",
@@ -8732,7 +8683,7 @@
         "BOMVINK",
         "ELETRO, CASA E COZINHA BOMVINK"
       ],
-      "estoqueTexto": "16 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-18082",
@@ -9717,7 +9668,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "33 em estoque"
+      "estoqueTexto": "32 em estoque"
     },
     {
       "id": "gsm-17889",
@@ -9730,7 +9681,7 @@
         "BOMVINK",
         "ELETRO, CASA E COZINHA BOMVINK"
       ],
-      "estoqueTexto": "63 em estoque"
+      "estoqueTexto": "62 em estoque"
     },
     {
       "id": "gsm-17888",
@@ -9757,19 +9708,6 @@
         "FERRAMENTA BOMVINK"
       ],
       "estoqueTexto": "28 em estoque"
-    },
-    {
-      "id": "gsm-17885",
-      "originalId": 17885,
-      "nome": "SOPRADOR TURBO PORTÁTIL 200W BOM-9728",
-      "sku": "BOM-9728",
-      "precoCusto": 102.63,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_880859-MLB84156522685_042025-F.png",
-      "categorias": [
-        "BOMVINK",
-        "FERRAMENTA BOMVINK"
-      ],
-      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-17884",
@@ -9848,7 +9786,7 @@
         "BOMVINK",
         "ELETRO, CASA E COZINHA BOMVINK"
       ],
-      "estoqueTexto": "8 em estoque"
+      "estoqueTexto": "7 em estoque"
     },
     {
       "id": "gsm-17873",
@@ -9957,6 +9895,18 @@
       "estoqueTexto": "82 em estoque"
     },
     {
+      "id": "gsm-17855",
+      "originalId": 17855,
+      "nome": "SUPORTE FIXO DE PAREDE ELG-UNI80B",
+      "sku": "UNI80B",
+      "precoCusto": 8.89,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/download-18.png",
+      "categorias": [
+        "BOMVINK"
+      ],
+      "estoqueTexto": "100 em estoque"
+    },
+    {
       "id": "gsm-17829",
       "originalId": 17829,
       "nome": "INVERSOR VEICULAR 220V PEINING PEI-NB02",
@@ -9993,7 +9943,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-17824",
@@ -10071,7 +10021,7 @@
         "BATERIA PORTÁTIL KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-17805",
@@ -10265,7 +10215,7 @@
         "BATERIA PORTÁTIL FAM",
         "KIMASTER"
       ],
-      "estoqueTexto": "116 em estoque"
+      "estoqueTexto": "105 em estoque"
     },
     {
       "id": "gsm-17594",
@@ -11294,7 +11244,7 @@
         "BMAX",
         "SUPORTE BMAX"
       ],
-      "estoqueTexto": "34 em estoque"
+      "estoqueTexto": "33 em estoque"
     },
     {
       "id": "gsm-16780",
@@ -11529,7 +11479,7 @@
         "KAPBOM",
         "SMARTWATCH KAPBOM"
       ],
-      "estoqueTexto": "217 em estoque"
+      "estoqueTexto": "216 em estoque"
     },
     {
       "id": "gsm-16595",
@@ -11617,7 +11567,7 @@
         "ILUMINAÇÃO PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "33 em estoque"
+      "estoqueTexto": "32 em estoque"
     },
     {
       "id": "gsm-16491",
@@ -11747,19 +11697,6 @@
         "SOM E ILUMINAÇÃO LEHMOX"
       ],
       "estoqueTexto": "191 em estoque"
-    },
-    {
-      "id": "gsm-16338",
-      "originalId": 16338,
-      "nome": "BATERIA KIMASTER 10MAH KR-937",
-      "sku": "KR-937",
-      "precoCusto": 93.48,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/02/imagem_2026-02-11_135529211-2.png",
-      "categorias": [
-        "CABO E CARREGADOR KIMASTER",
-        "KIMASTER"
-      ],
-      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-16285",
@@ -12067,7 +12004,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "44 em estoque"
+      "estoqueTexto": "42 em estoque"
     },
     {
       "id": "gsm-16004",
@@ -12093,7 +12030,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "70 em estoque"
+      "estoqueTexto": "69 em estoque"
     },
     {
       "id": "gsm-16002",
@@ -12457,7 +12394,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "55 em estoque"
+      "estoqueTexto": "54 em estoque"
     },
     {
       "id": "gsm-15974",
@@ -13196,7 +13133,7 @@
         "B-TEK",
         "FERRAMENTA BMAX"
       ],
-      "estoqueTexto": "6 em estoque"
+      "estoqueTexto": "5 em estoque"
     },
     {
       "id": "gsm-15841",
@@ -13634,19 +13571,6 @@
       "estoqueTexto": "5 em estoque"
     },
     {
-      "id": "gsm-14956",
-      "originalId": 14956,
-      "nome": "CAMERA 3 ANTENAS KAPBOM KAP-S069",
-      "sku": "KAP-S069",
-      "precoCusto": 60.88,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/camera_ip_robo_com_3_antenas_kapbom_s069_interna_wi_fi_4395_1_1259ed0daf79e5e30586f9fd17744a8f.png",
-      "categorias": [
-        "ELETRO, CASA E COZINHA KAPBOM",
-        "KAPBOM"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-14955",
       "originalId": 14955,
       "nome": "CARREGADOR PEINING IP PEI-216-2",
@@ -14018,7 +13942,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "3 em estoque"
     },
     {
       "id": "gsm-14898",

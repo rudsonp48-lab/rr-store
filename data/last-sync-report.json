@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-23T15:43:59.647Z",
-  "brasiliaTime": "23/12/2026, 12:43:59",
+  "executedAt": "2026-12-23T18:20:43.297Z",
+  "brasiliaTime": "23/12/2026, 15:20:43",
   "summary": {
-    "sousaTotal": 121,
+    "sousaTotal": 119,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1110,
-    "gsmNovos": 3,
+    "gsmTotal": 1104,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1231
+    "totalGeralSincronizado": 1223
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,19 +18,9 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-18033",
-          "nome": "MOTOSSERRA ELÉTRICA 3200W 20 POLEGADAS BOMVINK BOM-9594",
-          "precoCusto": 295.34
-        },
-        {
-          "id": "gsm-14740",
-          "nome": "MARCADOR DE PAGINA MAXPRINT 744848",
-          "precoCusto": 5.32
-        },
-        {
-          "id": "gsm-14739",
-          "nome": "FITA CORRETIVA MAXPRINT CX12UN 705662",
-          "precoCusto": 31.29
+          "id": "gsm-17855",
+          "nome": "SUPORTE FIXO DE PAREDE ELG-UNI80B",
+          "precoCusto": 8.89
         }
       ],
       "precosAlterados": []

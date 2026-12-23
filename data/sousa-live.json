@@ -1,17 +1,8 @@
 {
-  "syncedAt": "2026-12-23T15:43:52.826Z",
+  "syncedAt": "2026-12-23T18:20:37.095Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 121,
+  "count": 119,
   "products": [
-    {
-      "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-azul/1797342680230-yQqe8",
-      "nome": "CEL MOTOROLA G06 4RAM 64GB AZUL",
-      "preco": 600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F492AA0D8-BA7A-44E2-A450-064A6E920CD5.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1797342680230-yQqe8",
-      "categoriaSousa": "celulares"
-    },
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
       "nome": "CEL MOTOROLA G06 4RAM 64GB BEGE",
@@ -109,15 +100,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBB94FC09-8D33-4A69-9639-9BD1ED6C45D5.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1789736359239-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-poco-c85-preto-256gb-8ram/1768578859521-yQqe8",
-      "nome": "CEL.POCO C85 PRETO 256GB 8RAM",
-      "preco": 1160,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F0F1C5B9F-D317-453B-9C33-C3338D10612D.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1768578859521-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -1066,15 +1048,6 @@
       "categoriaSousa": "calculadoras"
     },
     {
-      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
-      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
-      "preco": 229.99,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1798033706655-yQqe8",
-      "categoriaSousa": "ar-condicionado"
-    },
-    {
       "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
       "nome": "REPETIDOR WI-FI XIAOMI AX1500",
       "preco": 170,
@@ -1082,6 +1055,15 @@
       "esgotado": false,
       "id": "sousa-1795789164687-yQqe8",
       "categoriaSousa": "repetidor-wifi"
+    },
+    {
+      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
+      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
+      "preco": 229.99,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1798033706655-yQqe8",
+      "categoriaSousa": "ar-condicionado"
     },
     {
       "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
