@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-26T12:30:45.351Z",
-  "brasiliaTime": "26/12/2026, 09:30:45",
+  "executedAt": "2026-12-26T16:10:33.281Z",
+  "brasiliaTime": "26/12/2026, 13:10:33",
   "summary": {
-    "sousaTotal": 116,
+    "sousaTotal": 114,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1104,
-    "gsmNovos": 6,
+    "gsmNovos": 4,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1220
+    "totalGeralSincronizado": 1218
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,34 +18,24 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21538",
-          "nome": "ANTERNA PEINING DIGITAL INT/EXT &#8211; HDTV WU-3005",
-          "precoCusto": 13.53
+          "id": "gsm-21343",
+          "nome": "GARRAFA TERMICA 420ML BMAX BP-11702",
+          "precoCusto": 24.6
         },
         {
-          "id": "gsm-21217",
-          "nome": "CAIXA DE SOM KARAOKE 500W PEINING PEI-S133",
-          "precoCusto": 1414.5
+          "id": "gsm-21230",
+          "nome": "FONE BLUETOOTH STARMEGA ST-95",
+          "precoCusto": 17.08
         },
         {
-          "id": "gsm-21215",
-          "nome": "CAIXA DE SOM PEINING 120W PEINING PEI-S131",
-          "precoCusto": 282.9
+          "id": "gsm-20043",
+          "nome": "LUMINARIA COM VENTILADOR BMAX BM-F3102",
+          "precoCusto": 44.28
         },
         {
-          "id": "gsm-20324",
-          "nome": "CAIXA DE SOM 120W PEINING PEI-S123",
-          "precoCusto": 565.8
-        },
-        {
-          "id": "gsm-17827",
-          "nome": "ADAPTADOR CARPLAY SEM FIO PEINING PEI-BTA06",
-          "precoCusto": 79.95
-        },
-        {
-          "id": "gsm-16338",
-          "nome": "BATERIA KIMASTER 10MAH KR-937",
-          "precoCusto": 98.4
+          "id": "gsm-17299",
+          "nome": "CARREGADOR VEICULAR FAM USB TPC+USB52,5W QV521",
+          "precoCusto": 16.29
         }
       ],
       "precosAlterados": []

@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-26T12:30:37.644Z",
+  "syncedAt": "2026-12-26T16:10:26.797Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 116,
+  "count": 114,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
@@ -181,15 +181,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F93E47CAD-54E0-41E6-A37E-9A1A1DCB1459.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1767716581479-yQqe8",
-      "categoriaSousa": "gamer"
-    },
-    {
-      "link": "/pt-BR/p/controle-play-5-preto/1767716516871-yQqe8",
-      "nome": "CONTROLE PLAY 5 PRETO",
-      "preco": 380,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBF0E423A-9CD1-4ABB-AFBE-3BDCCB54B7BF.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1767716516871-yQqe8",
       "categoriaSousa": "gamer"
     },
     {
@@ -841,15 +832,6 @@
       "categoriaSousa": "jbl"
     },
     {
-      "link": "/pt-BR/p/jbl-tune-530bt-azul/1798036882395-yQqe8",
-      "nome": "JBL TUNE 530BT AZUL",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F616680DA-2A73-4D54-A405-0225DEAFA6B5.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1798036882395-yQqe8",
-      "categoriaSousa": "jbl"
-    },
-    {
       "link": "/pt-BR/p/jbl-tune-530bt-branco/1726427410013-yQqe8",
       "nome": "JBL TUNE 530BT BRANCO",
       "preco": 170,
@@ -1012,15 +994,6 @@
       "categoriaSousa": "ar-condicionado"
     },
     {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
-    },
-    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -1037,6 +1010,15 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
+    },
+    {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
