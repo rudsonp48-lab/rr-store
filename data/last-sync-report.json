@@ -1,14 +1,14 @@
 {
-  "executedAt": "2026-12-23T18:20:43.297Z",
-  "brasiliaTime": "23/12/2026, 15:20:43",
+  "executedAt": "2026-12-26T12:30:45.351Z",
+  "brasiliaTime": "26/12/2026, 09:30:45",
   "summary": {
-    "sousaTotal": 119,
+    "sousaTotal": 116,
     "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1104,
-    "gsmNovos": 1,
+    "gsmNovos": 6,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1223
+    "totalGeralSincronizado": 1220
   },
   "alteracoesDetectadas": {
     "sousa": {
@@ -18,9 +18,34 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-17855",
-          "nome": "SUPORTE FIXO DE PAREDE ELG-UNI80B",
-          "precoCusto": 8.89
+          "id": "gsm-21538",
+          "nome": "ANTERNA PEINING DIGITAL INT/EXT &#8211; HDTV WU-3005",
+          "precoCusto": 13.53
+        },
+        {
+          "id": "gsm-21217",
+          "nome": "CAIXA DE SOM KARAOKE 500W PEINING PEI-S133",
+          "precoCusto": 1414.5
+        },
+        {
+          "id": "gsm-21215",
+          "nome": "CAIXA DE SOM PEINING 120W PEINING PEI-S131",
+          "precoCusto": 282.9
+        },
+        {
+          "id": "gsm-20324",
+          "nome": "CAIXA DE SOM 120W PEINING PEI-S123",
+          "precoCusto": 565.8
+        },
+        {
+          "id": "gsm-17827",
+          "nome": "ADAPTADOR CARPLAY SEM FIO PEINING PEI-BTA06",
+          "precoCusto": 79.95
+        },
+        {
+          "id": "gsm-16338",
+          "nome": "BATERIA KIMASTER 10MAH KR-937",
+          "precoCusto": 98.4
         }
       ],
       "precosAlterados": []
