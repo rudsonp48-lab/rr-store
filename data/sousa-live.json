@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-26T16:10:26.797Z",
+  "syncedAt": "2026-12-27T05:27:31.884Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 114,
+  "count": 106,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
@@ -76,15 +76,6 @@
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-note-15-pro-plus-preto-512gb-5g/1797008335074-yQqe8",
-      "nome": "CEL.NOTE 15 PRO PLUS PRETO 512GB 5G",
-      "preco": 2620,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8145DEFD-3EEF-4698-8116-9EAB2BD3ECB7.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1797008335074-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
       "link": "/pt-BR/p/cel-note-17-preto-256gb-8ram/1789736359239-yQqe8",
       "nome": "CEL.NOTE 17 PRETO 256GB 8RAM",
       "preco": 1550,
@@ -109,15 +100,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE1003042-05CE-4DEC-A732-884BE47A3939.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1797440847486-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-poco-x8-preto-256gb-8ram-5g/1789485760076-yQqe8",
-      "nome": "CEL.POCO X8 PRETO 256GB 8RAM 5G",
-      "preco": 2000,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD15C40D7-EDD9-4766-AE31-C1AE9FDBB615.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1789485760076-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -334,33 +316,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F872333DA-0211-4122-87E4-F1860404F760.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1767729945813-yQqe8",
-      "categoriaSousa": "aparelhos-para-tv"
-    },
-    {
-      "link": "/pt-BR/p/tv-stick-android/1796138992312-yQqe8",
-      "nome": "TV STICK ANDROID",
-      "preco": 125,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F2XPXo0F%2BJlkr6a2CgeFbaQ%3D%3D.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1796138992312-yQqe8",
-      "categoriaSousa": "aparelhos-para-tv"
-    },
-    {
-      "link": "/pt-BR/p/unitv-s1/1781277290055-yQqe8",
-      "nome": "Unitv S1",
-      "preco": 370,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FAD890252-F13F-4B68-8C0E-34746DC1FB56.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1781277290055-yQqe8",
-      "categoriaSousa": "aparelhos-para-tv"
-    },
-    {
-      "link": "/pt-BR/p/unitv-v10/1781277236695-yQqe8",
-      "nome": "Unitv v10",
-      "preco": 245,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FD08DD803-2818-41E4-AEFE-9DE9A758D305.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1781277236695-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
@@ -598,24 +553,6 @@
       "categoriaSousa": "fortrek"
     },
     {
-      "link": "/pt-BR/p/redmi-pad-2-gray-128gb-4ram/1757616018501-yQqe8",
-      "nome": "REDMI PAD 2 GRAY 128GB 4RAM",
-      "preco": 1250,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F17B4DFB5-561F-4D92-BBE1-7948857FD60C.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1757616018501-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/redmi-pad-2-gray-256gb-8ram/1765634756541-yQqe8",
-      "nome": "REDMI PAD 2 GRAY 256GB 8RAM",
-      "preco": 1500,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F68D046DD-4B5B-4BBF-AE83-1F94CE5FC619.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1765634756541-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
       "link": "/pt-BR/p/redmi-pad-2-gray-c-capa-256gb-8ram/1795545721127-yQqe8",
       "nome": "REDMI PAD 2 GRAY C/CAPA 256GB 8RAM",
       "preco": 1550,
@@ -631,15 +568,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB26950DF-3AE4-4A90-9903-98C1786F01D8.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1796751918135-yQqe8",
-      "categoriaSousa": "tabletes"
-    },
-    {
-      "link": "/pt-BR/p/redmi-pad-2-verde-128gb-4ram/1748613211827-yQqe8",
-      "nome": "REDMI PAD 2 VERDE 128GB 4RAM",
-      "preco": 1250,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FC89ACF26-546D-4170-BE1B-B13C7B8E9438.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1748613211827-yQqe8",
       "categoriaSousa": "tabletes"
     },
     {
@@ -805,15 +733,6 @@
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/smart-band-11-active-rosa/1787237347086-yQqe8",
-      "nome": "Smart Band 11 active rosa",
-      "preco": 160,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5D520ED3-AC92-4215-A0C2-751DCD5D105F.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1787237347086-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
       "link": "/pt-BR/p/xiaomi-smart-band-9-active-preta/1770129718932-yQqe8",
       "nome": "XIAOMI SMART BAND 9 ACTIVE PRETA",
       "preco": 140,
@@ -958,6 +877,24 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
+      "link": "/pt-BR/p/aparador-philips-7in1/1785852435144-yQqe8",
+      "nome": "APARADOR PHILIPS 7in1",
+      "preco": 180,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F54EBFDDF-8FEF-4DC2-AF66-D87E744B9F66.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1785852435144-yQqe8",
+      "categoriaSousa": "aparador-de-pelos"
+    },
+    {
+      "link": "/pt-BR/p/aparador-philips-9in1/1795018789909-yQqe8",
+      "nome": "APARADOR PHILIPS 9in1",
+      "preco": 195,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE084E803-5242-4385-9275-C83B28FDFEEF.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795018789909-yQqe8",
+      "categoriaSousa": "aparador-de-pelos"
+    },
+    {
       "link": "/pt-BR/p/barbeador-philips-series-1000/1785862146934-yQqe8",
       "nome": "Barbeador Philips séries 1000",
       "preco": 240,
@@ -985,13 +922,13 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
-      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
-      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
-      "preco": 229.99,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1798033706655-yQqe8",
-      "categoriaSousa": "ar-condicionado"
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
@@ -1012,22 +949,13 @@
       "categoriaSousa": "calculadoras"
     },
     {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
+      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
+      "preco": 229.99,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
-    },
-    {
-      "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
-      "nome": "BALANÇA XIAOMI S400",
-      "preco": 219,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F88EAA0CF-CBF8-4E67-B95A-6A41EF762759.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789326166-yQqe8",
-      "categoriaSousa": "m"
+      "id": "sousa-1798033706655-yQqe8",
+      "categoriaSousa": "ar-condicionado"
     }
   ]
 }

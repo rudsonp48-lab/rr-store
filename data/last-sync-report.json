@@ -1,43 +1,33 @@
 {
-  "executedAt": "2026-12-26T16:10:33.281Z",
-  "brasiliaTime": "26/12/2026, 13:10:33",
+  "executedAt": "2026-12-27T05:27:38.432Z",
+  "brasiliaTime": "27/12/2026, 02:27:38",
   "summary": {
-    "sousaTotal": 114,
-    "sousaNovos": 0,
+    "sousaTotal": 106,
+    "sousaNovos": 2,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1104,
-    "gsmNovos": 4,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1218
+    "totalGeralSincronizado": 1210
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1785852435144-yQqe8",
+          "nome": "APARADOR PHILIPS 7in1",
+          "preco": 180
+        },
+        {
+          "id": "sousa-1795018789909-yQqe8",
+          "nome": "APARADOR PHILIPS 9in1",
+          "preco": 195
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-21343",
-          "nome": "GARRAFA TERMICA 420ML BMAX BP-11702",
-          "precoCusto": 24.6
-        },
-        {
-          "id": "gsm-21230",
-          "nome": "FONE BLUETOOTH STARMEGA ST-95",
-          "precoCusto": 17.08
-        },
-        {
-          "id": "gsm-20043",
-          "nome": "LUMINARIA COM VENTILADOR BMAX BM-F3102",
-          "precoCusto": 44.28
-        },
-        {
-          "id": "gsm-17299",
-          "nome": "CARREGADOR VEICULAR FAM USB TPC+USB52,5W QV521",
-          "precoCusto": 16.29
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     }
   }
