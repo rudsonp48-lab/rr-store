@@ -1,74 +1,22 @@
 {
-  "executedAt": "2026-12-27T17:53:48.700Z",
-  "brasiliaTime": "27/12/2026, 14:53:48",
+  "executedAt": "2026-12-27T23:53:42.774Z",
+  "brasiliaTime": "27/12/2026, 20:53:42",
   "summary": {
-    "sousaTotal": 105,
-    "sousaNovos": 2,
+    "sousaTotal": 101,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1106,
-    "gsmNovos": 8,
+    "gsmTotal": 1105,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1211
+    "totalGeralSincronizado": 1206
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1765634756541-yQqe8",
-          "nome": "REDMI PAD 2 GRAY 256GB 8RAM",
-          "preco": 1500
-        },
-        {
-          "id": "sousa-1795789326166-yQqe8",
-          "nome": "BALANÇA XIAOMI S400",
-          "preco": 219
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-21766",
-          "nome": "POWER BANK PEINING 10MAH WUP-1020",
-          "precoCusto": 110.7
-        },
-        {
-          "id": "gsm-21765",
-          "nome": "POWER BANK PEINING 20MAH WUP-1021",
-          "precoCusto": 135.3
-        },
-        {
-          "id": "gsm-21764",
-          "nome": "POWER BANK PEINING 20MAH WUP-1035",
-          "precoCusto": 141.45
-        },
-        {
-          "id": "gsm-21763",
-          "nome": "POWER BANK PEINING BIDIRECIONAL 10MAH WUP-5018",
-          "precoCusto": 123
-        },
-        {
-          "id": "gsm-21762",
-          "nome": "VEICULAR PEINING USB+TPC 83W PEI-CC353",
-          "precoCusto": 15.99
-        },
-        {
-          "id": "gsm-21761",
-          "nome": "CAIXA DE SOM PEINING BT 5W PEI-212",
-          "precoCusto": 56.58
-        },
-        {
-          "id": "gsm-21760",
-          "nome": "FONE DE OUVIDO P2 AA-LILI-001",
-          "precoCusto": 2.04
-        },
-        {
-          "id": "gsm-21759",
-          "nome": "FONTE KINGO CARREGADOR 6W U102",
-          "precoCusto": 6.36
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     }
   }

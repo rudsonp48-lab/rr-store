@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-27T17:53:42.183Z",
+  "syncedAt": "2026-12-27T23:53:36.495Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 105,
+  "count": 101,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
@@ -19,24 +19,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFF67F43-CBA2-43DA-AAA2-5BD89F11D943.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1797342702327-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-honor-play20c-64gb-4ram-gold/1793116095145-yQqe8",
-      "nome": "CEL.HONOR PLAY20C 64GB 4RAM GOLD",
-      "preco": 690,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FEDF1A0D5-1EE3-457A-A4B0-748734B761D0.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793116095145-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-honor-play20c-64gb-4ram-verde/1793116216207-yQqe8",
-      "nome": "CEL.HONOR PLAY20C 64GB 4RAM VERDE",
-      "preco": 690,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FEDF1A0D5-1EE3-457A-A4B0-748734B761D0.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1793116216207-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -91,15 +73,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1797008950384-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-poco-x8-pro-branco-256gb-8ram-5g/1791562282624-yQqe8",
-      "nome": "CEL.POCO X8 PRO BRANCO 256GB 8RAM 5G",
-      "preco": 2600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1791562282624-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -830,15 +803,6 @@
       "esgotado": false,
       "id": "sousa-1797015424107-yQqe8",
       "categoriaSousa": "memorias"
-    },
-    {
-      "link": "/pt-BR/p/caixa-aiwa-10w-ate-16h-led-color-lights/1784143628604-yQqe8",
-      "nome": "CAIXA AIWA 10W ATÉ 16H LED COLOR LIGHTS",
-      "preco": 110,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F45F7138E-E5ED-4498-B04A-0283AE48F6EF.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1784143628604-yQqe8",
-      "categoriaSousa": "caixa-de-som"
     },
     {
       "link": "/pt-BR/p/aparador-one-blade-philips/1774362362914-yQqe8",
