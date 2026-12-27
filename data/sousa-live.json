@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-27T05:27:31.884Z",
+  "syncedAt": "2026-12-27T17:53:42.183Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 106,
+  "count": 105,
   "products": [
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
@@ -82,24 +82,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBB94FC09-8D33-4A69-9639-9BD1ED6C45D5.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1789736359239-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-poco-c95-pro-azul-256gb-8ram/1797441241866-yQqe8",
-      "nome": "CEL.POCO C95 PRO AZUL 256GB 8RAM",
-      "preco": 1340,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F26B86172-59DF-464C-9653-032E0176622F.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1797441241866-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-poco-c95-pro-verde-256gb-8ram/1797440847486-yQqe8",
-      "nome": "CEL.POCO C95 PRO VERDE 256GB 8RAM",
-      "preco": 1340,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE1003042-05CE-4DEC-A732-884BE47A3939.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1797440847486-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -289,15 +271,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F34FBE2D8-8175-4814-B5AC-5BF0DD211853.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1783004506771-yQqe8",
-      "categoriaSousa": "camera"
-    },
-    {
-      "link": "/pt-BR/p/camera-xiaomi-360-c201/1723501381340-yQqe8",
-      "nome": "Câmera Xiaomi 360 C201",
-      "preco": 140,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FB7E32CF4-FAD2-4FC0-B4D4-44AC9580A540.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1723501381340-yQqe8",
       "categoriaSousa": "camera"
     },
     {
@@ -551,6 +524,15 @@
       "esgotado": false,
       "id": "sousa-1776535413938-yQqe8",
       "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/redmi-pad-2-gray-256gb-8ram/1765634756541-yQqe8",
+      "nome": "REDMI PAD 2 GRAY 256GB 8RAM",
+      "preco": 1500,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F68D046DD-4B5B-4BBF-AE83-1F94CE5FC619.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1765634756541-yQqe8",
+      "categoriaSousa": "tabletes"
     },
     {
       "link": "/pt-BR/p/redmi-pad-2-gray-c-capa-256gb-8ram/1795545721127-yQqe8",
@@ -922,13 +904,13 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
+      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
+      "preco": 229.99,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
+      "id": "sousa-1798033706655-yQqe8",
+      "categoriaSousa": "ar-condicionado"
     },
     {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
@@ -949,13 +931,22 @@
       "categoriaSousa": "calculadoras"
     },
     {
-      "link": "/pt-BR/p/climatizador-9l-ventisol-cli09-220v/1798033706655-yQqe8",
-      "nome": "CLIMATIZADOR 9L VENTISOL CLI09 220V",
-      "preco": 229.99,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F05BB37BE-DFC4-483A-A807-2E63A1FB50FB.jpg?alt=media",
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
       "esgotado": false,
-      "id": "sousa-1798033706655-yQqe8",
-      "categoriaSousa": "ar-condicionado"
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
+    },
+    {
+      "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
+      "nome": "BALANÇA XIAOMI S400",
+      "preco": 219,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F88EAA0CF-CBF8-4E67-B95A-6A41EF762759.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789326166-yQqe8",
+      "categoriaSousa": "m"
     }
   ]
 }
