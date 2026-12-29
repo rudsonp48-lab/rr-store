@@ -1,44 +1,22 @@
 {
-  "executedAt": "2026-12-29T17:04:53.260Z",
-  "brasiliaTime": "29/12/2026, 14:04:53",
+  "executedAt": "2026-12-29T19:08:30.019Z",
+  "brasiliaTime": "29/12/2026, 16:08:30",
   "summary": {
-    "sousaTotal": 101,
-    "sousaNovos": 2,
+    "sousaTotal": 100,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1106,
-    "gsmNovos": 2,
+    "gsmNovos": 0,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1207
+    "totalGeralSincronizado": 1206
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1798559269375-yQqe8",
-          "nome": "PAN PRESSAO 6L ROCHEDO TRENDY EI60",
-          "preco": 320
-        },
-        {
-          "id": "sousa-1775831217110-yQqe8",
-          "nome": "MEMÓRIA 256GB MICRO SD SANDISK ULTRA",
-          "preco": 240
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [
-        {
-          "id": "gsm-20011",
-          "nome": "CARREGADOR IMENSO TIPO C IMS-226BL",
-          "precoCusto": 17.05
-        },
-        {
-          "id": "gsm-16432",
-          "nome": "BICICLETA ELÉTRICA ST-V8PRO",
-          "precoCusto": 5238.88
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     }
   }

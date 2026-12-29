@@ -1,17 +1,8 @@
 {
-  "syncedAt": "2026-12-29T17:04:46.797Z",
+  "syncedAt": "2026-12-29T19:08:23.263Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 101,
+  "count": 100,
   "products": [
-    {
-      "link": "/pt-BR/p/pan-pressao-6l-rochedo-trendy-ei60/1798559269375-yQqe8",
-      "nome": "PAN PRESSAO 6L ROCHEDO TRENDY EI60",
-      "preco": 320,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F18750ACC-7D76-4EDF-AE11-AB1719761817.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1798559269375-yQqe8",
-      "categoriaSousa": "m"
-    },
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
       "nome": "CEL MOTOROLA G06 4RAM 64GB BEGE",
@@ -110,6 +101,15 @@
       "esgotado": false,
       "id": "sousa-1770384233054-yQqe8",
       "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/pan-pressao-6l-rochedo-trendy-ei60/1798559269375-yQqe8",
+      "nome": "PAN PRESSAO 6L ROCHEDO TRENDY EI60",
+      "preco": 320,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F18750ACC-7D76-4EDF-AE11-AB1719761817.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1798559269375-yQqe8",
+      "categoriaSousa": "m"
     },
     {
       "link": "/pt-BR/p/controle-play-5-vermelho/1784818361176-yQqe8",
@@ -253,15 +253,6 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F872333DA-0211-4122-87E4-F1860404F760.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1767729945813-yQqe8",
-      "categoriaSousa": "aparelhos-para-tv"
-    },
-    {
-      "link": "/pt-BR/p/unitv-v12/1781277158613-yQqe8",
-      "nome": "UNITV V12",
-      "preco": 280,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FC63CFE2E-0BDA-44AF-8C72-747816ADF12B.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1781277158613-yQqe8",
       "categoriaSousa": "aparelhos-para-tv"
     },
     {
