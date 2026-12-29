@@ -1,22 +1,44 @@
 {
-  "executedAt": "2026-12-27T23:53:42.774Z",
-  "brasiliaTime": "27/12/2026, 20:53:42",
+  "executedAt": "2026-12-29T09:56:26.938Z",
+  "brasiliaTime": "29/12/2026, 06:56:26",
   "summary": {
     "sousaTotal": 101,
-    "sousaNovos": 0,
+    "sousaNovos": 3,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1105,
-    "gsmNovos": 0,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
     "totalGeralSincronizado": 1206
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1795634038785-yQqe8",
+          "nome": "JBL BOOMBOX 4 AZUL",
+          "preco": 2100
+        },
+        {
+          "id": "sousa-1767798485755-yQqe8",
+          "nome": "JBL BOOMBOX 4 PRETA",
+          "preco": 2100
+        },
+        {
+          "id": "sousa-1784143628604-yQqe8",
+          "nome": "CAIXA AIWA 10W ATÉ 16H LED COLOR LIGHTS",
+          "preco": 110
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "gsm-14749",
+          "nome": "MARCATEXTO MAXPRINT LARANJA CX12UN 70000132",
+          "precoCusto": 7.17
+        }
+      ],
       "precosAlterados": []
     }
   }
