@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-29T09:56:26.930Z",
+  "syncedAt": "2026-12-29T14:24:21.255Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1105,
+  "count": 1107,
   "products": [
     {
       "id": "gsm-21766",
@@ -83,7 +83,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "57 em estoque"
+      "estoqueTexto": "50 em estoque"
     },
     {
       "id": "gsm-21760",
@@ -95,7 +95,7 @@
       "categorias": [
         "ALTOMEX"
       ],
-      "estoqueTexto": "573 em estoque"
+      "estoqueTexto": "423 em estoque"
     },
     {
       "id": "gsm-21759",
@@ -175,6 +175,20 @@
       "estoqueTexto": "99 em estoque"
     },
     {
+      "id": "gsm-21731",
+      "originalId": 21731,
+      "nome": "FONTE LEHMOX USB 3.1A LE-520-1",
+      "sku": "LE-520-1",
+      "precoCusto": 6.15,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-29T091617.567.png",
+      "categorias": [
+        "ELETRO, CASA E COZINHA LEHMOX",
+        "INFORMÁTICA LEHMOX",
+        "LEHMOX"
+      ],
+      "estoqueTexto": "87 em estoque"
+    },
+    {
       "id": "gsm-21730",
       "originalId": 21730,
       "nome": "ECOBAG KUBB",
@@ -250,6 +264,19 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "14 em estoque"
+    },
+    {
+      "id": "gsm-21724",
+      "originalId": 21724,
+      "nome": "LAPIS COR BAZZE WAVE TONS PELE 10 CORES &#8211; 904669",
+      "sku": "904669",
+      "precoCusto": 5.35,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-29T091937.263.png",
+      "categorias": [
+        "BAZZE",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "144 em estoque"
     },
     {
       "id": "gsm-21678",
@@ -1223,7 +1250,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "57 em estoque"
+      "estoqueTexto": "52 em estoque"
     },
     {
       "id": "gsm-21423",
@@ -2762,7 +2789,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "28 em estoque"
+      "estoqueTexto": "24 em estoque"
     },
     {
       "id": "gsm-20975",
@@ -3231,7 +3258,7 @@
       "categorias": [
         "DESTAQUES"
       ],
-      "estoqueTexto": "105 em estoque"
+      "estoqueTexto": "104 em estoque"
     },
     {
       "id": "gsm-20855",
@@ -3296,7 +3323,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "343 em estoque"
+      "estoqueTexto": "340 em estoque"
     },
     {
       "id": "gsm-20850",
@@ -3491,7 +3518,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-20804",
@@ -3569,7 +3596,7 @@
         "CABO E CARREGADOR KINGO",
         "KINGO"
       ],
-      "estoqueTexto": "161 em estoque"
+      "estoqueTexto": "145 em estoque"
     },
     {
       "id": "gsm-20690",
@@ -5338,18 +5365,6 @@
       "estoqueTexto": "1 em estoque"
     },
     {
-      "id": "gsm-20123",
-      "originalId": 20123,
-      "nome": "BALANÇA LECOVER BL-810",
-      "sku": "BL-810",
-      "precoCusto": 23.9,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/07/image-26.png",
-      "categorias": [
-        "LECOVER"
-      ],
-      "estoqueTexto": "1 em estoque"
-    },
-    {
       "id": "gsm-20122",
       "originalId": 20122,
       "nome": "88/6-1 STABILO POINT NEON ES C/06-555300",
@@ -5619,7 +5634,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "446 em estoque"
+      "estoqueTexto": "443 em estoque"
     },
     {
       "id": "gsm-20074",
@@ -5632,7 +5647,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "56 em estoque"
+      "estoqueTexto": "52 em estoque"
     },
     {
       "id": "gsm-20073",
@@ -5645,7 +5660,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "156 em estoque"
+      "estoqueTexto": "153 em estoque"
     },
     {
       "id": "gsm-20072",
@@ -5971,7 +5986,7 @@
         "CABO E CARREGADOR IMENSO",
         "IMENSO"
       ],
-      "estoqueTexto": "44 em estoque"
+      "estoqueTexto": "43 em estoque"
     },
     {
       "id": "gsm-20007",
@@ -6739,7 +6754,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "88 em estoque"
+      "estoqueTexto": "81 em estoque"
     },
     {
       "id": "gsm-19177",
@@ -7051,7 +7066,7 @@
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "279 em estoque"
+      "estoqueTexto": "275 em estoque"
     },
     {
       "id": "gsm-19127",
@@ -7897,7 +7912,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "45 em estoque"
+      "estoqueTexto": "44 em estoque"
     },
     {
       "id": "gsm-18294",
@@ -7910,7 +7925,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "368 em estoque"
+      "estoqueTexto": "358 em estoque"
     },
     {
       "id": "gsm-18284",
@@ -8337,7 +8352,7 @@
         "BOMVINK",
         "FERRAMENTA BOMVINK"
       ],
-      "estoqueTexto": "11 em estoque"
+      "estoqueTexto": "10 em estoque"
     },
     {
       "id": "gsm-18187",
@@ -8532,7 +8547,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "6 em estoque"
     },
     {
       "id": "gsm-18165",
@@ -8558,7 +8573,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "266 em estoque"
+      "estoqueTexto": "221 em estoque"
     },
     {
       "id": "gsm-18161",
@@ -8584,7 +8599,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "80 em estoque"
+      "estoqueTexto": "77 em estoque"
     },
     {
       "id": "gsm-18156",
@@ -10347,7 +10362,7 @@
         "BATERIA PORTÁTIL FAM",
         "KIMASTER"
       ],
-      "estoqueTexto": "108 em estoque"
+      "estoqueTexto": "106 em estoque"
     },
     {
       "id": "gsm-17594",
@@ -11854,7 +11869,7 @@
         "CABO E CARREGADOR KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "150 em estoque"
+      "estoqueTexto": "145 em estoque"
     },
     {
       "id": "gsm-16285",
@@ -13519,7 +13534,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "4 em estoque"
+      "estoqueTexto": "76 em estoque"
     },
     {
       "id": "gsm-15546",
@@ -14268,6 +14283,19 @@
         "PAPELARIA"
       ],
       "estoqueTexto": "108 em estoque"
+    },
+    {
+      "id": "gsm-14748",
+      "originalId": 14748,
+      "nome": "MARCATEXTO MAXPRINT VERDE CX12UN 70000133",
+      "sku": "C19SC70000133",
+      "precoCusto": 7.17,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2025/12/960793-800-auto-1.png",
+      "categorias": [
+        "MAXPRINT",
+        "PAPELARIA"
+      ],
+      "estoqueTexto": "94 em estoque"
     }
   ]
 }
