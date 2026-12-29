@@ -1,32 +1,27 @@
 {
-  "executedAt": "2026-12-29T14:24:21.262Z",
-  "brasiliaTime": "29/12/2026, 11:24:21",
+  "executedAt": "2026-12-29T17:04:53.260Z",
+  "brasiliaTime": "29/12/2026, 14:04:53",
   "summary": {
-    "sousaTotal": 104,
-    "sousaNovos": 3,
+    "sousaTotal": 101,
+    "sousaNovos": 2,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1107,
-    "gsmNovos": 3,
+    "gsmTotal": 1106,
+    "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1211
+    "totalGeralSincronizado": 1207
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1770126815835-yQqe8",
-          "nome": "FIRE TV STICK 4K AMAZON",
-          "preco": 270
+          "id": "sousa-1798559269375-yQqe8",
+          "nome": "PAN PRESSAO 6L ROCHEDO TRENDY EI60",
+          "preco": 320
         },
         {
-          "id": "sousa-1723502163593-yQqe8",
-          "nome": "CALCULADORA CASIO FX82ms",
-          "preco": 45
-        },
-        {
-          "id": "sousa-1790797223420-yQqe8",
-          "nome": "CALCULADORA DE SESA 12DIG CASIO MX12B ROSA",
-          "preco": 26
+          "id": "sousa-1775831217110-yQqe8",
+          "nome": "MEMÓRIA 256GB MICRO SD SANDISK ULTRA",
+          "preco": 240
         }
       ],
       "precosAlterados": []
@@ -34,19 +29,14 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21731",
-          "nome": "FONTE LEHMOX USB 3.1A LE-520-1",
-          "precoCusto": 6.15
+          "id": "gsm-20011",
+          "nome": "CARREGADOR IMENSO TIPO C IMS-226BL",
+          "precoCusto": 17.05
         },
         {
-          "id": "gsm-21724",
-          "nome": "LAPIS COR BAZZE WAVE TONS PELE 10 CORES &#8211; 904669",
-          "precoCusto": 5.35
-        },
-        {
-          "id": "gsm-14748",
-          "nome": "MARCATEXTO MAXPRINT VERDE CX12UN 70000133",
-          "precoCusto": 7.17
+          "id": "gsm-16432",
+          "nome": "BICICLETA ELÉTRICA ST-V8PRO",
+          "precoCusto": 5238.88
         }
       ],
       "precosAlterados": []

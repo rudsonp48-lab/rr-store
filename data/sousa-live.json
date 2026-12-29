@@ -1,8 +1,17 @@
 {
-  "syncedAt": "2026-12-29T14:24:15.119Z",
+  "syncedAt": "2026-12-29T17:04:46.797Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 104,
+  "count": 101,
   "products": [
+    {
+      "link": "/pt-BR/p/pan-pressao-6l-rochedo-trendy-ei60/1798559269375-yQqe8",
+      "nome": "PAN PRESSAO 6L ROCHEDO TRENDY EI60",
+      "preco": 320,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F18750ACC-7D76-4EDF-AE11-AB1719761817.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1798559269375-yQqe8",
+      "categoriaSousa": "m"
+    },
     {
       "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
       "nome": "CEL MOTOROLA G06 4RAM 64GB BEGE",
@@ -76,15 +85,6 @@
       "categoriaSousa": "celulares"
     },
     {
-      "link": "/pt-BR/p/cel-poco-x8-pro-preto-256gb-8ram-5g/1790268891614-yQqe8",
-      "nome": "CEL.POCO X8 PRO PRETO 256GB 8RAM 5G",
-      "preco": 2600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1790268891614-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
       "link": "/pt-BR/p/cel-poco-x8-pro-verde-256gb-8ram-5g/1797008884970-yQqe8",
       "nome": "CEL.POCO X8 PRO VERDE 256GB 8RAM 5G",
       "preco": 2600,
@@ -110,15 +110,6 @@
       "esgotado": false,
       "id": "sousa-1770384233054-yQqe8",
       "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/controle-play-5-branco/1767716581479-yQqe8",
-      "nome": "CONTROLE PLAY 5 BRANCO",
-      "preco": 380,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F93E47CAD-54E0-41E6-A37E-9A1A1DCB1459.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1767716581479-yQqe8",
-      "categoriaSousa": "gamer"
     },
     {
       "link": "/pt-BR/p/controle-play-5-vermelho/1784818361176-yQqe8",
@@ -254,15 +245,6 @@
       "esgotado": false,
       "id": "sousa-1777051358492-yQqe8",
       "categoriaSousa": "camera"
-    },
-    {
-      "link": "/pt-BR/p/fire-tv-stick-4k-amazon/1770126815835-yQqe8",
-      "nome": "FIRE TV STICK 4K AMAZON",
-      "preco": 270,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCA911F88-5404-4FBD-A2F9-7D475F8BF7E4.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1770126815835-yQqe8",
-      "categoriaSousa": "aparelhos-para-tv"
     },
     {
       "link": "/pt-BR/p/kit-starlink-mini-x-internet-via-satelite-antena-mini-router/1767729945813-yQqe8",
@@ -670,30 +652,12 @@
       "categoriaSousa": "relogio"
     },
     {
-      "link": "/pt-BR/p/realme-watch-5-preto/1786563294462-yQqe8",
-      "nome": "Realme Watch 5 Preto",
-      "preco": 300,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5EE963E4-83B9-48C4-8410-BA545FA96DBD.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1786563294462-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
       "link": "/pt-BR/p/redmi-watch-5-active-preto/1726663840199-yQqe8",
       "nome": "REDMI WATCH 5 ACTIVE PRETO",
       "preco": 210,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/DQRTQU743fcKyYbf7T4OboG8lv03%2F869deaaf-6497-438d-84ca-a4f5c5063889.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1726663840199-yQqe8",
-      "categoriaSousa": "relogio"
-    },
-    {
-      "link": "/pt-BR/p/redmi-watch-5-preto/1770127079567-yQqe8",
-      "nome": "REDMI WATCH 5 PRETO",
-      "preco": 460,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F45364402-3358-44BD-B2B6-84F4A889149A.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1770127079567-yQqe8",
       "categoriaSousa": "relogio"
     },
     {
@@ -784,6 +748,15 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE95BEC9B-A2A4-401B-AD8A-5D2CD38B9E8E.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1791300741165-yQqe8",
+      "categoriaSousa": "memorias"
+    },
+    {
+      "link": "/pt-BR/p/memoria-256gb-micro-sd-sandisk-ultra/1775831217110-yQqe8",
+      "nome": "MEMÓRIA 256GB MICRO SD SANDISK ULTRA",
+      "preco": 240,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5AA60ED4-3CCF-43B5-97A2-5961397271DB.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1775831217110-yQqe8",
       "categoriaSousa": "memorias"
     },
     {
