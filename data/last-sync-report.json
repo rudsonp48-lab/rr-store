@@ -1,37 +1,26 @@
 {
-  "executedAt": "2026-12-30T13:11:18.801Z",
-  "brasiliaTime": "30/12/2026, 10:11:18",
+  "executedAt": "2026-12-30T18:17:49.735Z",
+  "brasiliaTime": "30/12/2026, 15:17:49",
   "summary": {
-    "sousaTotal": 98,
-    "sousaNovos": 1,
+    "sousaTotal": 97,
+    "sousaNovos": 0,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1106,
-    "gsmNovos": 2,
+    "gsmTotal": 1102,
+    "gsmNovos": 1,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1204
+    "totalGeralSincronizado": 1199
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [
-        {
-          "id": "sousa-1755875180148-yQqe8",
-          "nome": "HEADSET 7.1 FORTREK WISE PT",
-          "preco": 115
-        }
-      ],
+      "novos": [],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-14748",
-          "nome": "MARCATEXTO MAXPRINT VERDE CX12UN 70000133",
-          "precoCusto": 7.17
-        },
-        {
-          "id": "gsm-14747",
-          "nome": "MARCATEXTO MAXPRINT ROSA CX12UN 70000134",
-          "precoCusto": 7.17
+          "id": "gsm-20074",
+          "nome": "CARREGADOR USB+TPC 20w PEINING PEI-PD167",
+          "precoCusto": 14.73
         }
       ],
       "precosAlterados": []
