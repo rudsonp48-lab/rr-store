@@ -1,26 +1,8 @@
 {
-  "syncedAt": "2026-12-29T19:08:23.263Z",
+  "syncedAt": "2026-12-30T13:11:11.197Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 100,
+  "count": 98,
   "products": [
-    {
-      "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-bege/1797342723257-yQqe8",
-      "nome": "CEL MOTOROLA G06 4RAM 64GB BEGE",
-      "preco": 600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDF59AC85-5E02-421E-902B-B21879778E20.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1797342723257-yQqe8",
-      "categoriaSousa": "celulares"
-    },
-    {
-      "link": "/pt-BR/p/cel-motorola-g06-4ram-64gb-verde/1797342702327-yQqe8",
-      "nome": "CEL MOTOROLA G06 4RAM 64GB VERDE",
-      "preco": 600,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDFF67F43-CBA2-43DA-AAA2-5BD89F11D943.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1797342702327-yQqe8",
-      "categoriaSousa": "celulares"
-    },
     {
       "link": "/pt-BR/p/cel-note-14s-azul-256gb-8ram/1770773474074-yQqe8",
       "nome": "CEL.NOTE 14S AZUL 256GB 8RAM",
@@ -310,15 +292,6 @@
       "categoriaSousa": "fortrek"
     },
     {
-      "link": "/pt-BR/p/cabo-hdmi-3-metros-4k-fortrek/1725039413397-yQqe8",
-      "nome": "CABO HDMI 3 METROS 4k FORTREK",
-      "preco": 17,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8D1BB6F5-20E2-471A-BB64-AA4596B44115.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1725039413397-yQqe8",
-      "categoriaSousa": "fortrek"
-    },
-    {
       "link": "/pt-BR/p/cabo-usb-x-usb-c-1m-fortrek-u111-preto/1780604627543-yQqe8",
       "nome": "Cabo usb x usb-c 1m Fortrek U111 preto",
       "preco": 8,
@@ -478,6 +451,15 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FMfWOfpESryFMzslZer8Jzg%3D%3D.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1776535413938-yQqe8",
+      "categoriaSousa": "fortrek"
+    },
+    {
+      "link": "/pt-BR/p/headset-7-1-fortrek-wise-pt/1755875180148-yQqe8",
+      "nome": "HEADSET 7.1 FORTREK WISE PT",
+      "preco": 115,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FC1CE6660-BCEA-44DE-A1E0-8D277120239C.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1755875180148-yQqe8",
       "categoriaSousa": "fortrek"
     },
     {

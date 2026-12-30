@@ -1,22 +1,39 @@
 {
-  "executedAt": "2026-12-29T19:08:30.019Z",
-  "brasiliaTime": "29/12/2026, 16:08:30",
+  "executedAt": "2026-12-30T13:11:18.801Z",
+  "brasiliaTime": "30/12/2026, 10:11:18",
   "summary": {
-    "sousaTotal": 100,
-    "sousaNovos": 0,
+    "sousaTotal": 98,
+    "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
     "gsmTotal": 1106,
-    "gsmNovos": 0,
+    "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1206
+    "totalGeralSincronizado": 1204
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1755875180148-yQqe8",
+          "nome": "HEADSET 7.1 FORTREK WISE PT",
+          "preco": 115
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "gsm-14748",
+          "nome": "MARCATEXTO MAXPRINT VERDE CX12UN 70000133",
+          "precoCusto": 7.17
+        },
+        {
+          "id": "gsm-14747",
+          "nome": "MARCATEXTO MAXPRINT ROSA CX12UN 70000134",
+          "precoCusto": 7.17
+        }
+      ],
       "precosAlterados": []
     }
   }
