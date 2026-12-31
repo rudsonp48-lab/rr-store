@@ -1,26 +1,37 @@
 {
-  "executedAt": "2026-12-30T18:17:49.735Z",
-  "brasiliaTime": "30/12/2026, 15:17:49",
+  "executedAt": "2026-12-31T00:11:33.240Z",
+  "brasiliaTime": "30/12/2026, 21:11:33",
   "summary": {
     "sousaTotal": 97,
-    "sousaNovos": 0,
+    "sousaNovos": 1,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1102,
-    "gsmNovos": 1,
+    "gsmTotal": 1008,
+    "gsmNovos": 2,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1199
+    "totalGeralSincronizado": 1105
   },
   "alteracoesDetectadas": {
     "sousa": {
-      "novos": [],
+      "novos": [
+        {
+          "id": "sousa-1795527848658-yQqe8",
+          "nome": "CEL.SAMSUNG A17 NFC 128GB PRETO 4RAM",
+          "preco": 920
+        }
+      ],
       "precosAlterados": []
     },
     "gsm": {
       "novos": [
         {
-          "id": "gsm-20074",
-          "nome": "CARREGADOR USB+TPC 20w PEINING PEI-PD167",
-          "precoCusto": 14.73
+          "id": "gsm-21576",
+          "nome": "CONTROLE LEHMOX PRETO PS4 NY-3392",
+          "precoCusto": 45.09
+        },
+        {
+          "id": "gsm-14747",
+          "nome": "MARCATEXTO MAXPRINT ROSA CX12UN 70000134",
+          "precoCusto": 7.17
         }
       ],
       "precosAlterados": []

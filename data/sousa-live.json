@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-30T18:17:43.407Z",
+  "syncedAt": "2026-12-30T23:59:24.350Z",
   "source": "https://sousagamestecnologia.kyte.site",
   "count": 97,
   "products": [
@@ -64,6 +64,15 @@
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F6B6245D7-17D7-43D2-B899-BB9843BC8C78.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1797008884970-yQqe8",
+      "categoriaSousa": "celulares"
+    },
+    {
+      "link": "/pt-BR/p/cel-samsung-a17-nfc-128gb-preto-4ram/1795527848658-yQqe8",
+      "nome": "CEL.SAMSUNG A17 NFC 128GB PRETO 4RAM",
+      "preco": 920,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F3F6CD4AE-2A17-41BB-AE87-E737AC4F62BF.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795527848658-yQqe8",
       "categoriaSousa": "celulares"
     },
     {
@@ -724,15 +733,6 @@
       "categoriaSousa": "memorias"
     },
     {
-      "link": "/pt-BR/p/memoria-256gb-micro-sd-sandisk-ultra/1775831217110-yQqe8",
-      "nome": "MEMÓRIA 256GB MICRO SD SANDISK ULTRA",
-      "preco": 240,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F5AA60ED4-3CCF-43B5-97A2-5961397271DB.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1775831217110-yQqe8",
-      "categoriaSousa": "memorias"
-    },
-    {
       "link": "/pt-BR/p/memoria-32gb-micro-sandisk-ultra/1729275149803-yQqe8",
       "nome": "MEMÓRIA 32GB MICRO SANDISK ULTRA",
       "preco": 66,
@@ -841,6 +841,15 @@
       "categoriaSousa": "aparador-de-pelos"
     },
     {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
+    },
+    {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
       "nome": "CALCULADORA CASIO FX82ms",
       "preco": 45,
@@ -857,15 +866,6 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
-    },
-    {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",
