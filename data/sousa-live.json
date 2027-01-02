@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-30T23:59:24.350Z",
+  "syncedAt": "2027-01-02T12:28:32.381Z",
   "source": "https://sousagamestecnologia.kyte.site",
-  "count": 97,
+  "count": 96,
   "products": [
     {
       "link": "/pt-BR/p/cel-note-14s-azul-256gb-8ram/1770773474074-yQqe8",
@@ -103,12 +103,57 @@
       "categoriaSousa": "m"
     },
     {
+      "link": "/pt-BR/p/base-carregamento-dualsense-ps5/1767963983753-yQqe8",
+      "nome": "BASE CARREGAMENTO DUALSENSE PS5",
+      "preco": 155,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F02CEC84D-7C7E-431D-90BC-E7FF45548383.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1767963983753-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-play-5-branco/1767716581479-yQqe8",
+      "nome": "CONTROLE PLAY 5 BRANCO",
+      "preco": 380,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F93E47CAD-54E0-41E6-A37E-9A1A1DCB1459.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1767716581479-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-play-5-camuflado/1767893559861-yQqe8",
+      "nome": "CONTROLE PLAY 5 CAMUFLADO",
+      "preco": 380,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F8E5B6C7E-447F-4AFF-B9D2-BB2AFB48AEC3.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1767893559861-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-play-5-preto/1767716516871-yQqe8",
+      "nome": "CONTROLE PLAY 5 PRETO",
+      "preco": 380,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBF0E423A-9CD1-4ABB-AFBE-3BDCCB54B7BF.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1767716516871-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
       "link": "/pt-BR/p/controle-play-5-vermelho/1784818361176-yQqe8",
       "nome": "Controle play 5 vermelho",
       "preco": 380,
       "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FFC29C891-0617-4D41-96D5-DD99DAB47E51.jpg?alt=media",
       "esgotado": false,
       "id": "sousa-1784818361176-yQqe8",
+      "categoriaSousa": "gamer"
+    },
+    {
+      "link": "/pt-BR/p/controle-xbox-preto-carbon-black/1728486715038-yQqe8",
+      "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
+      "preco": 320,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCCF19040-6225-4CA0-BFDA-12992CDA4508.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1728486715038-yQqe8",
       "categoriaSousa": "gamer"
     },
     {
@@ -769,6 +814,15 @@
       "categoriaSousa": "memorias"
     },
     {
+      "link": "/pt-BR/p/fonte-20w-apple-original-anatel/1723502000706-yQqe8",
+      "nome": "FONTE 20W APPLE ORIGINAL ANATEL",
+      "preco": 125,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F982712D5-C73F-40BB-A80D-6E3E7E812679.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1723502000706-yQqe8",
+      "categoriaSousa": "fonte"
+    },
+    {
       "link": "/pt-BR/p/caixa-aiwa-10w-ate-16h-led-color-lights/1784143628604-yQqe8",
       "nome": "CAIXA AIWA 10W ATÉ 16H LED COLOR LIGHTS",
       "preco": 110,
@@ -776,78 +830,6 @@
       "esgotado": false,
       "id": "sousa-1784143628604-yQqe8",
       "categoriaSousa": "caixa-de-som"
-    },
-    {
-      "link": "/pt-BR/p/aparador-one-blade-philips/1774362362914-yQqe8",
-      "nome": "APARADOR ONE BLADE PHILIPS",
-      "preco": 155,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FBC803D62-C94E-4038-A0A0-C698A8AF5D20.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1774362362914-yQqe8",
-      "categoriaSousa": "aparador-de-pelos"
-    },
-    {
-      "link": "/pt-BR/p/aparador-one-blade-philips-intimate/1792181074576-yQqe8",
-      "nome": "APARADOR ONE BLADE PHILIPS INTIMATE",
-      "preco": 150,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FF9611B4F-9703-4CB3-88C7-20FC74628C05.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1792181074576-yQqe8",
-      "categoriaSousa": "aparador-de-pelos"
-    },
-    {
-      "link": "/pt-BR/p/aparador-philips-7in1/1785852435144-yQqe8",
-      "nome": "APARADOR PHILIPS 7in1",
-      "preco": 180,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2F54EBFDDF-8FEF-4DC2-AF66-D87E744B9F66.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1785852435144-yQqe8",
-      "categoriaSousa": "aparador-de-pelos"
-    },
-    {
-      "link": "/pt-BR/p/aparador-philips-9in1/1795018789909-yQqe8",
-      "nome": "APARADOR PHILIPS 9in1",
-      "preco": 195,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FE084E803-5242-4385-9275-C83B28FDFEEF.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795018789909-yQqe8",
-      "categoriaSousa": "aparador-de-pelos"
-    },
-    {
-      "link": "/pt-BR/p/barbeador-philips-series-1000/1785862146934-yQqe8",
-      "nome": "Barbeador Philips séries 1000",
-      "preco": 240,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FA1FFA3B9-3D61-43E1-8E21-B6DDC0389FDF.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1785862146934-yQqe8",
-      "categoriaSousa": "aparador-de-pelos"
-    },
-    {
-      "link": "/pt-BR/p/barbeador-philips-series-2000/1785862071819-yQqe8",
-      "nome": "Barbeador Philips séries 2000",
-      "preco": 260,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FCDA55734-5C75-433F-BA85-AA8C0D7DFDB3.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1785862071819-yQqe8",
-      "categoriaSousa": "aparador-de-pelos"
-    },
-    {
-      "link": "/pt-BR/p/refil-oneblade-2-unidades-cx/1785867213072-yQqe8",
-      "nome": "Refil oneblade 2 unidades cx",
-      "preco": 120,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FDE3AB69A-B125-42E9-9BE2-338D078C4460.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1785867213072-yQqe8",
-      "categoriaSousa": "aparador-de-pelos"
-    },
-    {
-      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
-      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
-      "preco": 170,
-      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
-      "esgotado": false,
-      "id": "sousa-1795789164687-yQqe8",
-      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/calculadora-casio-fx82ms/1723502163593-yQqe8",
@@ -866,6 +848,15 @@
       "esgotado": false,
       "id": "sousa-1790797223420-yQqe8",
       "categoriaSousa": "calculadoras"
+    },
+    {
+      "link": "/pt-BR/p/repetidor-wi-fi-xiaomi-ax1500/1795789164687-yQqe8",
+      "nome": "REPETIDOR WI-FI XIAOMI AX1500",
+      "preco": 170,
+      "imagem": "https://images-cdn.kyte.site/v0/b/kyte-7c484.appspot.com/o/yQqe87RWSDQcPUngkC4A4glM7W42%2FED47D4A1-4EF2-4372-803E-B453EEB60FE8.jpg?alt=media",
+      "esgotado": false,
+      "id": "sousa-1795789164687-yQqe8",
+      "categoriaSousa": "repetidor-wifi"
     },
     {
       "link": "/pt-BR/p/balanca-xiaomi-s400/1795789326166-yQqe8",

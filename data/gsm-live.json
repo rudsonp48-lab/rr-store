@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-31T00:11:30.231Z",
+  "syncedAt": "2027-01-02T12:28:40.268Z",
   "source": "https://gsmdigitalacessorios.com.br/wp-json/wc/store/v1/products",
-  "count": 1008,
+  "count": 1104,
   "products": [
     {
       "id": "gsm-21766",
@@ -15,7 +15,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "99 em estoque"
+      "estoqueTexto": "96 em estoque"
     },
     {
       "id": "gsm-21765",
@@ -43,7 +43,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "58 em estoque"
+      "estoqueTexto": "50 em estoque"
     },
     {
       "id": "gsm-21763",
@@ -121,7 +121,7 @@
         "ALTOMEX",
         "SMARTWATCH KAPBOM"
       ],
-      "estoqueTexto": "439 em estoque"
+      "estoqueTexto": "433 em estoque"
     },
     {
       "id": "gsm-21735",
@@ -134,7 +134,7 @@
         "ALTOMEX",
         "SMARTWATCH KAPBOM"
       ],
-      "estoqueTexto": "413 em estoque"
+      "estoqueTexto": "411 em estoque"
     },
     {
       "id": "gsm-21734",
@@ -279,6 +279,19 @@
       "estoqueTexto": "144 em estoque"
     },
     {
+      "id": "gsm-21679",
+      "originalId": 21679,
+      "nome": "SUPORTE PARA ESPELHO RETROVISOR DE CARRO OBERON OR-SP29",
+      "sku": "OR-SP29",
+      "precoCusto": 10.22,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-12T104541.902.png",
+      "categorias": [
+        "KNUP",
+        "SUPORTE KNUP"
+      ],
+      "estoqueTexto": "6 em estoque"
+    },
+    {
       "id": "gsm-21678",
       "originalId": 21678,
       "nome": "CONTROLE DE JOGOS KNUP KP-GM044",
@@ -291,6 +304,19 @@
         "KNUP"
       ],
       "estoqueTexto": "17 em estoque"
+    },
+    {
+      "id": "gsm-21677",
+      "originalId": 21677,
+      "nome": "SUPORTE AUTOMOTIVO PARA SMARTPHONE OBERON OR-SP33",
+      "sku": "OR-SP33",
+      "precoCusto": 10.22,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/12/image-2026-12-12T105323.432.png",
+      "categorias": [
+        "KNUP",
+        "SUPORTE KNUP"
+      ],
+      "estoqueTexto": "6 em estoque"
     },
     {
       "id": "gsm-21676",
@@ -692,7 +718,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "52 em estoque"
+      "estoqueTexto": "51 em estoque"
     },
     {
       "id": "gsm-21576",
@@ -706,7 +732,7 @@
         "INFORMÁTICA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "58 em estoque"
+      "estoqueTexto": "56 em estoque"
     },
     {
       "id": "gsm-21575",
@@ -961,7 +987,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "48 em estoque"
+      "estoqueTexto": "47 em estoque"
     },
     {
       "id": "gsm-21530",
@@ -974,7 +1000,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "23 em estoque"
+      "estoqueTexto": "22 em estoque"
     },
     {
       "id": "gsm-21498",
@@ -1065,7 +1091,7 @@
         "ELETRO, CASA E COZINHA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "56 em estoque"
+      "estoqueTexto": "86 em estoque"
     },
     {
       "id": "gsm-21489",
@@ -1093,7 +1119,7 @@
         "KNUP",
         "SOM E ILUMINAÇÃO KNUP"
       ],
-      "estoqueTexto": "316 em estoque"
+      "estoqueTexto": "311 em estoque"
     },
     {
       "id": "gsm-21486",
@@ -1237,7 +1263,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "44 em estoque"
+      "estoqueTexto": "41 em estoque"
     },
     {
       "id": "gsm-21423",
@@ -1326,7 +1352,7 @@
         "DESTAQUES",
         "ULTRAMAX"
       ],
-      "estoqueTexto": "1050 em estoque"
+      "estoqueTexto": "1069 em estoque"
     },
     {
       "id": "gsm-21406",
@@ -1391,7 +1417,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "16 em estoque"
+      "estoqueTexto": "15 em estoque"
     },
     {
       "id": "gsm-21351",
@@ -1405,7 +1431,7 @@
         "CABO E CARREGADOR BMAX",
         "INFORMÁTICA BMAX"
       ],
-      "estoqueTexto": "130 em estoque"
+      "estoqueTexto": "125 em estoque"
     },
     {
       "id": "gsm-21347",
@@ -1762,7 +1788,7 @@
         "INFORMÁTICA KNUP",
         "KNUP"
       ],
-      "estoqueTexto": "63 em estoque"
+      "estoqueTexto": "62 em estoque"
     },
     {
       "id": "gsm-21270",
@@ -1932,7 +1958,7 @@
         "KNUP",
         "SUPORTE KNUP"
       ],
-      "estoqueTexto": "115 em estoque"
+      "estoqueTexto": "105 em estoque"
     },
     {
       "id": "gsm-21238",
@@ -1996,7 +2022,7 @@
       "categorias": [
         "MAXPRINT"
       ],
-      "estoqueTexto": "30 em estoque"
+      "estoqueTexto": "28 em estoque"
     },
     {
       "id": "gsm-21224",
@@ -2100,7 +2126,7 @@
         "CAIXA DE SOM PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-21214",
@@ -2451,7 +2477,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "51 em estoque"
+      "estoqueTexto": "50 em estoque"
     },
     {
       "id": "gsm-21066",
@@ -2685,7 +2711,7 @@
         "BICICLETA ELÉTRICA",
         "STARMEGA"
       ],
-      "estoqueTexto": "5 em estoque"
+      "estoqueTexto": "4 em estoque"
     },
     {
       "id": "gsm-20983",
@@ -2750,7 +2776,7 @@
         "PEINING",
         "SUPORTE PEINING"
       ],
-      "estoqueTexto": "103 em estoque"
+      "estoqueTexto": "97 em estoque"
     },
     {
       "id": "gsm-20976",
@@ -3025,7 +3051,7 @@
         "ELETRO, CASA E COZINHA LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "39 em estoque"
     },
     {
       "id": "gsm-20907",
@@ -3116,7 +3142,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "2 em estoque"
+      "estoqueTexto": "102 em estoque"
     },
     {
       "id": "gsm-20898",
@@ -3219,7 +3245,7 @@
       "categorias": [
         "DESTAQUES"
       ],
-      "estoqueTexto": "140 em estoque"
+      "estoqueTexto": "134 em estoque"
     },
     {
       "id": "gsm-20855",
@@ -3284,7 +3310,7 @@
         "CABO E CARREGADOR LEHMOX",
         "LEHMOX"
       ],
-      "estoqueTexto": "330 em estoque"
+      "estoqueTexto": "325 em estoque"
     },
     {
       "id": "gsm-20850",
@@ -3427,7 +3453,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "9 em estoque"
     },
     {
       "id": "gsm-20816",
@@ -3479,7 +3505,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "6 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-20804",
@@ -3713,7 +3739,7 @@
         "BMAX",
         "FONE BMAX"
       ],
-      "estoqueTexto": "150 em estoque"
+      "estoqueTexto": "146 em estoque"
     },
     {
       "id": "gsm-20666",
@@ -4130,7 +4156,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "33 em estoque"
+      "estoqueTexto": "31 em estoque"
     },
     {
       "id": "gsm-20592",
@@ -4177,7 +4203,7 @@
       "precoCusto": 20.5,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/08/image-2026-08-15T124717.455.png",
       "categorias": [],
-      "estoqueTexto": "65 em estoque"
+      "estoqueTexto": "64 em estoque"
     },
     {
       "id": "gsm-20517",
@@ -4659,7 +4685,7 @@
         "BATERIA PORTÁTIL PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "49 em estoque"
+      "estoqueTexto": "48 em estoque"
     },
     {
       "id": "gsm-20441",
@@ -5595,7 +5621,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "610 em estoque"
+      "estoqueTexto": "607 em estoque"
     },
     {
       "id": "gsm-20074",
@@ -5621,7 +5647,7 @@
         "CABO E CARREGADOR PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "332 em estoque"
+      "estoqueTexto": "322 em estoque"
     },
     {
       "id": "gsm-20072",
@@ -5739,7 +5765,7 @@
       "precoCusto": 7.38,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/07/image-33.png",
       "categorias": [],
-      "estoqueTexto": "397 em estoque"
+      "estoqueTexto": "393 em estoque"
     },
     {
       "id": "gsm-20060",
@@ -5765,7 +5791,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "3 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-20041",
@@ -6543,7 +6569,7 @@
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "425 em estoque"
+      "estoqueTexto": "415 em estoque"
     },
     {
       "id": "gsm-19612",
@@ -6881,7 +6907,7 @@
         "1HORA",
         "CAIXA DE SOM 1HORA"
       ],
-      "estoqueTexto": "124 em estoque"
+      "estoqueTexto": "122 em estoque"
     },
     {
       "id": "gsm-19139",
@@ -6959,7 +6985,7 @@
         "1HORA",
         "FONE 1HORA"
       ],
-      "estoqueTexto": "238 em estoque"
+      "estoqueTexto": "236 em estoque"
     },
     {
       "id": "gsm-19133",
@@ -6998,7 +7024,7 @@
         "1HORA",
         "CABO E CARREGADOR 1HORA"
       ],
-      "estoqueTexto": "322 em estoque"
+      "estoqueTexto": "312 em estoque"
     },
     {
       "id": "gsm-19130",
@@ -7232,7 +7258,7 @@
         "FONE E MICROFONE PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "19 em estoque"
+      "estoqueTexto": "13 em estoque"
     },
     {
       "id": "gsm-18871",
@@ -8041,6 +8067,1237 @@
       "estoqueTexto": "14 em estoque"
     },
     {
+      "id": "gsm-18218",
+      "originalId": 18218,
+      "nome": "CHAVE DE BIELA L 20MM BOMVINK BOM-1491",
+      "sku": "BOM-1491",
+      "precoCusto": 20.65,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_890709-MLB69632366691_052023-O.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "14 em estoque"
+    },
+    {
+      "id": "gsm-18217",
+      "originalId": 18217,
+      "nome": "CHAVE DE BIELA L 17MM BOMVINK BOM-1489",
+      "sku": "BOM-1489",
+      "precoCusto": 18.04,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_936656-MLB81787317358_012025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "12 em estoque"
+    },
+    {
+      "id": "gsm-18216",
+      "originalId": 18216,
+      "nome": "CHAVE DE BIELA L 15MM BOMVINK BOM-1488",
+      "sku": "BOM-1488",
+      "precoCusto": 16.75,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/chave_biela_tipo_l_15mm_1215_1_bad039c1e65f0136720ba6028dbe98cc.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BMAX"
+      ],
+      "estoqueTexto": "20 em estoque"
+    },
+    {
+      "id": "gsm-18215",
+      "originalId": 18215,
+      "nome": "CHAVE FIXA 21*23MM BOMVINK BOM-1412",
+      "sku": "BOM-1412",
+      "precoCusto": 12.85,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/5ae0dfe3-970e-4db2-8cf7-50f8d113608f.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "84 em estoque"
+    },
+    {
+      "id": "gsm-18214",
+      "originalId": 18214,
+      "nome": "CHAVE FIXA 16*18MM BOMVINK BOM-1408",
+      "sku": "BOM-1408",
+      "precoCusto": 7.79,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/8433dd71-fc8e-410b-afa4-3171776fa7c5.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "75 em estoque"
+    },
+    {
+      "id": "gsm-18213",
+      "originalId": 18213,
+      "nome": "CHAVE FIXA 9*11MM BOMVINK BOM-1403",
+      "sku": "BOM-1403",
+      "precoCusto": 4.92,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/a302add8-8707-4d3d-8630-72a6d6897872.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "119 em estoque"
+    },
+    {
+      "id": "gsm-18212",
+      "originalId": 18212,
+      "nome": "CHAVE FIXA 8*10MM BOMVINK BOM-1402",
+      "sku": "BOM-1402",
+      "precoCusto": 4.54,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/br-11134207-7r98o-m6mx1xct2ib4b5.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "95 em estoque"
+    },
+    {
+      "id": "gsm-18211",
+      "originalId": 18211,
+      "nome": "FITA ACRILICA DUPLA FACE 9MM*25Y BOMVINK BOM-1353",
+      "sku": "BOM-1353",
+      "precoCusto": 14.02,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_887209-MLB109785301924_042026-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "2 em estoque"
+    },
+    {
+      "id": "gsm-18208",
+      "originalId": 18208,
+      "nome": "TECIDO DE MALHA AUTOADESIVA BOMVINK BOM-1319",
+      "sku": "BOM-1319",
+      "precoCusto": 8.95,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/1000132470-656233a4cebf1300d017183676858865-1024-1024.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "6 em estoque"
+    },
+    {
+      "id": "gsm-18206",
+      "originalId": 18206,
+      "nome": "FITA ACRÍLICA DUPLA FACE BOMVINK BOM-1306",
+      "sku": "BOM-1306",
+      "precoCusto": 12.98,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_859359-MLA99842228739_112025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "2 em estoque"
+    },
+    {
+      "id": "gsm-18204",
+      "originalId": 18204,
+      "nome": "CHAVE DE GRIFO 14 POLEGADAS BOMVINK BOM-1290",
+      "sku": "BOM-1290",
+      "precoCusto": 28.3,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/Img_ftr_rp_504001-580x435-1.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "6 em estoque"
+    },
+    {
+      "id": "gsm-18203",
+      "originalId": 18203,
+      "nome": "CHAVE AJUSTAVEL 12 POLEGADAS BOMVINK BOM-1283",
+      "sku": "BOM-1283",
+      "precoCusto": 25.84,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/4aa16c8d-d0c9-4e1c-9026-1f0fa3ff4a55.png",
+      "categorias": [
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "3 em estoque"
+    },
+    {
+      "id": "gsm-18202",
+      "originalId": 18202,
+      "nome": "CHAVE AJUSTAVEL 10 POLEGADAS BOMVINK BOM-1282",
+      "sku": "BOM-1282",
+      "precoCusto": 19.35,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/516664_chave_ajustavel_10_cabo_emborrachado_abertura_de_30_mm_bom_1282.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "8 em estoque"
+    },
+    {
+      "id": "gsm-18201",
+      "originalId": 18201,
+      "nome": "CHAVE AJUSTAVEL 8 POLEGADAS BOMVINK BOM-1281",
+      "sku": "BOM-1281",
+      "precoCusto": 15.45,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/5396e622-ff69-4699-9de4-6534c41873c6.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "27 em estoque"
+    },
+    {
+      "id": "gsm-18199",
+      "originalId": 18199,
+      "nome": "KIT 5 SOQUETES CANHÃO MAGNÉTICO 3/8×65MM PARAFUSADEIRA BOMVINK BOM-5012",
+      "sku": "BOM-5012",
+      "precoCusto": 9.08,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/c622371a-27c7-4240-8467-c3de13f16749.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "12 em estoque"
+    },
+    {
+      "id": "gsm-18196",
+      "originalId": 18196,
+      "nome": "KIT JOGO DE FERRAMENTAS COMPLETA C/126 PCS BOMVINK BOM-3907",
+      "sku": "BOM-3907",
+      "precoCusto": 97.61,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_713185-MLB98128200051_112025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "6 em estoque"
+    },
+    {
+      "id": "gsm-18195",
+      "originalId": 18195,
+      "nome": "KIT DE FERRAMENTAS BASICAS 7PCS BOMVINK BOM-3901",
+      "sku": "BOM-3901",
+      "precoCusto": 29.53,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/WhatsApp-图像2025-01-31于11.06.01_7086db49.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "8 em estoque"
+    },
+    {
+      "id": "gsm-18193",
+      "originalId": 18193,
+      "nome": "KIT COM ESPÁTULA E PINCÉIS PARA PINTURA-4PEÇAS BOMVINK BOM-3641",
+      "sku": "BOM-3641",
+      "precoCusto": 14.15,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_848191-MLB107599680929_022026-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18191",
+      "originalId": 18191,
+      "nome": "KIT 8 PEÇAS REPARO PNEU REMENDO BOMVINK BOM-3624",
+      "sku": "BOM-3624",
+      "precoCusto": 2.58,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_910379-MLB88971820759_072025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "47 em estoque"
+    },
+    {
+      "id": "gsm-18190",
+      "originalId": 18190,
+      "nome": "KIT JOGO PINÇAS E PCS PROFISSIONAL BOMVICK BOM-3620",
+      "sku": "BOM-3620",
+      "precoCusto": 4.94,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_695632-MLB109327906660_042026-F-1.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "95 em estoque"
+    },
+    {
+      "id": "gsm-18189",
+      "originalId": 18189,
+      "nome": "TESOURA PARA CHAPAS METÁLICAS CURVA À ESQUERDA-10 POLEGADAS BOMVINK BOM-3320",
+      "sku": "BOM-3320",
+      "precoCusto": 21.94,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-3320.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "10 em estoque"
+    },
+    {
+      "id": "gsm-18187",
+      "originalId": 18187,
+      "nome": "JOGO DE CHAVES COMBINADAS COM CATRACA 8 A 19MM &#8211; 7 PEÇAS BOMVINK BOM-3217",
+      "sku": "BOM-3217",
+      "precoCusto": 122.98,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-3217.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18185",
+      "originalId": 18185,
+      "nome": "JOGO DE CHAVE ALLEN ABAULADA 9PCS BOMVINK BOM-3201",
+      "sku": "BOM-3201",
+      "precoCusto": 10.12,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_833674-MLB108163141016_032026-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "10 em estoque"
+    },
+    {
+      "id": "gsm-18182",
+      "originalId": 18182,
+      "nome": "CONJUNTO DE CHAVES DE FENDA E PHILLIPS 27PCS BOMVINK BOM-3122",
+      "sku": "BOM-3122",
+      "precoCusto": 19.25,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_652866-MLA103484772988_012026-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "23 em estoque"
+    },
+    {
+      "id": "gsm-18180",
+      "originalId": 18180,
+      "nome": "KIT PONTAS BITS COM CHAVE MANUAL 12 PEÇAS BOMVINK BOM-3112",
+      "sku": "BOM-3112",
+      "precoCusto": 6.36,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-3112-1.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "28 em estoque"
+    },
+    {
+      "id": "gsm-18179",
+      "originalId": 18179,
+      "nome": "CONJUNTO CHAVE DE FENDA E PHILLIPS BOMVINK BOM-3111",
+      "sku": "BOM-3111",
+      "precoCusto": 14.11,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_901530-MLB91250038982_092025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "4 em estoque"
+    },
+    {
+      "id": "gsm-18178",
+      "originalId": 18178,
+      "nome": "KIT CHAVES ISOLADAS PARA ELETRICISTA BOMVINK BOM-3110",
+      "sku": "BOM-3110",
+      "precoCusto": 19,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/175675266449510-1.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18176",
+      "originalId": 18176,
+      "nome": "ALICATE CRIMPADOR E DECAPADOR BOMVINK BOM-1701",
+      "sku": "BOM-1701",
+      "precoCusto": 36.24,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/a7ac7388-e594-454e-985f-587d335cf96d.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18175",
+      "originalId": 18175,
+      "nome": "ALICATE DECAPADOR BOMVICK BOM-1715",
+      "sku": "BOM-1715",
+      "precoCusto": 50.53,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_962765-MLA97278874498_112025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "20 em estoque"
+    },
+    {
+      "id": "gsm-18173",
+      "originalId": 18173,
+      "nome": "TESOURA PARA CORTAR VERGALHAO ACO CADEADO 36 POLEGADAS BOMVINK BOM-1651",
+      "sku": "BOM-1651",
+      "precoCusto": 115.47,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_691268-MLB92801184690_092025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18171",
+      "originalId": 18171,
+      "nome": "TESOURA PARA CORTAR VERGALHÃO DE AÇO E CADEADO 18 POLEGADAS BOMVINK BOM-1648",
+      "sku": "BOM-1648",
+      "precoCusto": 47.93,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-1648.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18170",
+      "originalId": 18170,
+      "nome": "ALICATE UNIVERSAL ISOLAÇÂO BOMVINK BOM-1645",
+      "sku": "BOM-1645",
+      "precoCusto": 16.75,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-1645.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18169",
+      "originalId": 18169,
+      "nome": "ALICATE REBITADOR MANUAL PROFISSIONAL TIPO ALAVANCA 17 POL BOMVINK BOM-1646",
+      "sku": "BOM-1646",
+      "precoCusto": 36.24,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/Img_ftr_rp_496301-580x435-1.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "8 em estoque"
+    },
+    {
+      "id": "gsm-18168",
+      "originalId": 18168,
+      "nome": "FONE FAM A072N",
+      "sku": "A072N",
+      "precoCusto": 127.15,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/Img_ftr_rp_85202-1160x1160-1.png",
+      "categorias": [
+        "FAM",
+        "FONE FAM"
+      ],
+      "estoqueTexto": "9 em estoque"
+    },
+    {
+      "id": "gsm-18167",
+      "originalId": 18167,
+      "nome": "FONE FAM A071N",
+      "sku": "A071N",
+      "precoCusto": 103.86,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_674982-MLB103880810031_012026-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "19 em estoque"
+    },
+    {
+      "id": "gsm-18166",
+      "originalId": 18166,
+      "nome": "CAIXA PEINING PEI-S112",
+      "sku": "PEI-S112",
+      "precoCusto": 88.56,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/site-2026-01-23t170012-130-dd5769012ee251bf4c17691984239041-1024-1024.png",
+      "categorias": [
+        "CAIXA DE SOM PEINING",
+        "PEINING"
+      ],
+      "estoqueTexto": "4 em estoque"
+    },
+    {
+      "id": "gsm-18165",
+      "originalId": 18165,
+      "nome": "TRIPE COM ANEL DE LED PEINING PEI-SK21",
+      "sku": "PEI-SK21",
+      "precoCusto": 77.49,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_837340-MLA110282942355_042026-F.png",
+      "categorias": [
+        "ILUMINAÇÃO PEINING",
+        "PEINING"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18164",
+      "originalId": 18164,
+      "nome": "FONE PEINING PEI-P3301",
+      "sku": "PEI-P3301",
+      "precoCusto": 23.37,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/51k2gPGAF6L._AC_SX679_.png",
+      "categorias": [
+        "FONE E MICROFONE PEINING",
+        "PEINING"
+      ],
+      "estoqueTexto": "165 em estoque"
+    },
+    {
+      "id": "gsm-18161",
+      "originalId": 18161,
+      "nome": "CAIXA PEINING PEI-S111",
+      "sku": "PEI-S111",
+      "precoCusto": 56.58,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/site-2026-04-04t101635-936-e52309390c8caabfe517753086004152-1024-1024.png",
+      "categorias": [
+        "CAIXA DE SOM PEINING",
+        "PEINING"
+      ],
+      "estoqueTexto": "20 em estoque"
+    },
+    {
+      "id": "gsm-18160",
+      "originalId": 18160,
+      "nome": "LOCALIZADOR ITAG PEINING PEI-S10",
+      "sku": "PEI-S10",
+      "precoCusto": 23.37,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/site-2026-01-27t083538-001-b9327e91f5692c890a17695140214519-1024-1024.png",
+      "categorias": [
+        "INFORMÁTICA PEINING",
+        "PEINING"
+      ],
+      "estoqueTexto": "77 em estoque"
+    },
+    {
+      "id": "gsm-18156",
+      "originalId": 18156,
+      "nome": "FONE FAM TM03",
+      "sku": "TM03",
+      "precoCusto": 36.9,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_790258-MLB109674073098_042026-F.png",
+      "categorias": [
+        "FAM",
+        "FONE FAM"
+      ],
+      "estoqueTexto": "154 em estoque"
+    },
+    {
+      "id": "gsm-18126",
+      "originalId": 18126,
+      "nome": "CARRINHO BMAX COM PRATELEIRAS BM-F1120",
+      "sku": "BM-F1120",
+      "precoCusto": 92.25,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/carrinho_organizador_multiuso_c_rodinhas_3_prateleiras_34x17x44cm_bm_f1120_202925_1_6fd3b7bdfa13a91f52ccc96fc467fa51.png",
+      "categorias": [],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18115",
+      "originalId": 18115,
+      "nome": "LUMINARIA DE EMERGENCIA 30 LEDS BMAX BM-8562",
+      "sku": "BM-8562",
+      "precoCusto": 11.07,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_641915-MLB105717387766_012026-F.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "11 em estoque"
+    },
+    {
+      "id": "gsm-18113",
+      "originalId": 18113,
+      "nome": "PORTA TEMPEIROS BMAX BM-F1563",
+      "sku": "BM-F1563",
+      "precoCusto": 16.61,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_845994-MLB106401131489_022026-O.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "23 em estoque"
+    },
+    {
+      "id": "gsm-18110",
+      "originalId": 18110,
+      "nome": "BOLSA DE OMBRO BMAX BM-B554",
+      "sku": "BM-B554",
+      "precoCusto": 30.75,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-2026-10-08T110724.650.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "27 em estoque"
+    },
+    {
+      "id": "gsm-18107",
+      "originalId": 18107,
+      "nome": "VENTILADOR PORTATIL BMAX BM-F1096",
+      "sku": "BM-F1096",
+      "precoCusto": 31.29,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_914954-MLB82141139551_012025-F.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "2 em estoque"
+    },
+    {
+      "id": "gsm-18105",
+      "originalId": 18105,
+      "nome": "SUPORTE MAGNETICO PARA CELULAR BMAX BMG-11",
+      "sku": "BMG-11",
+      "precoCusto": 13.68,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_998683-MLA106063075496_022026-O.png",
+      "categorias": [
+        "BMAX",
+        "SUPORTE BMAX"
+      ],
+      "estoqueTexto": "87 em estoque"
+    },
+    {
+      "id": "gsm-18104",
+      "originalId": 18104,
+      "nome": "CASE A PROVA D&#8217;AGUA BMAX BM-F1675",
+      "sku": "BM-F1675",
+      "precoCusto": 2.66,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_662519-MLB108670036509_032026-F.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18102",
+      "originalId": 18102,
+      "nome": "ESCORREDOR DE PANELAS BMAX BM-F1718",
+      "sku": "BM-F1718",
+      "precoCusto": 47.97,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/media.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "4 em estoque"
+    },
+    {
+      "id": "gsm-18101",
+      "originalId": 18101,
+      "nome": "SUPORTE PARA TALHERES BMAX BM-F1595",
+      "sku": "BM-F1595",
+      "precoCusto": 39.5,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/sg-11134201-8258g-mftshsn3isjxce.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "12 em estoque"
+    },
+    {
+      "id": "gsm-18100",
+      "originalId": 18100,
+      "nome": "CARRINHO DE MÃO DOBRAVEL BMAX BM-F1393",
+      "sku": "BM-F1393",
+      "precoCusto": 110.7,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/carrinho-6971fdfd1b61b.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18099",
+      "originalId": 18099,
+      "nome": "RING LED PORTATIL BMAX BM-L29",
+      "sku": "BM-L29",
+      "precoCusto": 73.8,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/51mZDdZbCgL._AC_SY300_SX300_QL70_ML2_.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18097",
+      "originalId": 18097,
+      "nome": "KIT MARMITA LANCHEIRA E GARRAFA BMAX BM-F1389",
+      "sku": "BM-F1389",
+      "precoCusto": 19.07,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-2026-10-08T111020.008.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18093",
+      "originalId": 18093,
+      "nome": "SUPORTE PARA PAREDE BMAX BM-F1601",
+      "sku": "BM-F1601",
+      "precoCusto": 34.02,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_847816-MLB95664335412_102025-F.png",
+      "categorias": [
+        "BMAX",
+        "ELETRO, CASA E COZINHA BMAX"
+      ],
+      "estoqueTexto": "2 em estoque"
+    },
+    {
+      "id": "gsm-18088",
+      "originalId": 18088,
+      "nome": "TORNEIRA DE TANQUE CROMADA BOMVINK BOM-2062",
+      "sku": "BOM-2062",
+      "precoCusto": 9.08,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_737357-MLB105744317249_012026-F.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "12 em estoque"
+    },
+    {
+      "id": "gsm-18085",
+      "originalId": 18085,
+      "nome": "TORNEIRA PARA LAVABO ABS CROMADO BOMVINK BOM-2028",
+      "sku": "BOM-2028",
+      "precoCusto": 29.74,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-2028-2.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "14 em estoque"
+    },
+    {
+      "id": "gsm-18083",
+      "originalId": 18083,
+      "nome": "TORNEIRA DE BANHEIRO CROMADA BOMVINK BOM-2014",
+      "sku": "BOM-2014",
+      "precoCusto": 20.76,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/9748db75-f73b-4235-97d3-b910ffabb3a0.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "15 em estoque"
+    },
+    {
+      "id": "gsm-18082",
+      "originalId": 18082,
+      "nome": "TORNEIRA CROMADA PARA PIA BOMVINK BOM-2013",
+      "sku": "BOM-2013",
+      "precoCusto": 24.27,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/imagem_2026-04-22_153210826-1.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18076",
+      "originalId": 18076,
+      "nome": "ARANDELA SOLAR PAREDE EXTERNO LED BOMVINK BOM-4203",
+      "sku": "BOM-4203",
+      "precoCusto": 21.82,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_991809-MLB82418038777_022025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "12 em estoque"
+    },
+    {
+      "id": "gsm-18072",
+      "originalId": 18072,
+      "nome": "CINTO BOLSA PORTA FERRAMENTAS BOMVINK BOM-7712",
+      "sku": "BOM-7712",
+      "precoCusto": 45.33,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_762399-MLA96426497088_102025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18071",
+      "originalId": 18071,
+      "nome": "CINTO BOLSA PORTA FERRAMENTAS BOMVINK BOM-7707",
+      "sku": "BOM-7707",
+      "precoCusto": 55.1,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_867959-MLB102570437695_122025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "11 em estoque"
+    },
+    {
+      "id": "gsm-18068",
+      "originalId": 18068,
+      "nome": "PLACA DE BANHEIRO MASCULINO E FEMININO EM ACRÍLICO-2PCS BOMVINK BOM-7545",
+      "sku": "BOM-7545",
+      "precoCusto": 10.26,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/br-11134207-81ztg-mktti3b4xds0b8@resize_w450_nl.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "32 em estoque"
+    },
+    {
+      "id": "gsm-18067",
+      "originalId": 18067,
+      "nome": "KIT DE ADESIVOS DE SINALIZAÇÃO PARA SAÍDA DE EMERGÊNCIA 2PCS BOMVINK BOM-7526",
+      "sku": "BOM-7526",
+      "precoCusto": 5.06,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/N4di9nUusIaugzIsm21CHkAv7K52_thumb_280_D363FF02-8BF5-414D-9742-48E32BC65139.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "95 em estoque"
+    },
+    {
+      "id": "gsm-18066",
+      "originalId": 18066,
+      "nome": "KIT DE MODELOS PLACAS DE AVISO-2 UNID.POR EMBALAGEM BOMVINK BOM-7523",
+      "sku": "BOM-7523",
+      "precoCusto": 5.18,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-7523.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "14 em estoque"
+    },
+    {
+      "id": "gsm-18065",
+      "originalId": 18065,
+      "nome": "KIT 3 PCS PLACA DE AVISOÁREA MONITORADA POR CÂMERAS BOMVINK BOM-7522",
+      "sku": "BOM-7522",
+      "precoCusto": 9.08,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_866885-MLB94571730679_102025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18064",
+      "originalId": 18064,
+      "nome": "DESENTUPIDOR FLEXÍVEL COM GARRAS-PARA RALOS, CANOS E PIAS 90CM BOMVINK BOM-7511",
+      "sku": "BOM-7511",
+      "precoCusto": 5.06,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-7511.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18061",
+      "originalId": 18061,
+      "nome": "ESCOVA DE LAVAGEM ROTATIVA PARA CARRO BOMVINK BOM-7375",
+      "sku": "BOM-7375",
+      "precoCusto": 90.8,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_891678-MLB109627042594_042026-F.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "3 em estoque"
+    },
+    {
+      "id": "gsm-18057",
+      "originalId": 18057,
+      "nome": "ASPIRADOR DE PÓ PORTÁTIL BOMVINK BOM-7005",
+      "sku": "BOM-7005",
+      "precoCusto": 76.94,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-79.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "3 em estoque"
+    },
+    {
+      "id": "gsm-18056",
+      "originalId": 18056,
+      "nome": "ASPIRADOR PORTATIL BOMVINK BOM-7003",
+      "sku": "BOM-7003",
+      "precoCusto": 23.1,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-78.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "12 em estoque"
+    },
+    {
+      "id": "gsm-18053",
+      "originalId": 18053,
+      "nome": "LAVADORA DE PRESSÃO PORTÁTIL A BATERIA BOMVINK BOM-7001",
+      "sku": "BOM-7001",
+      "precoCusto": 166.86,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-75.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18045",
+      "originalId": 18045,
+      "nome": "KIT FERRAMENTAS MULTIFUNÇÕES A BATERIA 6 EM 1 21V BOMVINK BOM-9761",
+      "sku": "BOM-9761",
+      "precoCusto": 1093.19,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-66.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "2 em estoque"
+    },
+    {
+      "id": "gsm-18044",
+      "originalId": 18044,
+      "nome": "PARAFUSADEIRA MULTIFUNCIONAL 2 BOMVINK BOM-9749",
+      "sku": "BOM-9749",
+      "precoCusto": 350.64,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-68.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18041",
+      "originalId": 18041,
+      "nome": "MÁQUINA DE ASSENTAR PISO 21V BOMVINK BOM-9738",
+      "sku": "BOM-9738",
+      "precoCusto": 389.6,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-70.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18040",
+      "originalId": 18040,
+      "nome": "KIT MARTELETE 21V BOMVINK BOM-9716",
+      "sku": "BOM-9716",
+      "precoCusto": 385.26,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-71.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "4 em estoque"
+    },
+    {
+      "id": "gsm-18035",
+      "originalId": 18035,
+      "nome": "LIXADEIRA DE CINTA 533*75MM-850W 127V BOMVINK BOM-9647",
+      "sku": "BOM-9647",
+      "precoCusto": 285.68,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-83.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18033",
+      "originalId": 18033,
+      "nome": "MOTOSSERRA ELÉTRICA 3200W 20 POLEGADAS BOMVINK BOM-9594",
+      "sku": "BOM-9594",
+      "precoCusto": 295.34,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-97.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18032",
+      "originalId": 18032,
+      "nome": "MOTOSSERRA ELÉTRICA 1800W 16 POLEGADAS BOMVINK BOM-9592",
+      "sku": "BOM-9592",
+      "precoCusto": 203.63,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-98.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18030",
+      "originalId": 18030,
+      "nome": "MÁQUINA DE SOLDA 220V BOMVINK BOM-9574",
+      "sku": "BOM-9574",
+      "precoCusto": 333.87,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-100.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18029",
+      "originalId": 18029,
+      "nome": "SOPRADOR TÉRMICO 1600W 127V BOMVINK BOM-9565",
+      "sku": "BOM-9565",
+      "precoCusto": 103.79,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-2026-07-23T153036.761.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "9 em estoque"
+    },
+    {
+      "id": "gsm-18028",
+      "originalId": 18028,
+      "nome": "SOPRADOR TÉRMICO 1600W 127V BOMVINK BOM-9563",
+      "sku": "BOM-9563",
+      "precoCusto": 90.8,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-2026-07-23T152630.707.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "10 em estoque"
+    },
+    {
+      "id": "gsm-18024",
+      "originalId": 18024,
+      "nome": "SERRA MÁRMORE 220V 1200W BOMVINK BOM-9550",
+      "sku": "BOM-9550",
+      "precoCusto": 179.72,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-2026-07-23T151605.920.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18023",
+      "originalId": 18023,
+      "nome": "FURADEIRA DE IMPACTO 220V BOMVINK BOM-9544",
+      "sku": "BOM-9544",
+      "precoCusto": 122.98,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-2026-07-23T151321.903.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "7 em estoque"
+    },
+    {
+      "id": "gsm-18021",
+      "originalId": 18021,
+      "nome": "FERRO DE SOLDAR 127V-40W BOMVINK BOM-9514",
+      "sku": "BOM-9514",
+      "precoCusto": 15.57,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-95.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "17 em estoque"
+    },
+    {
+      "id": "gsm-18020",
+      "originalId": 18020,
+      "nome": "FERRO DE SOLDAR 127V-30W BOMVINK BOM-9513",
+      "sku": "BOM-9513",
+      "precoCusto": 16.62,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-94.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "19 em estoque"
+    },
+    {
+      "id": "gsm-18016",
+      "originalId": 18016,
+      "nome": "LUMINARIA LED COM SENSOR BOMVINK BOM-4208",
+      "sku": "BOM-4208",
+      "precoCusto": 38.52,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-90.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "5 em estoque"
+    },
+    {
+      "id": "gsm-18015",
+      "originalId": 18015,
+      "nome": "TRANSFORMADOR 5000VA BIVOLT BOMVINK BOM-9305",
+      "sku": "BOM-9305",
+      "precoCusto": 282.48,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-89.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "3 em estoque"
+    },
+    {
+      "id": "gsm-18012",
+      "originalId": 18012,
+      "nome": "MOTOSSERRA À GASOLINA CX: 2PCS BOMVINK BOM-9203",
+      "sku": "BOM-9203",
+      "precoCusto": 488.03,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-87.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18009",
+      "originalId": 18009,
+      "nome": "ALICATE DE PODA ELETRONICO BOMVINK BOM-9106",
+      "sku": "BOM-9106",
+      "precoCusto": 246.7,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/WhatsApp-图像2025-01-31于11.06.52_7542bce3.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "4 em estoque"
+    },
+    {
+      "id": "gsm-18007",
+      "originalId": 18007,
+      "nome": "SOPRADOR TÉRMICO1600W 127V BOMVINK BOM-9561",
+      "sku": "BOM-9561",
+      "precoCusto": 77.81,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/BOM-9561.png",
+      "categorias": [
+        "BOMVINK",
+        "FERRAMENTA BOMVINK"
+      ],
+      "estoqueTexto": "6 em estoque"
+    },
+    {
+      "id": "gsm-18005",
+      "originalId": 18005,
+      "nome": "CHUVEIRO ELÉTRICO COM DUCHA 6500W 220V BOMVINK BOM-2488",
+      "sku": "BOM-2488",
+      "precoCusto": 115.47,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_644904-MLB109377521241_032026-F.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "1 em estoque"
+    },
+    {
+      "id": "gsm-18004",
+      "originalId": 18004,
+      "nome": "CHUVEIRO ELÉTRICO COM DUCHA 6000W 220V BOMVINK BOM-2486",
+      "sku": "BOM-2486",
+      "precoCusto": 57.66,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_839004-MLA106770051804_022026-O.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "16 em estoque"
+    },
+    {
+      "id": "gsm-18003",
+      "originalId": 18003,
+      "nome": "TORNEIRA GOURMET CROMADA 5OCM PARA COZINHA -ÁGUA FRIA BOMVINK BOM-2392",
+      "sku": "BOM-2392",
+      "precoCusto": 179.72,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-2026-07-23T160122.958.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "2 em estoque"
+    },
+    {
+      "id": "gsm-18002",
+      "originalId": 18002,
+      "nome": "TORNEIIRA GOURMET CROMADA 50 CM BOMVINK BOM-2377/ BOM-2007",
+      "sku": "BOM-2377/ BOM-2007",
+      "precoCusto": 220.71,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/imagem_2026-04-25_130156615.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "3 em estoque"
+    },
+    {
+      "id": "gsm-18001",
+      "originalId": 18001,
+      "nome": "TORNEIRA GOURMET PRETA FOSCA 50CM PARA COZINHA BOMVINK BOM-2378/ BOM-2008",
+      "sku": "BOM-2378/ BOM-2008",
+      "precoCusto": 233.71,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/image-2026-07-23T160433.276.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "3 em estoque"
+    },
+    {
+      "id": "gsm-18000",
+      "originalId": 18000,
+      "nome": "SUPORTE PRATELEIRA PARA BANHEIRO PORTA DE CANTO BOMVINK BOM-2306",
+      "sku": "BOM-2306",
+      "precoCusto": 15.45,
+      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/D_NQ_NP_2X_961627-MLB82378322803_022025-F.png",
+      "categorias": [
+        "BOMVINK",
+        "ELETRO, CASA E COZINHA BOMVINK"
+      ],
+      "estoqueTexto": "30 em estoque"
+    },
+    {
       "id": "gsm-17998",
       "originalId": 17998,
       "nome": "APARELHO MULTIFUNCIONAL 3 EM 1:SECADOR,ASPIRADOR E BOMBA DE AR BOMVINK BOM-8919",
@@ -8398,7 +9655,7 @@
       "precoCusto": 266.49,
       "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/04/61SzxNyos5L._AC_UF8941000_QL80_.png",
       "categorias": [],
-      "estoqueTexto": "12 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-17900",
@@ -8777,7 +10034,7 @@
         "INFORMÁTICA PEINING",
         "PEINING"
       ],
-      "estoqueTexto": "47 em estoque"
+      "estoqueTexto": "46 em estoque"
     },
     {
       "id": "gsm-17826",
@@ -8868,7 +10125,7 @@
         "BATERIA PORTÁTIL KAPBOM",
         "KAPBOM"
       ],
-      "estoqueTexto": "1 em estoque"
+      "estoqueTexto": "2 em estoque"
     },
     {
       "id": "gsm-17805",
@@ -10326,7 +11583,7 @@
         "KAPBOM",
         "SMARTWATCH KAPBOM"
       ],
-      "estoqueTexto": "205 em estoque"
+      "estoqueTexto": "203 em estoque"
     },
     {
       "id": "gsm-16595",
@@ -10569,7 +11826,7 @@
         "CABO E CARREGADOR KIMASTER",
         "KIMASTER"
       ],
-      "estoqueTexto": "138 em estoque"
+      "estoqueTexto": "129 em estoque"
     },
     {
       "id": "gsm-16285",
@@ -10903,7 +12160,7 @@
         "CIS",
         "PAPELARIA"
       ],
-      "estoqueTexto": "69 em estoque"
+      "estoqueTexto": "68 em estoque"
     },
     {
       "id": "gsm-16002",
@@ -12234,7 +13491,7 @@
         "BMAX",
         "ELETRO, CASA E COZINHA BMAX"
       ],
-      "estoqueTexto": "65 em estoque"
+      "estoqueTexto": "63 em estoque"
     },
     {
       "id": "gsm-15546",
@@ -12300,19 +13557,6 @@
         "ELETRO, CASA E COZINHA BMAX"
       ],
       "estoqueTexto": "41 em estoque"
-    },
-    {
-      "id": "gsm-15540",
-      "originalId": 15540,
-      "nome": "PISCINA INFLAVEL BMAX BM-F1143",
-      "sku": "BM-1143",
-      "precoCusto": 202.95,
-      "imagem": "https://gsmdigitalacessorios.com.br/wp-content/uploads/2026/01/0cdff51d-a9c4-4453-a720-d548a680c6b8-1685.png",
-      "categorias": [
-        "BMAX",
-        "ELETRO, CASA E COZINHA BMAX"
-      ],
-      "estoqueTexto": "1 em estoque"
     },
     {
       "id": "gsm-15219",

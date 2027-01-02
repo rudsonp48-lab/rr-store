@@ -1,22 +1,47 @@
 {
-  "executedAt": "2026-12-31T00:11:33.240Z",
-  "brasiliaTime": "30/12/2026, 21:11:33",
+  "executedAt": "2027-01-02T12:28:40.309Z",
+  "brasiliaTime": "02/01/2027, 09:28:40",
   "summary": {
-    "sousaTotal": 97,
-    "sousaNovos": 1,
+    "sousaTotal": 96,
+    "sousaNovos": 6,
     "sousaPrecosAlterados": 0,
-    "gsmTotal": 1008,
-    "gsmNovos": 2,
+    "gsmTotal": 1104,
+    "gsmNovos": 97,
     "gsmPrecosAlterados": 0,
-    "totalGeralSincronizado": 1105
+    "totalGeralSincronizado": 1200
   },
   "alteracoesDetectadas": {
     "sousa": {
       "novos": [
         {
-          "id": "sousa-1795527848658-yQqe8",
-          "nome": "CEL.SAMSUNG A17 NFC 128GB PRETO 4RAM",
-          "preco": 920
+          "id": "sousa-1767963983753-yQqe8",
+          "nome": "BASE CARREGAMENTO DUALSENSE PS5",
+          "preco": 155
+        },
+        {
+          "id": "sousa-1767716581479-yQqe8",
+          "nome": "CONTROLE PLAY 5 BRANCO",
+          "preco": 380
+        },
+        {
+          "id": "sousa-1767893559861-yQqe8",
+          "nome": "CONTROLE PLAY 5 CAMUFLADO",
+          "preco": 380
+        },
+        {
+          "id": "sousa-1767716516871-yQqe8",
+          "nome": "CONTROLE PLAY 5 PRETO",
+          "preco": 380
+        },
+        {
+          "id": "sousa-1728486715038-yQqe8",
+          "nome": "CONTROLE XBOX PRETO (CARBON BLACK)",
+          "preco": 320
+        },
+        {
+          "id": "sousa-1723502000706-yQqe8",
+          "nome": "FONTE 20W APPLE ORIGINAL ANATEL",
+          "preco": 125
         }
       ],
       "precosAlterados": []
@@ -24,14 +49,154 @@
     "gsm": {
       "novos": [
         {
-          "id": "gsm-21576",
-          "nome": "CONTROLE LEHMOX PRETO PS4 NY-3392",
-          "precoCusto": 45.09
+          "id": "gsm-21679",
+          "nome": "SUPORTE PARA ESPELHO RETROVISOR DE CARRO OBERON OR-SP29",
+          "precoCusto": 10.22
         },
         {
-          "id": "gsm-14747",
-          "nome": "MARCATEXTO MAXPRINT ROSA CX12UN 70000134",
-          "precoCusto": 7.17
+          "id": "gsm-21677",
+          "nome": "SUPORTE AUTOMOTIVO PARA SMARTPHONE OBERON OR-SP33",
+          "precoCusto": 10.22
+        },
+        {
+          "id": "gsm-18218",
+          "nome": "CHAVE DE BIELA L 20MM BOMVINK BOM-1491",
+          "precoCusto": 20.65
+        },
+        {
+          "id": "gsm-18217",
+          "nome": "CHAVE DE BIELA L 17MM BOMVINK BOM-1489",
+          "precoCusto": 18.04
+        },
+        {
+          "id": "gsm-18216",
+          "nome": "CHAVE DE BIELA L 15MM BOMVINK BOM-1488",
+          "precoCusto": 16.75
+        },
+        {
+          "id": "gsm-18215",
+          "nome": "CHAVE FIXA 21*23MM BOMVINK BOM-1412",
+          "precoCusto": 12.85
+        },
+        {
+          "id": "gsm-18214",
+          "nome": "CHAVE FIXA 16*18MM BOMVINK BOM-1408",
+          "precoCusto": 7.79
+        },
+        {
+          "id": "gsm-18213",
+          "nome": "CHAVE FIXA 9*11MM BOMVINK BOM-1403",
+          "precoCusto": 4.92
+        },
+        {
+          "id": "gsm-18212",
+          "nome": "CHAVE FIXA 8*10MM BOMVINK BOM-1402",
+          "precoCusto": 4.54
+        },
+        {
+          "id": "gsm-18211",
+          "nome": "FITA ACRILICA DUPLA FACE 9MM*25Y BOMVINK BOM-1353",
+          "precoCusto": 14.02
+        },
+        {
+          "id": "gsm-18208",
+          "nome": "TECIDO DE MALHA AUTOADESIVA BOMVINK BOM-1319",
+          "precoCusto": 8.95
+        },
+        {
+          "id": "gsm-18206",
+          "nome": "FITA ACRÍLICA DUPLA FACE BOMVINK BOM-1306",
+          "precoCusto": 12.98
+        },
+        {
+          "id": "gsm-18204",
+          "nome": "CHAVE DE GRIFO 14 POLEGADAS BOMVINK BOM-1290",
+          "precoCusto": 28.3
+        },
+        {
+          "id": "gsm-18203",
+          "nome": "CHAVE AJUSTAVEL 12 POLEGADAS BOMVINK BOM-1283",
+          "precoCusto": 25.84
+        },
+        {
+          "id": "gsm-18202",
+          "nome": "CHAVE AJUSTAVEL 10 POLEGADAS BOMVINK BOM-1282",
+          "precoCusto": 19.35
+        },
+        {
+          "id": "gsm-18201",
+          "nome": "CHAVE AJUSTAVEL 8 POLEGADAS BOMVINK BOM-1281",
+          "precoCusto": 15.45
+        },
+        {
+          "id": "gsm-18199",
+          "nome": "KIT 5 SOQUETES CANHÃO MAGNÉTICO 3/8×65MM PARAFUSADEIRA BOMVINK BOM-5012",
+          "precoCusto": 9.08
+        },
+        {
+          "id": "gsm-18196",
+          "nome": "KIT JOGO DE FERRAMENTAS COMPLETA C/126 PCS BOMVINK BOM-3907",
+          "precoCusto": 97.61
+        },
+        {
+          "id": "gsm-18195",
+          "nome": "KIT DE FERRAMENTAS BASICAS 7PCS BOMVINK BOM-3901",
+          "precoCusto": 29.53
+        },
+        {
+          "id": "gsm-18193",
+          "nome": "KIT COM ESPÁTULA E PINCÉIS PARA PINTURA-4PEÇAS BOMVINK BOM-3641",
+          "precoCusto": 14.15
+        },
+        {
+          "id": "gsm-18191",
+          "nome": "KIT 8 PEÇAS REPARO PNEU REMENDO BOMVINK BOM-3624",
+          "precoCusto": 2.58
+        },
+        {
+          "id": "gsm-18190",
+          "nome": "KIT JOGO PINÇAS E PCS PROFISSIONAL BOMVICK BOM-3620",
+          "precoCusto": 4.94
+        },
+        {
+          "id": "gsm-18189",
+          "nome": "TESOURA PARA CHAPAS METÁLICAS CURVA À ESQUERDA-10 POLEGADAS BOMVINK BOM-3320",
+          "precoCusto": 21.94
+        },
+        {
+          "id": "gsm-18187",
+          "nome": "JOGO DE CHAVES COMBINADAS COM CATRACA 8 A 19MM &#8211; 7 PEÇAS BOMVINK BOM-3217",
+          "precoCusto": 122.98
+        },
+        {
+          "id": "gsm-18185",
+          "nome": "JOGO DE CHAVE ALLEN ABAULADA 9PCS BOMVINK BOM-3201",
+          "precoCusto": 10.12
+        },
+        {
+          "id": "gsm-18182",
+          "nome": "CONJUNTO DE CHAVES DE FENDA E PHILLIPS 27PCS BOMVINK BOM-3122",
+          "precoCusto": 19.25
+        },
+        {
+          "id": "gsm-18180",
+          "nome": "KIT PONTAS BITS COM CHAVE MANUAL 12 PEÇAS BOMVINK BOM-3112",
+          "precoCusto": 6.36
+        },
+        {
+          "id": "gsm-18179",
+          "nome": "CONJUNTO CHAVE DE FENDA E PHILLIPS BOMVINK BOM-3111",
+          "precoCusto": 14.11
+        },
+        {
+          "id": "gsm-18178",
+          "nome": "KIT CHAVES ISOLADAS PARA ELETRICISTA BOMVINK BOM-3110",
+          "precoCusto": 19
+        },
+        {
+          "id": "gsm-18176",
+          "nome": "ALICATE CRIMPADOR E DECAPADOR BOMVINK BOM-1701",
+          "precoCusto": 36.24
         }
       ],
       "precosAlterados": []
